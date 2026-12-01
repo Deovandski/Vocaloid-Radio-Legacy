@@ -36,7 +36,7 @@ const markdownTwin = Astro.url.pathname.endsWith('/') && !/\/404\/?$/.test(Astro
   {noindex && <meta name="robots" content="noindex, nofollow">}
   <meta property="og:title" content={fullTitle}>
   <meta property="og:description" content={description}>
-  <link rel="icon" href={url('icon.svg')} type="image/svg+xml">
+  <link rel="icon" href={url('icon.png')} type="image/png">
   <!-- Installable app (PWA): the manifest (src/pages/manifest.webmanifest.ts), icons (public/icons/) and the worker
        that keeps pages readable offline (public/sw.js). The worker's scope is the base path, so it covers every language. -->
   <meta name="theme-color" content={THEME_COLOR}>
