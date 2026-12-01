@@ -1,4 +1,8 @@
 {
+ "09972524c11e": {
+  "en": "Previous photo",
+  "t": "Foto anterior"
+ },
  "12fff897901e": {
   "en": "Built with AI assistance from the author's originals: <a href=\"https://github.com/Deovandski/Vocaloid-Radio-Legacy/blob/main/AI-DISCLOSURE.md\">AI disclosure</a>. <a href=\"/Vocaloid-Radio-Legacy/#privacy\">Privacy</a>.",
   "t": "Feito com ajuda de IA a partir dos originais do autor: <a href=\"https://github.com/Deovandski/Vocaloid-Radio-Legacy/blob/main/AI-DISCLOSURE.md\">divulgação de IA</a>. <a href=\"/Vocaloid-Radio-Legacy/#privacy\">Privacidade</a>."
@@ -6,6 +10,10 @@
  "15c61d430df1": {
   "en": "You’re using the installed app.",
   "t": "Você está usando o app instalado."
+ },
+ "22a35fbebff4": {
+  "en": "Source code",
+  "t": "Código-fonte"
  },
  "3cc6e124a8e4": {
   "en": "Text size",
@@ -35,9 +43,25 @@
   "en": "No install button? Open this page in Chrome (⋮ → Open in Chrome), then ⋮ → Install app.",
   "t": "Sem botão de instalar? Abra esta página no Chrome (⋮ → Abrir no Chrome), depois ⋮ → Instalar app."
  },
+ "a72bd519be9b": {
+  "en": "The apps",
+  "t": "Os apps"
+ },
+ "b11bf19e3f65": {
+  "en": "Radio",
+  "t": "Rádio"
+ },
  "b5608ea73b86": {
   "en": "Stats for nerds",
   "t": "Estatísticas para nerds"
+ },
+ "b7786ae65273": {
+  "en": "The 2014 players",
+  "t": "Os players de 2014"
+ },
+ "b7ac1c49db50": {
+  "en": "Enlarge",
+  "t": "Ampliar"
  },
  "b9cb8c5b1ef0": {
   "en": "Please wait a sec<span class=\"pixel-loader__dots\" aria-hidden=\"true\" data-astro-cid-hhoghhnw=\"\"><i data-astro-cid-hhoghhnw=\"\">.</i><i data-astro-cid-hhoghhnw=\"\">.</i><i data-astro-cid-hhoghhnw=\"\">.</i></span>",
@@ -67,6 +91,10 @@
   "en": "Privacy",
   "t": "Privacidade"
  },
+ "d01d900383e4": {
+  "en": "Photo",
+  "t": "Foto"
+ },
  "d36880a182c5": {
   "en": "Want a language added?",
   "t": "Quer que um idioma seja adicionado?"
@@ -82,5 +110,9 @@
  "fc4a695f02a8": {
   "en": "App",
   "t": "App"
+ },
+ "fe6687820101": {
+  "en": "Next photo",
+  "t": "Próxima foto"
  }
 }

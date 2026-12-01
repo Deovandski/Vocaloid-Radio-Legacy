@@ -1,14 +1,462 @@
 {
+ "01ab010eb21f": {
+  "en": "Dev Blog",
+  "t": "개발 블로그"
+ },
+ "01cfaaf0ed27": {
+  "en": "<strong>The radio.</strong> Nothing is asked of the radio until you press Play. After that, your browser connects to the radio's host (<span translate=\"no\">vocaloid.radioca.st</span>) for the sound, and asks it for the song title every 20 seconds while a player is on screen (once a minute in the background, so your lock screen shows the song). That host sees your IP address, like any website you visit. Pressing Stop ends both. The list of recent songs lives in the page only and is gone when you leave.",
+  "t": "<strong>라디오.</strong> ‘재생’을 누르기 전에는 라디오에 아무것도 요청하지 않습니다. 누른 뒤에는 브라우저가 소리를 받기 위해 라디오의 호스트(<span translate=\"no\">vocaloid.radioca.st</span>)에 연결하고, 플레이어가 화면에 보이는 동안 20초마다 곡 제목을 묻습니다(백그라운드에서는 1분에 한 번, 잠금 화면에 곡을 표시하기 위해서입니다). 여러분이 방문하는 다른 웹사이트와 마찬가지로 그 호스트는 여러분의 IP 주소를 봅니다. ‘정지’를 누르면 둘 다 끝납니다. 최근 곡 목록은 페이지 안에만 있고 떠나면 사라집니다."
+ },
+ "01e41dd862e6": {
+  "en": "Waiting for Buffer...",
+  "t": "버퍼를 기다리는 중..."
+ },
+ "028cc16913d0": {
+  "en": "Must have the 128kbps and 192kbps streams with current track, RSS Feed and Recent Songs widgets.",
+  "t": "128kbps와 192kbps 스트림이 있어야 하고, 현재 트랙, RSS 피드, 최근 곡 위젯을 갖춰야 합니다."
+ },
+ "0685954e1c12": {
+  "en": "Current listeners <span data-rr-listeners=\"\" translate=\"no\">–</span>",
+  "t": "현재 청취자 <span data-rr-listeners=\"\" translate=\"no\">–</span>"
+ },
+ "070ec2d5d49d": {
+  "en": "App Blog",
+  "t": "앱 블로그"
+ },
+ "08a6a2b0bda6": {
+  "en": "<span data-rr-rate=\"\" translate=\"no\">192</span>kbps Stream Status",
+  "t": "<span data-rr-rate=\"\" translate=\"no\">192</span>kbps 스트림 상태"
+ },
  "0a4470d64e9d": {
   "en": "Skip to content",
   "t": "본문으로 건너뛰기"
+ },
+ "0a99cf7d2b6a": {
+  "en": "Version 1.0, written in C# with Xamarin, for Android 4.0.3 and newer.",
+  "t": "버전 1.0. Xamarin으로 C#로 작성, Android 4.0.3 이상용."
  },
  "0c8df973e24e": {
   "en": "Your Language and Text size choices are saved in this browser only, so the site remembers them next time. They never leave your device.",
   "t": "언어와 글자 크기 선택은 다음에도 기억할 수 있도록 이 브라우저에만 저장됩니다. 여러분의 기기 밖으로 나가지 않습니다."
  },
+ "12569cd097d4": {
+  "en": "VR App Version 1.0",
+  "t": "VR 앱 버전 1.0"
+ },
+ "12fa5e6712a4": {
+  "en": "Connection lost. Trying again...",
+  "t": "연결이 끊겼습니다. 다시 시도하는 중..."
+ },
+ "134cfcbe9f2c": {
+  "en": "Volume Down",
+  "t": "볼륨 낮추기"
+ },
+ "1928f95c598b": {
+  "en": "Android",
+  "t": "Android"
+ },
+ "1a1737000f52": {
+  "en": "The station is run by its own team, not by this site. If it helps your day, <a href=\"https://ko-fi.com/vocaloidradio\">support the station</a>.",
+  "t": "이 방송국은 이 사이트가 아니라 자체 팀이 운영합니다. 하루에 도움이 된다면 <a href=\"https://ko-fi.com/vocaloidradio\">방송국을 후원</a>해 주세요."
+ },
+ "1e218a9ca5c9": {
+  "en": "The main app. Versions 1.0.1 to 3.1 were for Windows Phone 8.0 and started from Windows Phone App Studio. Versions 4 to 4.2 were rewritten as one universal app for Windows Phone 8.1 and Windows 8.1.",
+  "t": "메인 앱. 버전 1.0.1~3.1은 Windows Phone 8.0용이었고 Windows Phone App Studio에서 시작했습니다. 버전 4~4.2는 Windows Phone 8.1과 Windows 8.1용 유니버설 앱 하나로 다시 작성되었습니다."
+ },
+ "20004ef5c172": {
+  "en": "Windows 7 gadgets, versions 2.2 and 3.1",
+  "t": "Windows 7 가젯, 버전 2.2와 3.1"
+ },
+ "2222fa5af601": {
+  "en": "Vocaloid Radio",
+  "t": "Vocaloid Radio"
+ },
+ "23a2344686ae": {
+  "en": "In 2014 the radio had a 128kbps and a 192kbps stream, and the apps let you choose. Today it has one stream, so both players play the same one.",
+  "t": "2014년에는 라디오에 128kbps와 192kbps 스트림이 있었고, 앱에서 고를 수 있었습니다. 지금은 스트림이 하나라서 두 플레이어 모두 같은 것을 재생합니다."
+ },
+ "23adf7c19bb5": {
+  "en": "Version 1.0 for Android. Play and Stop at the top, the song below, and App Information for the second screen.",
+  "t": "Android용 버전 1.0. 위에는 ‘재생’과 ‘정지’, 아래에는 곡, ‘앱 정보’를 누르면 두 번째 화면이 열립니다."
+ },
+ "258af7cc1877": {
+  "en": "Could not connect to Stream...",
+  "t": "스트림에 연결할 수 없습니다..."
+ },
+ "262d5751c219": {
+  "en": "Everything is in the <a href=\"https://github.com/Deovandski/Vocaloid-Radio-Legacy/tree/main/Legacy\"><code>Legacy</code> folder</a>, as it was written. The code is under the <a href=\"https://github.com/Deovandski/Vocaloid-Radio-Legacy/blob/main/LICENSE\">MIT license</a>.",
+  "t": "모든 것이 <a href=\"https://github.com/Deovandski/Vocaloid-Radio-Legacy/tree/main/Legacy\"><code>Legacy</code> 폴더</a>에 작성된 그대로 있습니다. 코드는 <a href=\"https://github.com/Deovandski/Vocaloid-Radio-Legacy/blob/main/LICENSE\">MIT 라이선스</a>를 따릅니다."
+ },
+ "26ba95c4e9ea": {
+  "en": "What was left out",
+  "t": "빠진 것들"
+ },
+ "2865b6362b37": {
+  "en": "Windows Phone",
+  "t": "Windows Phone"
+ },
+ "28a2f188f223": {
+  "en": "Kept playing in the background, with its own audio task.",
+  "t": "자체 오디오 작업으로 백그라운드에서도 계속 재생했습니다."
+ },
+ "2dc507fb3f14": {
+  "en": "192kbps = best for WiFi/4G",
+  "t": "192kbps = WiFi/4G에 최적"
+ },
+ "2e8a57cc5c47": {
+  "en": "Website",
+  "t": "웹사이트"
+ },
+ "30d40f399c14": {
+  "en": "A background service that handles audio focus, keeps Wi-Fi awake and answers the lock screen's media buttons.",
+  "t": "오디오 포커스를 처리하고, Wi-Fi를 깨어 있게 하고, 잠금 화면의 미디어 버튼에 응답하는 백그라운드 서비스."
+ },
+ "468ddb141a60": {
+  "en": "The Vocaloid Radio apps, kept and playable",
+  "t": "보존되어 지금도 재생되는 Vocaloid Radio 앱"
+ },
+ "47cc70aa17cd": {
+  "en": "The apps showed album art and a list of recent songs from the radio host's widgets. Those widgets are not used here: the players show the current song, and list the songs heard since you pressed Play.",
+  "t": "앱은 라디오 호스트의 위젯에서 앨범 아트와 최근 곡 목록을 보여 주었습니다. 여기서는 그 위젯을 쓰지 않습니다. 플레이어는 현재 곡을 보여 주고, ‘재생’을 누른 뒤 들은 곡을 목록으로 보여 줍니다."
+ },
+ "4808c01e3ca5": {
+  "en": "Radio Stream",
+  "t": "라디오 스트림"
+ },
+ "491e497f8459": {
+  "en": "The app's page flowchart: Main Menu, then Stream Selection, then the 128kbps Player or the 192kbps Player. A note says all other pages must open from the app's bottom bar on the Main Menu, or from buttons that open a second frame.",
+  "t": "앱의 페이지 순서도: 메인 메뉴, 스트림 선택, 그다음 128kbps 플레이어 또는 192kbps 플레이어. 메모에는 다른 모든 페이지는 메인 메뉴의 앱 하단 바에서, 또는 두 번째 프레임을 여는 버튼에서 열려야 한다고 적혀 있습니다."
+ },
+ "4a7f7912c1cc": {
+  "en": "In 2013 and 2014, Deovandski built the apps for <span translate=\"no\">Vocaloid Radio</span>, a fan-run internet radio: for Windows Phone, Windows 8.1, Android and the Windows 7 desktop. The stores and the phones are gone. The code is now open, and the apps are rebuilt here so the radio still plays.",
+  "t": "2013년과 2014년에 Deovandski는 팬이 운영하는 인터넷 라디오 <span translate=\"no\">Vocaloid Radio</span>의 앱을 만들었습니다. Windows Phone, Windows 8.1, Android, Windows 7 데스크톱용이었습니다. 스토어도 그 휴대폰들도 이제 없습니다. 지금은 코드가 공개되었고, 앱을 여기에 다시 만들어 라디오가 계속 흘러나옵니다."
+ },
+ "4aa8f786f10d": {
+  "en": "Play and Stop, with the 128kbps stream.",
+  "t": "128kbps 스트림으로 재생과 정지."
+ },
+ "4df02cc740c3": {
+  "en": "To open without a connection, the site saves copies of the pages you visit, with their styles and scripts, in your browser's storage. Images are never saved. The copies stay on your device and are never sent anywhere; clearing the site's data removes them.",
+  "t": "연결 없이도 열리도록, 사이트는 방문한 페이지의 사본을 스타일과 스크립트와 함께 브라우저 저장소에 저장합니다. 이미지는 저장하지 않습니다. 사본은 기기에 남으며 어디로도 전송되지 않습니다. 사이트 데이터를 지우면 삭제됩니다."
+ },
+ "4f94c7409555": {
+  "en": "Listen now",
+  "t": "지금 듣기"
+ },
+ "502a1ba7942a": {
+  "en": "A flyout with the recent songs.",
+  "t": "최근 곡을 보여 주는 플라이아웃."
+ },
+ "55e92c75eaa7": {
+  "en": "Server is <span data-rr-server=\"\">–</span>",
+  "t": "서버: <span data-rr-server=\"\">–</span>"
+ },
+ "56af74e757eb": {
+  "en": "Windows Phone 8.1 and Windows 8.1 app, version 4.2",
+  "t": "Windows Phone 8.1 및 Windows 8.1 앱, 버전 4.2"
+ },
  "5a8495c646df": {
   "en": "This website has no cookies, no analytics and no ads. It's hosted on GitHub Pages, so <a href=\"https://docs.github.com/site-policy/privacy-policies/github-general-privacy-statement\">GitHub</a> sees your IP address when it sends you the page. Questions go to <a href=\"https://github.com/Deovandski/Vocaloid-Radio-Legacy/issues\">GitHub issues</a>.",
   "t": "이 웹사이트에는 쿠키도, 분석도, 광고도 없습니다. GitHub Pages에서 호스팅하므로 페이지를 보낼 때 <a href=\"https://docs.github.com/site-policy/privacy-policies/github-general-privacy-statement\">GitHub</a>가 여러분의 IP 주소를 보게 됩니다. 질문은 <a href=\"https://github.com/Deovandski/Vocaloid-Radio-Legacy/issues\">GitHub 이슈</a>로 남겨 주세요."
+ },
+ "5b1383e0a9dc": {
+  "en": "Volume <span data-rr-volume=\"\" translate=\"no\">80</span>",
+  "t": "볼륨 <span data-rr-volume=\"\" translate=\"no\">80</span>"
+ },
+ "5d12bd53552c": {
+  "en": "Play",
+  "t": "재생"
+ },
+ "5fea94b3556c": {
+  "en": "You may display Ads but they must not be in the way of the user control.",
+  "t": "광고를 표시해도 되지만 사용자의 조작을 방해해서는 안 됩니다."
+ },
+ "6628ce7a4839": {
+  "en": "Turn off Vocaloid Radio",
+  "t": "Vocaloid Radio 끄기"
+ },
+ "6b395f7da3a3": {
+  "en": "Radio is Opening!",
+  "t": "라디오를 여는 중!"
+ },
+ "6d6df1a54f5e": {
+  "en": "Gadget source",
+  "t": "가젯 소스"
+ },
+ "6e13624eb642": {
+  "en": "Which app to show",
+  "t": "표시할 앱"
+ },
+ "6ef2dc2466f0": {
+  "en": "Open source · 2013 to 2014",
+  "t": "오픈 소스 · 2013~2014년"
+ },
+ "74136a259a06": {
+  "en": "Read the source code",
+  "t": "소스 코드 읽기"
+ },
+ "7bdb659fc26b": {
+  "en": "Android app, version 1.0",
+  "t": "Android 앱, 버전 1.0"
+ },
+ "7c8fb7047f3c": {
+  "en": "Vocaloid Radio Legacy",
+  "t": "Vocaloid Radio Legacy"
+ },
+ "8026ab32f342": {
+  "en": "Version 4.2 for Windows Phone 8.1. Open Radio Stream, pick a player, then press Play. The phone's Back key works.",
+  "t": "Windows Phone 8.1용 버전 4.2. ‘라디오 스트림’을 열고 플레이어를 고른 다음 ‘재생’을 누르세요. 휴대폰의 뒤로 키도 작동합니다."
+ },
+ "852d92045491": {
+  "en": "Windows Phone and Windows 8.1",
+  "t": "Windows Phone과 Windows 8.1"
+ },
+ "85b3ddd34b8a": {
+  "en": "Press Play to see the current song",
+  "t": "‘재생’을 누르면 현재 곡이 표시됩니다"
+ },
+ "873f2844cbb2": {
+  "en": "Network detected",
+  "t": "네트워크 감지됨"
+ },
+ "8ae0cff66798": {
+  "en": "Text in English, Spanish, Italian and Brazilian Portuguese.",
+  "t": "텍스트는 영어, 스페인어, 이탈리아어, 브라질 포르투갈어."
+ },
+ "91f58a2bcac7": {
+  "en": "Windows Phone source",
+  "t": "Windows Phone 소스"
+ },
+ "932c566908b3": {
+  "en": "192Kbps Player",
+  "t": "192Kbps 플레이어"
+ },
+ "95345e276ffb": {
+  "en": "Donate",
+  "t": "후원"
+ },
+ "9817a18bb1e2": {
+  "en": "Recent Tracks",
+  "t": "최근 트랙"
+ },
+ "9abad9b596d0": {
+  "en": "Deovandski wrote these rules in September 2014 for anyone building another Vocaloid Radio app. These are the main ones, quoted from <a href=\"https://github.com/Deovandski/Vocaloid-Radio-Legacy/tree/main/Legacy/Docs\">his notes</a>.",
+  "t": "Deovandski는 2014년 9월, 또 다른 Vocaloid Radio 앱을 만드는 사람을 위해 이 규칙을 썼습니다. 아래는 주요 규칙으로, <a href=\"https://github.com/Deovandski/Vocaloid-Radio-Legacy/tree/main/Legacy/Docs\">그의 메모</a>에서 인용했습니다."
+ },
+ "9e14660edf31": {
+  "en": "Turn on Vocaloid Radio",
+  "t": "Vocaloid Radio 켜기"
+ },
+ "9e253470c876": {
+  "en": "Stop",
+  "t": "정지"
+ },
+ "a037b154ca2f": {
+  "en": "Home: first screen",
+  "t": "홈: 첫 화면"
+ },
+ "a05175f54dda": {
+  "en": "The design rules",
+  "t": "디자인 규칙"
+ },
+ "a07d928061f1": {
+  "en": "Small desktop gadgets, based on David Gevaerts' radio gadget. Version 2.2 was one Full gadget. Version 3.1 split it in two: a Player gadget and an Info gadget.",
+  "t": "David Gevaerts의 라디오 가젯을 바탕으로 한 작은 데스크톱 가젯. 버전 2.2는 풀 가젯 하나였습니다. 버전 3.1에서 플레이어 가젯과 정보 가젯 둘로 나뉘었습니다."
+ },
+ "a1da3dbc7f0d": {
+  "en": "Player and stream status in plain words, from \"Verifying Internet\" to \"Radio is Streaming!\".",
+  "t": "플레이어와 스트림 상태를 “Verifying Internet”부터 “Radio is Streaming!”까지 쉬운 말로 표시."
+ },
+ "a24f4772b2d0": {
+  "en": "<span aria-hidden=\"true\">▶</span>Play",
+  "t": "<span aria-hidden=\"true\">▶</span>재생"
+ },
+ "a2ce752a20ee": {
+  "en": "Songs show up here as they play.",
+  "t": "재생된 곡이 여기에 표시됩니다."
+ },
+ "a571dfbd5013": {
+  "en": "Radio is Off. Press Play!",
+  "t": "라디오가 꺼져 있습니다. ‘재생’을 누르세요!"
+ },
+ "a67f73a52076": {
+  "en": "App must show a page with Technical Information where the user can see what is going on with server side issues (When the radio is offline.)",
+  "t": "앱에는 ‘기술 정보’ 페이지가 있어, 서버 쪽 문제(라디오가 오프라인일 때)로 무슨 일이 일어나는지 사용자가 볼 수 있어야 합니다."
+ },
+ "add11946ccd1": {
+  "en": "Recent Songs",
+  "t": "최근 곡"
+ },
+ "b0236b14e9b7": {
+  "en": "128kbps = best for 3G",
+  "t": "128kbps = 3G에 최적"
+ },
+ "b2f1287bf0d4": {
+  "en": "Issues? Please check your connection or try the other stream.",
+  "t": "문제가 있나요? 연결을 확인하거나 다른 스트림을 써 보세요."
+ },
+ "b41e3ed52086": {
+  "en": "<span aria-hidden=\"true\">■</span>Stop",
+  "t": "<span aria-hidden=\"true\">■</span>정지"
+ },
+ "b52b36b7269f": {
+  "en": "Back",
+  "t": "뒤로"
+ },
+ "b53f781d5a20": {
+  "en": "This is a memorial, not a product. <span translate=\"no\">Vocaloid Radio</span> belongs to its team, and VOCALOID is a trademark of Yamaha Corporation. This site is not affiliated with either.",
+  "t": "이것은 기념물이지 제품이 아닙니다. <span translate=\"no\">Vocaloid Radio</span>는 그 팀의 것이며, VOCALOID는 Yamaha Corporation의 상표입니다. 이 사이트는 어느 쪽과도 관련이 없습니다."
+ },
+ "b7a351e7c066": {
+  "en": "App Information",
+  "t": "앱 정보"
+ },
+ "b89135c34dc7": {
+  "en": "Signing keys, certificates and store identities are not in the repository, and the store and ad IDs in the code now read <code>REDACTED</code>. Pictures are left out too: the apps used fan art and banners that belong to other people. Built files and other people's libraries are not included. The full list is in the <a href=\"https://github.com/Deovandski/Vocaloid-Radio-Legacy/blob/main/Legacy/README.md\">Legacy read-me</a>.",
+  "t": "서명 키, 인증서, 스토어 ID는 저장소에 없으며, 코드 안의 스토어 ID와 광고 ID는 이제 <code>REDACTED</code>로 표시됩니다. 그림도 뺐습니다. 앱이 다른 사람들의 팬 아트와 배너를 썼기 때문입니다. 빌드된 파일과 다른 사람의 라이브러리도 들어 있지 않습니다. 전체 목록은 <a href=\"https://github.com/Deovandski/Vocaloid-Radio-Legacy/blob/main/Legacy/README.md\">Legacy 읽어보기</a>에 있습니다."
+ },
+ "b92af10f4606": {
+  "en": "Windows Phone 8.0 apps, versions 2.5.1, 3 and 3.1",
+  "t": "Windows Phone 8.0 앱, 버전 2.5.1, 3, 3.1"
+ },
+ "b9bc14a8dc3e": {
+  "en": "You must globalize your app! Localization is also important but not necessary at this moment.",
+  "t": "앱을 반드시 글로벌화하세요! 현지화도 중요하지만 지금은 꼭 필요하지 않습니다."
+ },
+ "bf388b2a464d": {
+  "en": "Featured Pages",
+  "t": "추천 페이지"
+ },
+ "c239d9208850": {
+  "en": "App version must be displayed on the main menu or about pages.",
+  "t": "앱 버전은 메인 메뉴나 ‘정보’ 페이지에 표시해야 합니다."
+ },
+ "c362c04996f2": {
+  "en": "The Full gadget, version 2.2, for the Windows 7 desktop, drawn at twice its size. PL opens the recent songs, then play or stop, volume down and volume up.",
+  "t": "Windows 7 데스크톱용 풀 가젯, 버전 2.2. 원래 크기의 두 배로 그렸습니다. PL은 최근 곡을 열고, 이어서 재생 또는 정지, 볼륨 낮추기, 볼륨 높이기입니다."
+ },
+ "c3e839df6084": {
+  "en": "Online",
+  "t": "온라인"
+ },
+ "c518fb067439": {
+  "en": "Listen",
+  "t": "듣기"
+ },
+ "c53d713d8faa": {
+  "en": "128Kbps Player",
+  "t": "128Kbps 플레이어"
+ },
+ "cadc6883f7fa": {
+  "en": "More information on the mainPage bottombar or VocaloidRadioApp.blogspot.com",
+  "t": "자세한 정보는 메인 페이지 하단 바 또는 VocaloidRadioApp.blogspot.com에서"
+ },
+ "cbb5e067ce07": {
+  "en": "Windows 7 gadgets",
+  "t": "Windows 7 가젯"
+ },
+ "d059ec8d8e5e": {
+  "en": "Song information is not available right now",
+  "t": "지금은 곡 정보를 가져올 수 없습니다"
+ },
+ "d2d915fd0bf1": {
+  "en": "Request Song",
+  "t": "곡 신청"
+ },
+ "d4c0f381f215": {
+  "en": "A second screen for the radio's website, featured pages, the developer blog and recent tracks.",
+  "t": "라디오 웹사이트, 추천 페이지, 개발 블로그, 최근 트랙을 위한 두 번째 화면."
+ },
+ "dca767e07a59": {
+  "en": "Volume Up",
+  "t": "볼륨 높이기"
+ },
+ "dd420b1d3a77": {
+  "en": "Played the stream through Windows Media Player.",
+  "t": "Windows Media Player로 스트림을 재생했습니다."
+ },
+ "de3c3f3e590e": {
+  "en": "Not Connected to any Network!",
+  "t": "어떤 네트워크에도 연결되어 있지 않습니다!"
+ },
+ "e01fa717bacc": {
+  "en": "Offline",
+  "t": "오프라인"
+ },
+ "e0612ffdbef1": {
+  "en": "The open source code of the Vocaloid Radio apps for Windows Phone, Windows, Android and the Windows 7 desktop, made by Deovandski in 2013 and 2014, with the apps rebuilt on the page so you can still listen.",
+  "t": "Windows Phone, Windows, Android, Windows 7 데스크톱용 Vocaloid Radio 앱의 오픈 소스 코드. Deovandski가 2013년과 2014년에 만들었고, 앱을 페이지 위에 다시 만들어 지금도 들을 수 있습니다."
+ },
+ "e382a160e140": {
+  "en": "Do not use copyrighted content, you may use public domain and some artworks like the Official Logo because we cannot find the author.",
+  "t": "저작권이 있는 콘텐츠는 쓰지 마세요. 퍼블릭 도메인과, 작가를 찾을 수 없는 공식 로고 같은 일부 아트워크는 써도 됩니다."
+ },
+ "e3a710dbe4eb": {
+  "en": "Pick an app and press Play. Each one is redrawn in HTML from its original layout and uses the app's own words. They all play the same live stream of <a href=\"https://vocaloidradio.com/\" translate=\"no\">Vocaloid Radio</a>. Just want the music? Open the <a href=\"/Vocaloid-Radio-Legacy/radio/\">plain radio player</a>.",
+  "t": "앱을 고르고 ‘재생’을 누르세요. 모두 원래 레이아웃을 바탕으로 HTML로 다시 그렸고, 앱에 있던 문구를 그대로 씁니다. 모두 <a href=\"https://vocaloidradio.com/\" translate=\"no\">Vocaloid Radio</a>의 같은 라이브 스트림을 재생합니다. 음악만 듣고 싶나요? <a href=\"/Vocaloid-Radio-Legacy/radio/\">간단한 라디오 플레이어</a>를 여세요."
+ },
+ "e3c44121d415": {
+  "en": "Radio is Streaming!",
+  "t": "라디오 스트리밍 중!"
+ },
+ "e43871739ced": {
+  "en": "<span data-rr-rate=\"\" translate=\"no\">192</span>kbps Player Status",
+  "t": "<span data-rr-rate=\"\" translate=\"no\">192</span>kbps 플레이어 상태"
+ },
+ "e6154dcb6063": {
+  "en": "Try the 2014 apps",
+  "t": "2014년 앱 써 보기"
+ },
+ "eec2f53a3406": {
+  "en": "A 128kbps player (\"best for 3G\") and a 192kbps player (\"best for WiFi/4G\").",
+  "t": "128kbps 플레이어(“3G에 최적”)와 192kbps 플레이어(“WiFi/4G에 최적”)."
+ },
+ "ef0d0bedaa59": {
+  "en": "Website, App Blog, Request Song and Featured Pages opened web pages inside the apps. The ones whose pages are gone are switched off.",
+  "t": "‘웹사이트’, ‘앱 블로그’, ‘곡 신청’, ‘추천 페이지’는 앱 안에서 웹 페이지를 열었습니다. 페이지가 사라진 것은 꺼 두었습니다."
+ },
+ "f04fda84497c": {
+  "en": "The page flowchart from the design notes.",
+  "t": "디자인 메모의 페이지 순서도."
+ },
+ "f0a458be60c8": {
+  "en": "Design notes and translation sheets",
+  "t": "디자인 메모와 번역 시트"
+ },
+ "f5976aebd920": {
+  "en": "Must be background capable media. Also must be able to handle changes in audio focus.",
+  "t": "백그라운드 재생이 가능한 미디어여야 합니다. 오디오 포커스의 변화도 처리할 수 있어야 합니다."
+ },
+ "f7763da159b1": {
+  "en": "The source code",
+  "t": "소스 코드"
+ },
+ "f7ee55fe18a1": {
+  "en": "App Version: 4.2",
+  "t": "앱 버전: 4.2"
+ },
+ "f82e3cacefd5": {
+  "en": "Start: main menu",
+  "t": "시작: 메인 메뉴"
+ },
+ "fa685d57615f": {
+  "en": "Three pages in the player: Radio Stream, Recent Songs and Vocaloid Radio.",
+  "t": "플레이어의 세 페이지: 라디오 스트림, 최근 곡, Vocaloid Radio."
+ },
+ "fa6bd59b0020": {
+  "en": "Volume started at 80 and moved in steps of 10.",
+  "t": "볼륨은 80에서 시작해 10씩 바뀌었습니다."
+ },
+ "fcf8b9aab188": {
+  "en": "Android source",
+  "t": "Android 소스"
+ },
+ "fd709421d226": {
+  "en": "Server Status",
+  "t": "서버 상태"
+ },
+ "ff234a99f925": {
+  "en": "Windows 7 gadget",
+  "t": "Windows 7 가젯"
  }
 }

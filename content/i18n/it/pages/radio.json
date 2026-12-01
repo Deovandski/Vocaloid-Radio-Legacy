@@ -1,0 +1,82 @@
+{
+ "12721938637c": {
+  "en": "Listening for",
+  "t": "In ascolto da"
+ },
+ "1df9630b59a7": {
+  "en": "Listen to Vocaloid Radio: one button, the current song, and it keeps playing when your phone is locked.",
+  "t": "Ascolta Vocaloid Radio: un pulsante, il brano attuale, e continua a suonare con il telefono bloccato."
+ },
+ "21d4d12d6c23": {
+  "en": "The radio's host is slow to answer. Still trying, no need to press again.",
+  "t": "L'host della radio è lento a rispondere. Sto ancora provando, non serve premere di nuovo."
+ },
+ "298c39056151": {
+  "en": "Playing",
+  "t": "In riproduzione"
+ },
+ "3b18e8e33250": {
+  "en": "Volume",
+  "t": "Volume"
+ },
+ "3e56348bc8ec": {
+  "en": "Filling the buffer",
+  "t": "Riempimento del buffer"
+ },
+ "41edc0ac1b41": {
+  "en": "Your connection",
+  "t": "La tua connessione"
+ },
+ "55ca69ec12d7": {
+  "en": "It keeps playing when you lock your phone or switch apps. Install it from Settings (the gear) to keep it on your home screen.",
+  "t": "Continua a suonare quando blocchi il telefono o cambi app. Installala da Impostazioni (l'ingranaggio) per tenerla nella schermata Home."
+ },
+ "58dfde610c52": {
+  "en": "Starting the stream",
+  "t": "Avvio dello streaming"
+ },
+ "68b0ab5b1850": {
+  "en": "Stream quality",
+  "t": "Qualità dello streaming"
+ },
+ "6a6cadeac938": {
+  "en": "Pauses to buffer",
+  "t": "Pause per il buffer"
+ },
+ "71ec328b861a": {
+  "en": "Connecting to the radio",
+  "t": "Connessione alla radio"
+ },
+ "8b9e94913a84": {
+  "en": "Reconnects",
+  "t": "Riconnessioni"
+ },
+ "98ac7950da35": {
+  "en": "Listeners <span data-rr-listeners=\"\" translate=\"no\">–</span>",
+  "t": "Ascoltatori <span data-rr-listeners=\"\" translate=\"no\">–</span>"
+ },
+ "9cf421967c11": {
+  "en": "Listen in the 2014 apps instead",
+  "t": "Ascolta invece nelle app del 2014"
+ },
+ "ac8b034f721e": {
+  "en": "Recent songs",
+  "t": "Brani recenti"
+ },
+ "c9708425fd65": {
+  "en": "Stream details",
+  "t": "Dettagli dello streaming"
+ },
+ "d0c9fd5c7af7": {
+  "en": "Radio · Vocaloid Radio Legacy",
+  "t": "Radio · Vocaloid Radio Legacy"
+ },
+ "dcc59de03e1c": {
+  "en": "Time to start",
+  "t": "Tempo di avvio"
+ },
+ "fbe44dde743a": {
+  "en": "Buffer ahead",
+  "t": "Buffer disponibile"
+ }
+}

@@ -1,0 +1,82 @@
+{
+ "12721938637c": {
+  "en": "Listening for",
+  "t": "청취 시간"
+ },
+ "1df9630b59a7": {
+  "en": "Listen to Vocaloid Radio: one button, the current song, and it keeps playing when your phone is locked.",
+  "t": "Vocaloid Radio 듣기: 버튼 하나, 현재 곡, 그리고 휴대폰을 잠가도 계속 재생됩니다."
+ },
+ "21d4d12d6c23": {
+  "en": "The radio's host is slow to answer. Still trying, no need to press again.",
+  "t": "라디오 호스트의 응답이 느립니다. 계속 시도하고 있으니 다시 누를 필요 없습니다."
+ },
+ "298c39056151": {
+  "en": "Playing",
+  "t": "재생 중"
+ },
+ "3b18e8e33250": {
+  "en": "Volume",
+  "t": "볼륨"
+ },
+ "3e56348bc8ec": {
+  "en": "Filling the buffer",
+  "t": "버퍼를 채우는 중"
+ },
+ "41edc0ac1b41": {
+  "en": "Your connection",
+  "t": "내 연결"
+ },
+ "55ca69ec12d7": {
+  "en": "It keeps playing when you lock your phone or switch apps. Install it from Settings (the gear) to keep it on your home screen.",
+  "t": "휴대폰을 잠그거나 앱을 전환해도 계속 재생됩니다. 설정(톱니바퀴)에서 설치하면 홈 화면에 둘 수 있습니다."
+ },
+ "58dfde610c52": {
+  "en": "Starting the stream",
+  "t": "스트림 시작 중"
+ },
+ "68b0ab5b1850": {
+  "en": "Stream quality",
+  "t": "스트림 음질"
+ },
+ "6a6cadeac938": {
+  "en": "Pauses to buffer",
+  "t": "버퍼링으로 멈춘 횟수"
+ },
+ "71ec328b861a": {
+  "en": "Connecting to the radio",
+  "t": "라디오에 연결하는 중"
+ },
+ "8b9e94913a84": {
+  "en": "Reconnects",
+  "t": "재연결 횟수"
+ },
+ "98ac7950da35": {
+  "en": "Listeners <span data-rr-listeners=\"\" translate=\"no\">–</span>",
+  "t": "청취자 <span data-rr-listeners=\"\" translate=\"no\">–</span>"
+ },
+ "9cf421967c11": {
+  "en": "Listen in the 2014 apps instead",
+  "t": "대신 2014년 앱으로 듣기"
+ },
+ "ac8b034f721e": {
+  "en": "Recent songs",
+  "t": "최근 곡"
+ },
+ "c9708425fd65": {
+  "en": "Stream details",
+  "t": "스트림 정보"
+ },
+ "d0c9fd5c7af7": {
+  "en": "Radio · Vocaloid Radio Legacy",
+  "t": "라디오 · Vocaloid Radio Legacy"
+ },
+ "dcc59de03e1c": {
+  "en": "Time to start",
+  "t": "시작까지 걸린 시간"
+ },
+ "fbe44dde743a": {
+  "en": "Buffer ahead",
+  "t": "남은 버퍼"
+ }
+}

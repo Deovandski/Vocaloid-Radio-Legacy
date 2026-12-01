@@ -1,14 +1,462 @@
 {
+ "01ab010eb21f": {
+  "en": "Dev Blog",
+  "t": "Blog de desarrollo"
+ },
+ "01cfaaf0ed27": {
+  "en": "<strong>The radio.</strong> Nothing is asked of the radio until you press Play. After that, your browser connects to the radio's host (<span translate=\"no\">vocaloid.radioca.st</span>) for the sound, and asks it for the song title every 20 seconds while a player is on screen (once a minute in the background, so your lock screen shows the song). That host sees your IP address, like any website you visit. Pressing Stop ends both. The list of recent songs lives in the page only and is gone when you leave.",
+  "t": "<strong>La radio.</strong> No se le pide nada a la radio hasta que pulsas Reproducir. Después, tu navegador se conecta al servidor de la radio (<span translate=\"no\">vocaloid.radioca.st</span>) para recibir el sonido y le pide el título de la canción cada 20 segundos mientras haya un reproductor en pantalla (una vez por minuto en segundo plano, para que la pantalla de bloqueo muestre la canción). Ese servidor ve tu dirección IP, como cualquier sitio web que visitas. Pulsar Detener termina ambas cosas. La lista de canciones recientes vive solo en la página y desaparece cuando te vas."
+ },
+ "01e41dd862e6": {
+  "en": "Waiting for Buffer...",
+  "t": "Esperando el búfer..."
+ },
+ "028cc16913d0": {
+  "en": "Must have the 128kbps and 192kbps streams with current track, RSS Feed and Recent Songs widgets.",
+  "t": "Debe tener las emisiones de 128kbps y 192kbps con los widgets de pista actual, feed RSS y canciones recientes."
+ },
+ "0685954e1c12": {
+  "en": "Current listeners <span data-rr-listeners=\"\" translate=\"no\">–</span>",
+  "t": "Oyentes ahora <span data-rr-listeners=\"\" translate=\"no\">–</span>"
+ },
+ "070ec2d5d49d": {
+  "en": "App Blog",
+  "t": "Blog de la app"
+ },
+ "08a6a2b0bda6": {
+  "en": "<span data-rr-rate=\"\" translate=\"no\">192</span>kbps Stream Status",
+  "t": "Estado de la emisión de <span data-rr-rate=\"\" translate=\"no\">192</span>kbps"
+ },
  "0a4470d64e9d": {
   "en": "Skip to content",
   "t": "Saltar al contenido"
+ },
+ "0a99cf7d2b6a": {
+  "en": "Version 1.0, written in C# with Xamarin, for Android 4.0.3 and newer.",
+  "t": "Versión 1.0, escrita en C# con Xamarin, para Android 4.0.3 y posteriores."
  },
  "0c8df973e24e": {
   "en": "Your Language and Text size choices are saved in this browser only, so the site remembers them next time. They never leave your device.",
   "t": "Tus elecciones de Idioma y Tamaño del texto se guardan solo en este navegador, para que el sitio las recuerde la próxima vez. Nunca salen de tu dispositivo."
  },
+ "12569cd097d4": {
+  "en": "VR App Version 1.0",
+  "t": "App VR versión 1.0"
+ },
+ "12fa5e6712a4": {
+  "en": "Connection lost. Trying again...",
+  "t": "Conexión perdida. Reintentando..."
+ },
+ "134cfcbe9f2c": {
+  "en": "Volume Down",
+  "t": "Bajar volumen"
+ },
+ "1928f95c598b": {
+  "en": "Android",
+  "t": "Android"
+ },
+ "1a1737000f52": {
+  "en": "The station is run by its own team, not by this site. If it helps your day, <a href=\"https://ko-fi.com/vocaloidradio\">support the station</a>.",
+  "t": "La emisora la lleva su propio equipo, no este sitio. Si te alegra el día, <a href=\"https://ko-fi.com/vocaloidradio\">apoya a la emisora</a>."
+ },
+ "1e218a9ca5c9": {
+  "en": "The main app. Versions 1.0.1 to 3.1 were for Windows Phone 8.0 and started from Windows Phone App Studio. Versions 4 to 4.2 were rewritten as one universal app for Windows Phone 8.1 and Windows 8.1.",
+  "t": "La app principal. Las versiones 1.0.1 a 3.1 eran para Windows Phone 8.0 y partieron de Windows Phone App Studio. Las versiones 4 a 4.2 se reescribieron como una sola app universal para Windows Phone 8.1 y Windows 8.1."
+ },
+ "20004ef5c172": {
+  "en": "Windows 7 gadgets, versions 2.2 and 3.1",
+  "t": "Gadgets de Windows 7, versiones 2.2 y 3.1"
+ },
+ "2222fa5af601": {
+  "en": "Vocaloid Radio",
+  "t": "Vocaloid Radio"
+ },
+ "23a2344686ae": {
+  "en": "In 2014 the radio had a 128kbps and a 192kbps stream, and the apps let you choose. Today it has one stream, so both players play the same one.",
+  "t": "En 2014 la radio tenía una emisión de 128kbps y otra de 192kbps, y las apps te dejaban elegir. Hoy tiene una sola, así que los dos reproductores reproducen la misma."
+ },
+ "23adf7c19bb5": {
+  "en": "Version 1.0 for Android. Play and Stop at the top, the song below, and App Information for the second screen.",
+  "t": "Versión 1.0 para Android. Reproducir y Detener arriba, la canción debajo e Información de la app para la segunda pantalla."
+ },
+ "258af7cc1877": {
+  "en": "Could not connect to Stream...",
+  "t": "No se pudo conectar con la emisión..."
+ },
+ "262d5751c219": {
+  "en": "Everything is in the <a href=\"https://github.com/Deovandski/Vocaloid-Radio-Legacy/tree/main/Legacy\"><code>Legacy</code> folder</a>, as it was written. The code is under the <a href=\"https://github.com/Deovandski/Vocaloid-Radio-Legacy/blob/main/LICENSE\">MIT license</a>.",
+  "t": "Todo está en la <a href=\"https://github.com/Deovandski/Vocaloid-Radio-Legacy/tree/main/Legacy\">carpeta <code>Legacy</code></a>, tal como se escribió. El código está bajo la <a href=\"https://github.com/Deovandski/Vocaloid-Radio-Legacy/blob/main/LICENSE\">licencia MIT</a>."
+ },
+ "26ba95c4e9ea": {
+  "en": "What was left out",
+  "t": "Lo que se dejó fuera"
+ },
+ "2865b6362b37": {
+  "en": "Windows Phone",
+  "t": "Windows Phone"
+ },
+ "28a2f188f223": {
+  "en": "Kept playing in the background, with its own audio task.",
+  "t": "Seguía sonando en segundo plano, con su propia tarea de audio."
+ },
+ "2dc507fb3f14": {
+  "en": "192kbps = best for WiFi/4G",
+  "t": "192kbps = lo mejor para WiFi/4G"
+ },
+ "2e8a57cc5c47": {
+  "en": "Website",
+  "t": "Sitio web"
+ },
+ "30d40f399c14": {
+  "en": "A background service that handles audio focus, keeps Wi-Fi awake and answers the lock screen's media buttons.",
+  "t": "Un servicio en segundo plano que gestiona el foco de audio, mantiene el Wi-Fi despierto y responde a los botones multimedia de la pantalla de bloqueo."
+ },
+ "468ddb141a60": {
+  "en": "The Vocaloid Radio apps, kept and playable",
+  "t": "Las apps de Vocaloid Radio, conservadas y todavía sonando"
+ },
+ "47cc70aa17cd": {
+  "en": "The apps showed album art and a list of recent songs from the radio host's widgets. Those widgets are not used here: the players show the current song, and list the songs heard since you pressed Play.",
+  "t": "Las apps mostraban la carátula del álbum y una lista de canciones recientes desde los widgets del servidor de la radio. Esos widgets no se usan aquí: los reproductores muestran la canción actual y enumeran las canciones escuchadas desde que pulsaste Reproducir."
+ },
+ "4808c01e3ca5": {
+  "en": "Radio Stream",
+  "t": "Emisión de radio"
+ },
+ "491e497f8459": {
+  "en": "The app's page flowchart: Main Menu, then Stream Selection, then the 128kbps Player or the 192kbps Player. A note says all other pages must open from the app's bottom bar on the Main Menu, or from buttons that open a second frame.",
+  "t": "El diagrama de flujo de las páginas de la app: Menú principal, luego Selección de emisión, luego el Reproductor de 128kbps o el Reproductor de 192kbps. Una nota dice que todas las demás páginas deben abrirse desde la barra inferior de la app en el Menú principal, o desde botones que abren un segundo marco."
+ },
+ "4a7f7912c1cc": {
+  "en": "In 2013 and 2014, Deovandski built the apps for <span translate=\"no\">Vocaloid Radio</span>, a fan-run internet radio: for Windows Phone, Windows 8.1, Android and the Windows 7 desktop. The stores and the phones are gone. The code is now open, and the apps are rebuilt here so the radio still plays.",
+  "t": "En 2013 y 2014, Deovandski creó las apps de <span translate=\"no\">Vocaloid Radio</span>, una radio por internet hecha por fans: para Windows Phone, Windows 8.1, Android y el escritorio de Windows 7. Las tiendas y los teléfonos ya no existen. Ahora el código es abierto, y las apps se han reconstruido aquí para que la radio siga sonando."
+ },
+ "4aa8f786f10d": {
+  "en": "Play and Stop, with the 128kbps stream.",
+  "t": "Reproducir y Detener, con la emisión de 128kbps."
+ },
+ "4df02cc740c3": {
+  "en": "To open without a connection, the site saves copies of the pages you visit, with their styles and scripts, in your browser's storage. Images are never saved. The copies stay on your device and are never sent anywhere; clearing the site's data removes them.",
+  "t": "Para abrirse sin conexión, el sitio guarda copias de las páginas que visitas, con sus estilos y scripts, en el almacenamiento de tu navegador. Las imágenes nunca se guardan. Las copias se quedan en tu dispositivo y nunca se envían a ningún sitio; al borrar los datos del sitio se eliminan."
+ },
+ "4f94c7409555": {
+  "en": "Listen now",
+  "t": "Escuchar ahora"
+ },
+ "502a1ba7942a": {
+  "en": "A flyout with the recent songs.",
+  "t": "Un panel desplegable con las canciones recientes."
+ },
+ "55e92c75eaa7": {
+  "en": "Server is <span data-rr-server=\"\">–</span>",
+  "t": "El servidor está <span data-rr-server=\"\">–</span>"
+ },
+ "56af74e757eb": {
+  "en": "Windows Phone 8.1 and Windows 8.1 app, version 4.2",
+  "t": "App para Windows Phone 8.1 y Windows 8.1, versión 4.2"
+ },
  "5a8495c646df": {
   "en": "This website has no cookies, no analytics and no ads. It's hosted on GitHub Pages, so <a href=\"https://docs.github.com/site-policy/privacy-policies/github-general-privacy-statement\">GitHub</a> sees your IP address when it sends you the page. Questions go to <a href=\"https://github.com/Deovandski/Vocaloid-Radio-Legacy/issues\">GitHub issues</a>.",
   "t": "Este sitio no tiene cookies, ni analíticas, ni anuncios. Está alojado en GitHub Pages, así que <a href=\"https://docs.github.com/site-policy/privacy-policies/github-general-privacy-statement\">GitHub</a> ve tu dirección IP cuando te envía la página. Las preguntas, en las <a href=\"https://github.com/Deovandski/Vocaloid-Radio-Legacy/issues\">incidencias de GitHub</a>."
+ },
+ "5b1383e0a9dc": {
+  "en": "Volume <span data-rr-volume=\"\" translate=\"no\">80</span>",
+  "t": "Volumen <span data-rr-volume=\"\" translate=\"no\">80</span>"
+ },
+ "5d12bd53552c": {
+  "en": "Play",
+  "t": "Reproducir"
+ },
+ "5fea94b3556c": {
+  "en": "You may display Ads but they must not be in the way of the user control.",
+  "t": "Puedes mostrar anuncios, pero no deben estorbar el control del usuario."
+ },
+ "6628ce7a4839": {
+  "en": "Turn off Vocaloid Radio",
+  "t": "Apagar Vocaloid Radio"
+ },
+ "6b395f7da3a3": {
+  "en": "Radio is Opening!",
+  "t": "¡La radio se está abriendo!"
+ },
+ "6d6df1a54f5e": {
+  "en": "Gadget source",
+  "t": "Código de los gadgets"
+ },
+ "6e13624eb642": {
+  "en": "Which app to show",
+  "t": "Qué app mostrar"
+ },
+ "6ef2dc2466f0": {
+  "en": "Open source · 2013 to 2014",
+  "t": "Código abierto · 2013 a 2014"
+ },
+ "74136a259a06": {
+  "en": "Read the source code",
+  "t": "Leer el código fuente"
+ },
+ "7bdb659fc26b": {
+  "en": "Android app, version 1.0",
+  "t": "App para Android, versión 1.0"
+ },
+ "7c8fb7047f3c": {
+  "en": "Vocaloid Radio Legacy",
+  "t": "Vocaloid Radio Legacy"
+ },
+ "8026ab32f342": {
+  "en": "Version 4.2 for Windows Phone 8.1. Open Radio Stream, pick a player, then press Play. The phone's Back key works.",
+  "t": "Versión 4.2 para Windows Phone 8.1. Abre Emisión de radio, elige un reproductor y pulsa Reproducir. La tecla Atrás del teléfono funciona."
+ },
+ "852d92045491": {
+  "en": "Windows Phone and Windows 8.1",
+  "t": "Windows Phone y Windows 8.1"
+ },
+ "85b3ddd34b8a": {
+  "en": "Press Play to see the current song",
+  "t": "Pulsa Reproducir para ver la canción actual"
+ },
+ "873f2844cbb2": {
+  "en": "Network detected",
+  "t": "Red detectada"
+ },
+ "8ae0cff66798": {
+  "en": "Text in English, Spanish, Italian and Brazilian Portuguese.",
+  "t": "Texto en inglés, español, italiano y portugués de Brasil."
+ },
+ "91f58a2bcac7": {
+  "en": "Windows Phone source",
+  "t": "Código de Windows Phone"
+ },
+ "932c566908b3": {
+  "en": "192Kbps Player",
+  "t": "Reproductor de 192Kbps"
+ },
+ "95345e276ffb": {
+  "en": "Donate",
+  "t": "Donar"
+ },
+ "9817a18bb1e2": {
+  "en": "Recent Tracks",
+  "t": "Pistas recientes"
+ },
+ "9abad9b596d0": {
+  "en": "Deovandski wrote these rules in September 2014 for anyone building another Vocaloid Radio app. These are the main ones, quoted from <a href=\"https://github.com/Deovandski/Vocaloid-Radio-Legacy/tree/main/Legacy/Docs\">his notes</a>.",
+  "t": "Deovandski escribió estas reglas en septiembre de 2014 para quien fuera a crear otra app de Vocaloid Radio. Estas son las principales, citadas de <a href=\"https://github.com/Deovandski/Vocaloid-Radio-Legacy/tree/main/Legacy/Docs\">sus notas</a>."
+ },
+ "9e14660edf31": {
+  "en": "Turn on Vocaloid Radio",
+  "t": "Encender Vocaloid Radio"
+ },
+ "9e253470c876": {
+  "en": "Stop",
+  "t": "Detener"
+ },
+ "a037b154ca2f": {
+  "en": "Home: first screen",
+  "t": "Inicio: primera pantalla"
+ },
+ "a05175f54dda": {
+  "en": "The design rules",
+  "t": "Las reglas de diseño"
+ },
+ "a07d928061f1": {
+  "en": "Small desktop gadgets, based on David Gevaerts' radio gadget. Version 2.2 was one Full gadget. Version 3.1 split it in two: a Player gadget and an Info gadget.",
+  "t": "Pequeños gadgets de escritorio, basados en el gadget de radio de David Gevaerts. La versión 2.2 era un solo gadget Completo. La versión 3.1 lo dividió en dos: un gadget Reproductor y un gadget Info."
+ },
+ "a1da3dbc7f0d": {
+  "en": "Player and stream status in plain words, from \"Verifying Internet\" to \"Radio is Streaming!\".",
+  "t": "Estado del reproductor y de la emisión en palabras sencillas, de «Verifying Internet» a «Radio is Streaming!»."
+ },
+ "a24f4772b2d0": {
+  "en": "<span aria-hidden=\"true\">▶</span>Play",
+  "t": "<span aria-hidden=\"true\">▶</span>Reproducir"
+ },
+ "a2ce752a20ee": {
+  "en": "Songs show up here as they play.",
+  "t": "Las canciones aparecen aquí a medida que suenan."
+ },
+ "a571dfbd5013": {
+  "en": "Radio is Off. Press Play!",
+  "t": "La radio está apagada. ¡Pulsa Reproducir!"
+ },
+ "a67f73a52076": {
+  "en": "App must show a page with Technical Information where the user can see what is going on with server side issues (When the radio is offline.)",
+  "t": "La app debe mostrar una página de Información técnica donde el usuario pueda ver qué ocurre con los problemas del lado del servidor (cuando la radio está fuera de línea)."
+ },
+ "add11946ccd1": {
+  "en": "Recent Songs",
+  "t": "Canciones recientes"
+ },
+ "b0236b14e9b7": {
+  "en": "128kbps = best for 3G",
+  "t": "128kbps = lo mejor para 3G"
+ },
+ "b2f1287bf0d4": {
+  "en": "Issues? Please check your connection or try the other stream.",
+  "t": "¿Problemas? Comprueba tu conexión o prueba la otra emisión."
+ },
+ "b41e3ed52086": {
+  "en": "<span aria-hidden=\"true\">■</span>Stop",
+  "t": "<span aria-hidden=\"true\">■</span>Detener"
+ },
+ "b52b36b7269f": {
+  "en": "Back",
+  "t": "Atrás"
+ },
+ "b53f781d5a20": {
+  "en": "This is a memorial, not a product. <span translate=\"no\">Vocaloid Radio</span> belongs to its team, and VOCALOID is a trademark of Yamaha Corporation. This site is not affiliated with either.",
+  "t": "Esto es un homenaje, no un producto. <span translate=\"no\">Vocaloid Radio</span> pertenece a su equipo, y VOCALOID es una marca registrada de Yamaha Corporation. Este sitio no está afiliado a ninguno de los dos."
+ },
+ "b7a351e7c066": {
+  "en": "App Information",
+  "t": "Información de la app"
+ },
+ "b89135c34dc7": {
+  "en": "Signing keys, certificates and store identities are not in the repository, and the store and ad IDs in the code now read <code>REDACTED</code>. Pictures are left out too: the apps used fan art and banners that belong to other people. Built files and other people's libraries are not included. The full list is in the <a href=\"https://github.com/Deovandski/Vocaloid-Radio-Legacy/blob/main/Legacy/README.md\">Legacy read-me</a>.",
+  "t": "Las claves de firma, los certificados y las identidades de tienda no están en el repositorio, y los ID de tienda y de anuncios del código ahora dicen <code>REDACTED</code>. Las imágenes también se dejaron fuera: las apps usaban fan art y banners que pertenecen a otras personas. No se incluyen archivos compilados ni bibliotecas de terceros. La lista completa está en el <a href=\"https://github.com/Deovandski/Vocaloid-Radio-Legacy/blob/main/Legacy/README.md\">léeme de Legacy</a>."
+ },
+ "b92af10f4606": {
+  "en": "Windows Phone 8.0 apps, versions 2.5.1, 3 and 3.1",
+  "t": "Apps para Windows Phone 8.0, versiones 2.5.1, 3 y 3.1"
+ },
+ "b9bc14a8dc3e": {
+  "en": "You must globalize your app! Localization is also important but not necessary at this moment.",
+  "t": "¡Debes globalizar tu app! La localización también es importante, pero no es necesaria en este momento."
+ },
+ "bf388b2a464d": {
+  "en": "Featured Pages",
+  "t": "Páginas destacadas"
+ },
+ "c239d9208850": {
+  "en": "App version must be displayed on the main menu or about pages.",
+  "t": "La versión de la app debe mostrarse en el menú principal o en las páginas «acerca de»."
+ },
+ "c362c04996f2": {
+  "en": "The Full gadget, version 2.2, for the Windows 7 desktop, drawn at twice its size. PL opens the recent songs, then play or stop, volume down and volume up.",
+  "t": "El gadget Completo, versión 2.2, para el escritorio de Windows 7, dibujado al doble de su tamaño. PL abre las canciones recientes; después vienen reproducir o detener, bajar volumen y subir volumen."
+ },
+ "c3e839df6084": {
+  "en": "Online",
+  "t": "En línea"
+ },
+ "c518fb067439": {
+  "en": "Listen",
+  "t": "Escuchar"
+ },
+ "c53d713d8faa": {
+  "en": "128Kbps Player",
+  "t": "Reproductor de 128Kbps"
+ },
+ "cadc6883f7fa": {
+  "en": "More information on the mainPage bottombar or VocaloidRadioApp.blogspot.com",
+  "t": "Más información en la barra inferior de la página principal o en VocaloidRadioApp.blogspot.com"
+ },
+ "cbb5e067ce07": {
+  "en": "Windows 7 gadgets",
+  "t": "Gadgets de Windows 7"
+ },
+ "d059ec8d8e5e": {
+  "en": "Song information is not available right now",
+  "t": "La información de la canción no está disponible ahora"
+ },
+ "d2d915fd0bf1": {
+  "en": "Request Song",
+  "t": "Pedir canción"
+ },
+ "d4c0f381f215": {
+  "en": "A second screen for the radio's website, featured pages, the developer blog and recent tracks.",
+  "t": "Una segunda pantalla para el sitio web de la radio, las páginas destacadas, el blog de desarrollo y las pistas recientes."
+ },
+ "dca767e07a59": {
+  "en": "Volume Up",
+  "t": "Subir volumen"
+ },
+ "dd420b1d3a77": {
+  "en": "Played the stream through Windows Media Player.",
+  "t": "Reproducían la emisión con Windows Media Player."
+ },
+ "de3c3f3e590e": {
+  "en": "Not Connected to any Network!",
+  "t": "¡Sin conexión a ninguna red!"
+ },
+ "e01fa717bacc": {
+  "en": "Offline",
+  "t": "Sin conexión"
+ },
+ "e0612ffdbef1": {
+  "en": "The open source code of the Vocaloid Radio apps for Windows Phone, Windows, Android and the Windows 7 desktop, made by Deovandski in 2013 and 2014, with the apps rebuilt on the page so you can still listen.",
+  "t": "El código abierto de las apps de Vocaloid Radio para Windows Phone, Windows, Android y el escritorio de Windows 7, hechas por Deovandski en 2013 y 2014, con las apps reconstruidas en la página para que puedas seguir escuchando."
+ },
+ "e382a160e140": {
+  "en": "Do not use copyrighted content, you may use public domain and some artworks like the Official Logo because we cannot find the author.",
+  "t": "No uses contenido con derechos de autor; puedes usar dominio público y algunas ilustraciones, como el Logo Oficial, porque no podemos encontrar al autor."
+ },
+ "e3a710dbe4eb": {
+  "en": "Pick an app and press Play. Each one is redrawn in HTML from its original layout and uses the app's own words. They all play the same live stream of <a href=\"https://vocaloidradio.com/\" translate=\"no\">Vocaloid Radio</a>. Just want the music? Open the <a href=\"/Vocaloid-Radio-Legacy/radio/\">plain radio player</a>.",
+  "t": "Elige una app y pulsa Reproducir. Cada una está redibujada en HTML a partir de su diseño original y usa las palabras de la propia app. Todas reproducen la misma emisión en directo de <a href=\"https://vocaloidradio.com/\" translate=\"no\">Vocaloid Radio</a>. ¿Solo quieres la música? Abre el <a href=\"/Vocaloid-Radio-Legacy/radio/\">reproductor de radio sencillo</a>."
+ },
+ "e3c44121d415": {
+  "en": "Radio is Streaming!",
+  "t": "¡La radio está emitiendo!"
+ },
+ "e43871739ced": {
+  "en": "<span data-rr-rate=\"\" translate=\"no\">192</span>kbps Player Status",
+  "t": "Estado del reproductor de <span data-rr-rate=\"\" translate=\"no\">192</span>kbps"
+ },
+ "e6154dcb6063": {
+  "en": "Try the 2014 apps",
+  "t": "Prueba las apps de 2014"
+ },
+ "eec2f53a3406": {
+  "en": "A 128kbps player (\"best for 3G\") and a 192kbps player (\"best for WiFi/4G\").",
+  "t": "Un reproductor de 128kbps («lo mejor para 3G») y un reproductor de 192kbps («lo mejor para WiFi/4G»)."
+ },
+ "ef0d0bedaa59": {
+  "en": "Website, App Blog, Request Song and Featured Pages opened web pages inside the apps. The ones whose pages are gone are switched off.",
+  "t": "Sitio web, Blog de la app, Pedir canción y Páginas destacadas abrían páginas web dentro de las apps. Los que ya no tienen página están desactivados."
+ },
+ "f04fda84497c": {
+  "en": "The page flowchart from the design notes.",
+  "t": "El diagrama de flujo de páginas de las notas de diseño."
+ },
+ "f0a458be60c8": {
+  "en": "Design notes and translation sheets",
+  "t": "Notas de diseño y hojas de traducción"
+ },
+ "f5976aebd920": {
+  "en": "Must be background capable media. Also must be able to handle changes in audio focus.",
+  "t": "Debe ser un medio capaz de sonar en segundo plano. También debe poder gestionar los cambios en el foco de audio."
+ },
+ "f7763da159b1": {
+  "en": "The source code",
+  "t": "El código fuente"
+ },
+ "f7ee55fe18a1": {
+  "en": "App Version: 4.2",
+  "t": "Versión de la app: 4.2"
+ },
+ "f82e3cacefd5": {
+  "en": "Start: main menu",
+  "t": "Inicio: menú principal"
+ },
+ "fa685d57615f": {
+  "en": "Three pages in the player: Radio Stream, Recent Songs and Vocaloid Radio.",
+  "t": "Tres páginas en el reproductor: Emisión de radio, Canciones recientes y Vocaloid Radio."
+ },
+ "fa6bd59b0020": {
+  "en": "Volume started at 80 and moved in steps of 10.",
+  "t": "El volumen empezaba en 80 y cambiaba de 10 en 10."
+ },
+ "fcf8b9aab188": {
+  "en": "Android source",
+  "t": "Código de Android"
+ },
+ "fd709421d226": {
+  "en": "Server Status",
+  "t": "Estado del servidor"
+ },
+ "ff234a99f925": {
+  "en": "Windows 7 gadget",
+  "t": "Gadget de Windows 7"
  }
 }

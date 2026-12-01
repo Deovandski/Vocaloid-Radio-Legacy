@@ -1,0 +1,82 @@
+{
+ "12721938637c": {
+  "en": "Listening for",
+  "t": "Lama mendengarkan"
+ },
+ "1df9630b59a7": {
+  "en": "Listen to Vocaloid Radio: one button, the current song, and it keeps playing when your phone is locked.",
+  "t": "Dengarkan Vocaloid Radio: satu tombol, lagu saat ini, dan tetap memutar saat ponsel Anda terkunci."
+ },
+ "21d4d12d6c23": {
+  "en": "The radio's host is slow to answer. Still trying, no need to press again.",
+  "t": "Host radio lambat menjawab. Masih mencoba, tidak perlu menekan lagi."
+ },
+ "298c39056151": {
+  "en": "Playing",
+  "t": "Sedang memutar"
+ },
+ "3b18e8e33250": {
+  "en": "Volume",
+  "t": "Volume"
+ },
+ "3e56348bc8ec": {
+  "en": "Filling the buffer",
+  "t": "Mengisi buffer"
+ },
+ "41edc0ac1b41": {
+  "en": "Your connection",
+  "t": "Koneksi Anda"
+ },
+ "55ca69ec12d7": {
+  "en": "It keeps playing when you lock your phone or switch apps. Install it from Settings (the gear) to keep it on your home screen.",
+  "t": "Tetap memutar saat Anda mengunci ponsel atau berpindah aplikasi. Pasang dari Pengaturan (ikon roda gigi) agar ada di layar utama Anda."
+ },
+ "58dfde610c52": {
+  "en": "Starting the stream",
+  "t": "Memulai siaran"
+ },
+ "68b0ab5b1850": {
+  "en": "Stream quality",
+  "t": "Kualitas siaran"
+ },
+ "6a6cadeac938": {
+  "en": "Pauses to buffer",
+  "t": "Jeda untuk buffer"
+ },
+ "71ec328b861a": {
+  "en": "Connecting to the radio",
+  "t": "Menghubungkan ke radio"
+ },
+ "8b9e94913a84": {
+  "en": "Reconnects",
+  "t": "Sambung ulang"
+ },
+ "98ac7950da35": {
+  "en": "Listeners <span data-rr-listeners=\"\" translate=\"no\">–</span>",
+  "t": "Pendengar <span data-rr-listeners=\"\" translate=\"no\">–</span>"
+ },
+ "9cf421967c11": {
+  "en": "Listen in the 2014 apps instead",
+  "t": "Dengarkan di aplikasi 2014 saja"
+ },
+ "ac8b034f721e": {
+  "en": "Recent songs",
+  "t": "Lagu terbaru"
+ },
+ "c9708425fd65": {
+  "en": "Stream details",
+  "t": "Detail siaran"
+ },
+ "d0c9fd5c7af7": {
+  "en": "Radio · Vocaloid Radio Legacy",
+  "t": "Radio · Vocaloid Radio Legacy"
+ },
+ "dcc59de03e1c": {
+  "en": "Time to start",
+  "t": "Waktu sampai mulai"
+ },
+ "fbe44dde743a": {
+  "en": "Buffer ahead",
+  "t": "Buffer di depan"
+ }
+}

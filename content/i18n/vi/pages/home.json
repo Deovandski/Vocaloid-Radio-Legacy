@@ -1,14 +1,462 @@
 {
+ "01ab010eb21f": {
+  "en": "Dev Blog",
+  "t": "Blog nhà phát triển"
+ },
+ "01cfaaf0ed27": {
+  "en": "<strong>The radio.</strong> Nothing is asked of the radio until you press Play. After that, your browser connects to the radio's host (<span translate=\"no\">vocaloid.radioca.st</span>) for the sound, and asks it for the song title every 20 seconds while a player is on screen (once a minute in the background, so your lock screen shows the song). That host sees your IP address, like any website you visit. Pressing Stop ends both. The list of recent songs lives in the page only and is gone when you leave.",
+  "t": "<strong>Đài radio.</strong> Không có gì được yêu cầu từ đài cho đến khi bạn nhấn Phát. Sau đó, trình duyệt của bạn kết nối tới máy chủ của đài (<span translate=\"no\">vocaloid.radioca.st</span>) để lấy âm thanh, và hỏi tên bài hát mỗi 20 giây khi trình phát đang ở trên màn hình (mỗi phút một lần khi chạy nền, để màn hình khóa hiển thị bài hát). Máy chủ đó thấy địa chỉ IP của bạn, giống như mọi trang web bạn truy cập. Nhấn Dừng sẽ kết thúc cả hai. Danh sách bài hát gần đây chỉ tồn tại trong trang và biến mất khi bạn rời đi."
+ },
+ "01e41dd862e6": {
+  "en": "Waiting for Buffer...",
+  "t": "Đang chờ bộ đệm..."
+ },
+ "028cc16913d0": {
+  "en": "Must have the 128kbps and 192kbps streams with current track, RSS Feed and Recent Songs widgets.",
+  "t": "Phải có các luồng 128kbps và 192kbps cùng các widget bản nhạc hiện tại, nguồn cấp RSS và bài hát gần đây."
+ },
+ "0685954e1c12": {
+  "en": "Current listeners <span data-rr-listeners=\"\" translate=\"no\">–</span>",
+  "t": "Người đang nghe <span data-rr-listeners=\"\" translate=\"no\">–</span>"
+ },
+ "070ec2d5d49d": {
+  "en": "App Blog",
+  "t": "Blog ứng dụng"
+ },
+ "08a6a2b0bda6": {
+  "en": "<span data-rr-rate=\"\" translate=\"no\">192</span>kbps Stream Status",
+  "t": "Trạng thái luồng <span data-rr-rate=\"\" translate=\"no\">192</span>kbps"
+ },
  "0a4470d64e9d": {
   "en": "Skip to content",
   "t": "Chuyển đến nội dung"
+ },
+ "0a99cf7d2b6a": {
+  "en": "Version 1.0, written in C# with Xamarin, for Android 4.0.3 and newer.",
+  "t": "Phiên bản 1.0, viết bằng C# với Xamarin, cho Android 4.0.3 trở lên."
  },
  "0c8df973e24e": {
   "en": "Your Language and Text size choices are saved in this browser only, so the site remembers them next time. They never leave your device.",
   "t": "Lựa chọn Ngôn ngữ và Cỡ chữ của bạn chỉ được lưu trong trình duyệt này, để trang web nhớ cho lần sau. Chúng không bao giờ rời khỏi thiết bị của bạn."
  },
+ "12569cd097d4": {
+  "en": "VR App Version 1.0",
+  "t": "Ứng dụng VR phiên bản 1.0"
+ },
+ "12fa5e6712a4": {
+  "en": "Connection lost. Trying again...",
+  "t": "Mất kết nối. Đang thử lại..."
+ },
+ "134cfcbe9f2c": {
+  "en": "Volume Down",
+  "t": "Giảm âm lượng"
+ },
+ "1928f95c598b": {
+  "en": "Android",
+  "t": "Android"
+ },
+ "1a1737000f52": {
+  "en": "The station is run by its own team, not by this site. If it helps your day, <a href=\"https://ko-fi.com/vocaloidradio\">support the station</a>.",
+  "t": "Đài do đội ngũ riêng của đài vận hành, không phải trang này. Nếu đài làm ngày của bạn vui hơn, hãy <a href=\"https://ko-fi.com/vocaloidradio\">ủng hộ đài</a>."
+ },
+ "1e218a9ca5c9": {
+  "en": "The main app. Versions 1.0.1 to 3.1 were for Windows Phone 8.0 and started from Windows Phone App Studio. Versions 4 to 4.2 were rewritten as one universal app for Windows Phone 8.1 and Windows 8.1.",
+  "t": "Ứng dụng chính. Các phiên bản 1.0.1 đến 3.1 dành cho Windows Phone 8.0 và khởi đầu từ Windows Phone App Studio. Các phiên bản 4 đến 4.2 được viết lại thành một ứng dụng phổ quát cho Windows Phone 8.1 và Windows 8.1."
+ },
+ "20004ef5c172": {
+  "en": "Windows 7 gadgets, versions 2.2 and 3.1",
+  "t": "Tiện ích Windows 7, phiên bản 2.2 và 3.1"
+ },
+ "2222fa5af601": {
+  "en": "Vocaloid Radio",
+  "t": "Vocaloid Radio"
+ },
+ "23a2344686ae": {
+  "en": "In 2014 the radio had a 128kbps and a 192kbps stream, and the apps let you choose. Today it has one stream, so both players play the same one.",
+  "t": "Năm 2014, đài có một luồng 128kbps và một luồng 192kbps, và các ứng dụng cho bạn chọn. Hiện nay đài chỉ có một luồng, nên cả hai trình phát đều phát cùng một luồng."
+ },
+ "23adf7c19bb5": {
+  "en": "Version 1.0 for Android. Play and Stop at the top, the song below, and App Information for the second screen.",
+  "t": "Phiên bản 1.0 cho Android. Phát và Dừng ở trên, bài hát ở dưới, và Thông tin ứng dụng để mở màn hình thứ hai."
+ },
+ "258af7cc1877": {
+  "en": "Could not connect to Stream...",
+  "t": "Không thể kết nối tới luồng phát..."
+ },
+ "262d5751c219": {
+  "en": "Everything is in the <a href=\"https://github.com/Deovandski/Vocaloid-Radio-Legacy/tree/main/Legacy\"><code>Legacy</code> folder</a>, as it was written. The code is under the <a href=\"https://github.com/Deovandski/Vocaloid-Radio-Legacy/blob/main/LICENSE\">MIT license</a>.",
+  "t": "Mọi thứ nằm trong <a href=\"https://github.com/Deovandski/Vocaloid-Radio-Legacy/tree/main/Legacy\">thư mục <code>Legacy</code></a>, đúng như khi được viết. Mã nguồn theo <a href=\"https://github.com/Deovandski/Vocaloid-Radio-Legacy/blob/main/LICENSE\">giấy phép MIT</a>."
+ },
+ "26ba95c4e9ea": {
+  "en": "What was left out",
+  "t": "Những gì bị lược bỏ"
+ },
+ "2865b6362b37": {
+  "en": "Windows Phone",
+  "t": "Windows Phone"
+ },
+ "28a2f188f223": {
+  "en": "Kept playing in the background, with its own audio task.",
+  "t": "Tiếp tục phát trong nền, với tác vụ âm thanh riêng."
+ },
+ "2dc507fb3f14": {
+  "en": "192kbps = best for WiFi/4G",
+  "t": "192kbps = tốt nhất cho WiFi/4G"
+ },
+ "2e8a57cc5c47": {
+  "en": "Website",
+  "t": "Trang web"
+ },
+ "30d40f399c14": {
+  "en": "A background service that handles audio focus, keeps Wi-Fi awake and answers the lock screen's media buttons.",
+  "t": "Một dịch vụ chạy nền xử lý tiêu điểm âm thanh, giữ Wi-Fi luôn thức và đáp lại các nút phương tiện trên màn hình khóa."
+ },
+ "468ddb141a60": {
+  "en": "The Vocaloid Radio apps, kept and playable",
+  "t": "Các ứng dụng Vocaloid Radio, được lưu giữ và vẫn phát được"
+ },
+ "47cc70aa17cd": {
+  "en": "The apps showed album art and a list of recent songs from the radio host's widgets. Those widgets are not used here: the players show the current song, and list the songs heard since you pressed Play.",
+  "t": "Các ứng dụng từng hiển thị ảnh bìa album và danh sách bài hát gần đây từ các widget của máy chủ đài. Ở đây không dùng các widget đó: trình phát hiển thị bài hát hiện tại và liệt kê các bài đã nghe kể từ khi bạn nhấn Phát."
+ },
+ "4808c01e3ca5": {
+  "en": "Radio Stream",
+  "t": "Luồng radio"
+ },
+ "491e497f8459": {
+  "en": "The app's page flowchart: Main Menu, then Stream Selection, then the 128kbps Player or the 192kbps Player. A note says all other pages must open from the app's bottom bar on the Main Menu, or from buttons that open a second frame.",
+  "t": "Lưu đồ các trang của ứng dụng: Menu chính, rồi Chọn luồng, rồi Trình phát 128kbps hoặc Trình phát 192kbps. Một ghi chú nói rằng mọi trang khác phải mở từ thanh dưới cùng của ứng dụng ở Menu chính, hoặc từ các nút mở một khung thứ hai."
+ },
+ "4a7f7912c1cc": {
+  "en": "In 2013 and 2014, Deovandski built the apps for <span translate=\"no\">Vocaloid Radio</span>, a fan-run internet radio: for Windows Phone, Windows 8.1, Android and the Windows 7 desktop. The stores and the phones are gone. The code is now open, and the apps are rebuilt here so the radio still plays.",
+  "t": "Năm 2013 và 2014, Deovandski đã làm các ứng dụng cho <span translate=\"no\">Vocaloid Radio</span>, một đài radio internet do người hâm mộ vận hành: cho Windows Phone, Windows 8.1, Android và màn hình nền Windows 7. Các cửa hàng ứng dụng và những chiếc điện thoại ấy đã không còn. Giờ mã nguồn đã mở, và các ứng dụng được dựng lại ở đây để đài vẫn tiếp tục phát."
+ },
+ "4aa8f786f10d": {
+  "en": "Play and Stop, with the 128kbps stream.",
+  "t": "Phát và Dừng, với luồng 128kbps."
+ },
+ "4df02cc740c3": {
+  "en": "To open without a connection, the site saves copies of the pages you visit, with their styles and scripts, in your browser's storage. Images are never saved. The copies stay on your device and are never sent anywhere; clearing the site's data removes them.",
+  "t": "Để mở được khi không có kết nối, trang lưu bản sao các trang bạn truy cập, cùng kiểu dáng và tập lệnh, vào bộ nhớ của trình duyệt. Hình ảnh không bao giờ được lưu. Các bản sao nằm trên thiết bị của bạn và không bao giờ được gửi đi đâu; xóa dữ liệu của trang sẽ xóa chúng."
+ },
+ "4f94c7409555": {
+  "en": "Listen now",
+  "t": "Nghe ngay"
+ },
+ "502a1ba7942a": {
+  "en": "A flyout with the recent songs.",
+  "t": "Một bảng bật ra hiển thị các bài hát gần đây."
+ },
+ "55e92c75eaa7": {
+  "en": "Server is <span data-rr-server=\"\">–</span>",
+  "t": "Máy chủ đang <span data-rr-server=\"\">–</span>"
+ },
+ "56af74e757eb": {
+  "en": "Windows Phone 8.1 and Windows 8.1 app, version 4.2",
+  "t": "Ứng dụng Windows Phone 8.1 và Windows 8.1, phiên bản 4.2"
+ },
  "5a8495c646df": {
   "en": "This website has no cookies, no analytics and no ads. It's hosted on GitHub Pages, so <a href=\"https://docs.github.com/site-policy/privacy-policies/github-general-privacy-statement\">GitHub</a> sees your IP address when it sends you the page. Questions go to <a href=\"https://github.com/Deovandski/Vocaloid-Radio-Legacy/issues\">GitHub issues</a>.",
   "t": "Trang web này không có cookie, không có phân tích và không có quảng cáo. Trang được lưu trữ trên GitHub Pages, nên <a href=\"https://docs.github.com/site-policy/privacy-policies/github-general-privacy-statement\">GitHub</a> thấy địa chỉ IP của bạn khi gửi trang cho bạn. Có câu hỏi xin gửi vào <a href=\"https://github.com/Deovandski/Vocaloid-Radio-Legacy/issues\">GitHub issues</a>."
+ },
+ "5b1383e0a9dc": {
+  "en": "Volume <span data-rr-volume=\"\" translate=\"no\">80</span>",
+  "t": "Âm lượng <span data-rr-volume=\"\" translate=\"no\">80</span>"
+ },
+ "5d12bd53552c": {
+  "en": "Play",
+  "t": "Phát"
+ },
+ "5fea94b3556c": {
+  "en": "You may display Ads but they must not be in the way of the user control.",
+  "t": "Bạn có thể hiển thị quảng cáo nhưng chúng không được cản trở thao tác của người dùng."
+ },
+ "6628ce7a4839": {
+  "en": "Turn off Vocaloid Radio",
+  "t": "Tắt Vocaloid Radio"
+ },
+ "6b395f7da3a3": {
+  "en": "Radio is Opening!",
+  "t": "Radio đang mở!"
+ },
+ "6d6df1a54f5e": {
+  "en": "Gadget source",
+  "t": "Mã nguồn tiện ích"
+ },
+ "6e13624eb642": {
+  "en": "Which app to show",
+  "t": "Hiển thị ứng dụng nào"
+ },
+ "6ef2dc2466f0": {
+  "en": "Open source · 2013 to 2014",
+  "t": "Mã nguồn mở · 2013 đến 2014"
+ },
+ "74136a259a06": {
+  "en": "Read the source code",
+  "t": "Đọc mã nguồn"
+ },
+ "7bdb659fc26b": {
+  "en": "Android app, version 1.0",
+  "t": "Ứng dụng Android, phiên bản 1.0"
+ },
+ "7c8fb7047f3c": {
+  "en": "Vocaloid Radio Legacy",
+  "t": "Vocaloid Radio Legacy"
+ },
+ "8026ab32f342": {
+  "en": "Version 4.2 for Windows Phone 8.1. Open Radio Stream, pick a player, then press Play. The phone's Back key works.",
+  "t": "Phiên bản 4.2 cho Windows Phone 8.1. Mở Luồng radio, chọn một trình phát rồi nhấn Phát. Phím Quay lại của điện thoại vẫn hoạt động."
+ },
+ "852d92045491": {
+  "en": "Windows Phone and Windows 8.1",
+  "t": "Windows Phone và Windows 8.1"
+ },
+ "85b3ddd34b8a": {
+  "en": "Press Play to see the current song",
+  "t": "Nhấn Phát để xem bài hát hiện tại"
+ },
+ "873f2844cbb2": {
+  "en": "Network detected",
+  "t": "Đã phát hiện mạng"
+ },
+ "8ae0cff66798": {
+  "en": "Text in English, Spanish, Italian and Brazilian Portuguese.",
+  "t": "Văn bản bằng tiếng Anh, tiếng Tây Ban Nha, tiếng Ý và tiếng Bồ Đào Nha Brazil."
+ },
+ "91f58a2bcac7": {
+  "en": "Windows Phone source",
+  "t": "Mã nguồn Windows Phone"
+ },
+ "932c566908b3": {
+  "en": "192Kbps Player",
+  "t": "Trình phát 192Kbps"
+ },
+ "95345e276ffb": {
+  "en": "Donate",
+  "t": "Ủng hộ"
+ },
+ "9817a18bb1e2": {
+  "en": "Recent Tracks",
+  "t": "Bản nhạc gần đây"
+ },
+ "9abad9b596d0": {
+  "en": "Deovandski wrote these rules in September 2014 for anyone building another Vocaloid Radio app. These are the main ones, quoted from <a href=\"https://github.com/Deovandski/Vocaloid-Radio-Legacy/tree/main/Legacy/Docs\">his notes</a>.",
+  "t": "Deovandski viết các quy tắc này vào tháng 9 năm 2014 cho bất kỳ ai làm một ứng dụng Vocaloid Radio khác. Đây là những quy tắc chính, trích từ <a href=\"https://github.com/Deovandski/Vocaloid-Radio-Legacy/tree/main/Legacy/Docs\">ghi chú của anh ấy</a>."
+ },
+ "9e14660edf31": {
+  "en": "Turn on Vocaloid Radio",
+  "t": "Bật Vocaloid Radio"
+ },
+ "9e253470c876": {
+  "en": "Stop",
+  "t": "Dừng"
+ },
+ "a037b154ca2f": {
+  "en": "Home: first screen",
+  "t": "Trang chủ: màn hình đầu tiên"
+ },
+ "a05175f54dda": {
+  "en": "The design rules",
+  "t": "Các quy tắc thiết kế"
+ },
+ "a07d928061f1": {
+  "en": "Small desktop gadgets, based on David Gevaerts' radio gadget. Version 2.2 was one Full gadget. Version 3.1 split it in two: a Player gadget and an Info gadget.",
+  "t": "Các tiện ích nhỏ trên màn hình nền, dựa trên tiện ích radio của David Gevaerts. Phiên bản 2.2 là một tiện ích Đầy đủ. Phiên bản 3.1 tách nó làm hai: tiện ích Trình phát và tiện ích Thông tin."
+ },
+ "a1da3dbc7f0d": {
+  "en": "Player and stream status in plain words, from \"Verifying Internet\" to \"Radio is Streaming!\".",
+  "t": "Trạng thái trình phát và luồng bằng lời lẽ dễ hiểu, từ “Verifying Internet” đến “Radio is Streaming!”."
+ },
+ "a24f4772b2d0": {
+  "en": "<span aria-hidden=\"true\">▶</span>Play",
+  "t": "<span aria-hidden=\"true\">▶</span>Phát"
+ },
+ "a2ce752a20ee": {
+  "en": "Songs show up here as they play.",
+  "t": "Các bài hát sẽ hiện ở đây khi được phát."
+ },
+ "a571dfbd5013": {
+  "en": "Radio is Off. Press Play!",
+  "t": "Radio đang tắt. Hãy nhấn Phát!"
+ },
+ "a67f73a52076": {
+  "en": "App must show a page with Technical Information where the user can see what is going on with server side issues (When the radio is offline.)",
+  "t": "Ứng dụng phải có một trang Thông tin kỹ thuật để người dùng thấy điều gì đang xảy ra với các sự cố phía máy chủ (khi đài ngoại tuyến)."
+ },
+ "add11946ccd1": {
+  "en": "Recent Songs",
+  "t": "Bài hát gần đây"
+ },
+ "b0236b14e9b7": {
+  "en": "128kbps = best for 3G",
+  "t": "128kbps = tốt nhất cho 3G"
+ },
+ "b2f1287bf0d4": {
+  "en": "Issues? Please check your connection or try the other stream.",
+  "t": "Gặp sự cố? Hãy kiểm tra kết nối của bạn hoặc thử luồng còn lại."
+ },
+ "b41e3ed52086": {
+  "en": "<span aria-hidden=\"true\">■</span>Stop",
+  "t": "<span aria-hidden=\"true\">■</span>Dừng"
+ },
+ "b52b36b7269f": {
+  "en": "Back",
+  "t": "Quay lại"
+ },
+ "b53f781d5a20": {
+  "en": "This is a memorial, not a product. <span translate=\"no\">Vocaloid Radio</span> belongs to its team, and VOCALOID is a trademark of Yamaha Corporation. This site is not affiliated with either.",
+  "t": "Đây là một kỷ niệm, không phải sản phẩm. <span translate=\"no\">Vocaloid Radio</span> thuộc về đội ngũ của đài, và VOCALOID là thương hiệu của Yamaha Corporation. Trang này không liên kết với bên nào trong hai bên."
+ },
+ "b7a351e7c066": {
+  "en": "App Information",
+  "t": "Thông tin ứng dụng"
+ },
+ "b89135c34dc7": {
+  "en": "Signing keys, certificates and store identities are not in the repository, and the store and ad IDs in the code now read <code>REDACTED</code>. Pictures are left out too: the apps used fan art and banners that belong to other people. Built files and other people's libraries are not included. The full list is in the <a href=\"https://github.com/Deovandski/Vocaloid-Radio-Legacy/blob/main/Legacy/README.md\">Legacy read-me</a>.",
+  "t": "Khóa ký, chứng chỉ và danh tính cửa hàng không có trong kho mã, còn các ID cửa hàng và ID quảng cáo trong mã giờ ghi là <code>REDACTED</code>. Hình ảnh cũng bị lược bỏ: các ứng dụng dùng fan art và biểu ngữ thuộc về người khác. Các tệp đã biên dịch và thư viện của người khác không được đưa vào. Danh sách đầy đủ có trong <a href=\"https://github.com/Deovandski/Vocaloid-Radio-Legacy/blob/main/Legacy/README.md\">tệp read-me của Legacy</a>."
+ },
+ "b92af10f4606": {
+  "en": "Windows Phone 8.0 apps, versions 2.5.1, 3 and 3.1",
+  "t": "Ứng dụng Windows Phone 8.0, phiên bản 2.5.1, 3 và 3.1"
+ },
+ "b9bc14a8dc3e": {
+  "en": "You must globalize your app! Localization is also important but not necessary at this moment.",
+  "t": "Bạn phải toàn cầu hóa ứng dụng của mình! Bản địa hóa cũng quan trọng nhưng lúc này chưa cần thiết."
+ },
+ "bf388b2a464d": {
+  "en": "Featured Pages",
+  "t": "Trang nổi bật"
+ },
+ "c239d9208850": {
+  "en": "App version must be displayed on the main menu or about pages.",
+  "t": "Phiên bản ứng dụng phải được hiển thị ở menu chính hoặc các trang giới thiệu."
+ },
+ "c362c04996f2": {
+  "en": "The Full gadget, version 2.2, for the Windows 7 desktop, drawn at twice its size. PL opens the recent songs, then play or stop, volume down and volume up.",
+  "t": "Tiện ích Đầy đủ, phiên bản 2.2, cho màn hình nền Windows 7, được vẽ to gấp đôi kích thước thật. PL mở các bài hát gần đây, tiếp theo là phát hoặc dừng, giảm âm lượng và tăng âm lượng."
+ },
+ "c3e839df6084": {
+  "en": "Online",
+  "t": "Trực tuyến"
+ },
+ "c518fb067439": {
+  "en": "Listen",
+  "t": "Nghe"
+ },
+ "c53d713d8faa": {
+  "en": "128Kbps Player",
+  "t": "Trình phát 128Kbps"
+ },
+ "cadc6883f7fa": {
+  "en": "More information on the mainPage bottombar or VocaloidRadioApp.blogspot.com",
+  "t": "Xem thêm thông tin ở thanh dưới cùng của trang chính hoặc tại VocaloidRadioApp.blogspot.com"
+ },
+ "cbb5e067ce07": {
+  "en": "Windows 7 gadgets",
+  "t": "Tiện ích Windows 7"
+ },
+ "d059ec8d8e5e": {
+  "en": "Song information is not available right now",
+  "t": "Hiện chưa có thông tin bài hát"
+ },
+ "d2d915fd0bf1": {
+  "en": "Request Song",
+  "t": "Yêu cầu bài hát"
+ },
+ "d4c0f381f215": {
+  "en": "A second screen for the radio's website, featured pages, the developer blog and recent tracks.",
+  "t": "Màn hình thứ hai cho trang web của đài, các trang nổi bật, blog nhà phát triển và các bản nhạc gần đây."
+ },
+ "dca767e07a59": {
+  "en": "Volume Up",
+  "t": "Tăng âm lượng"
+ },
+ "dd420b1d3a77": {
+  "en": "Played the stream through Windows Media Player.",
+  "t": "Phát luồng qua Windows Media Player."
+ },
+ "de3c3f3e590e": {
+  "en": "Not Connected to any Network!",
+  "t": "Chưa kết nối với mạng nào!"
+ },
+ "e01fa717bacc": {
+  "en": "Offline",
+  "t": "Ngoại tuyến"
+ },
+ "e0612ffdbef1": {
+  "en": "The open source code of the Vocaloid Radio apps for Windows Phone, Windows, Android and the Windows 7 desktop, made by Deovandski in 2013 and 2014, with the apps rebuilt on the page so you can still listen.",
+  "t": "Mã nguồn mở của các ứng dụng Vocaloid Radio cho Windows Phone, Windows, Android và màn hình nền Windows 7, do Deovandski làm vào năm 2013 và 2014, với các ứng dụng được dựng lại ngay trên trang để bạn vẫn nghe được."
+ },
+ "e382a160e140": {
+  "en": "Do not use copyrighted content, you may use public domain and some artworks like the Official Logo because we cannot find the author.",
+  "t": "Không dùng nội dung có bản quyền; bạn có thể dùng nội dung thuộc phạm vi công cộng và một số tác phẩm như Logo Chính thức vì chúng tôi không tìm được tác giả."
+ },
+ "e3a710dbe4eb": {
+  "en": "Pick an app and press Play. Each one is redrawn in HTML from its original layout and uses the app's own words. They all play the same live stream of <a href=\"https://vocaloidradio.com/\" translate=\"no\">Vocaloid Radio</a>. Just want the music? Open the <a href=\"/Vocaloid-Radio-Legacy/radio/\">plain radio player</a>.",
+  "t": "Chọn một ứng dụng rồi nhấn Phát. Mỗi ứng dụng được vẽ lại bằng HTML theo bố cục gốc và dùng chính lời văn của ứng dụng. Tất cả đều phát cùng một luồng trực tiếp của <a href=\"https://vocaloidradio.com/\" translate=\"no\">Vocaloid Radio</a>. Chỉ muốn nghe nhạc? Mở <a href=\"/Vocaloid-Radio-Legacy/radio/\">trình phát radio đơn giản</a>."
+ },
+ "e3c44121d415": {
+  "en": "Radio is Streaming!",
+  "t": "Radio đang phát trực tiếp!"
+ },
+ "e43871739ced": {
+  "en": "<span data-rr-rate=\"\" translate=\"no\">192</span>kbps Player Status",
+  "t": "Trạng thái trình phát <span data-rr-rate=\"\" translate=\"no\">192</span>kbps"
+ },
+ "e6154dcb6063": {
+  "en": "Try the 2014 apps",
+  "t": "Thử các ứng dụng năm 2014"
+ },
+ "eec2f53a3406": {
+  "en": "A 128kbps player (\"best for 3G\") and a 192kbps player (\"best for WiFi/4G\").",
+  "t": "Một trình phát 128kbps (“tốt nhất cho 3G”) và một trình phát 192kbps (“tốt nhất cho WiFi/4G”)."
+ },
+ "ef0d0bedaa59": {
+  "en": "Website, App Blog, Request Song and Featured Pages opened web pages inside the apps. The ones whose pages are gone are switched off.",
+  "t": "Trang web, Blog ứng dụng, Yêu cầu bài hát và Trang nổi bật từng mở các trang web ngay trong ứng dụng. Những mục có trang đã biến mất thì bị tắt."
+ },
+ "f04fda84497c": {
+  "en": "The page flowchart from the design notes.",
+  "t": "Lưu đồ các trang trong ghi chú thiết kế."
+ },
+ "f0a458be60c8": {
+  "en": "Design notes and translation sheets",
+  "t": "Ghi chú thiết kế và bảng dịch"
+ },
+ "f5976aebd920": {
+  "en": "Must be background capable media. Also must be able to handle changes in audio focus.",
+  "t": "Phải là phương tiện có khả năng phát trong nền. Cũng phải xử lý được các thay đổi về tiêu điểm âm thanh."
+ },
+ "f7763da159b1": {
+  "en": "The source code",
+  "t": "Mã nguồn"
+ },
+ "f7ee55fe18a1": {
+  "en": "App Version: 4.2",
+  "t": "Phiên bản ứng dụng: 4.2"
+ },
+ "f82e3cacefd5": {
+  "en": "Start: main menu",
+  "t": "Bắt đầu: menu chính"
+ },
+ "fa685d57615f": {
+  "en": "Three pages in the player: Radio Stream, Recent Songs and Vocaloid Radio.",
+  "t": "Ba trang trong trình phát: Luồng radio, Bài hát gần đây và Vocaloid Radio."
+ },
+ "fa6bd59b0020": {
+  "en": "Volume started at 80 and moved in steps of 10.",
+  "t": "Âm lượng bắt đầu ở 80 và thay đổi mỗi lần 10."
+ },
+ "fcf8b9aab188": {
+  "en": "Android source",
+  "t": "Mã nguồn Android"
+ },
+ "fd709421d226": {
+  "en": "Server Status",
+  "t": "Trạng thái máy chủ"
+ },
+ "ff234a99f925": {
+  "en": "Windows 7 gadget",
+  "t": "Tiện ích Windows 7"
  }
 }

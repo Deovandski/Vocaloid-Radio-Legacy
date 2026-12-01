@@ -1,0 +1,82 @@
+{
+ "12721938637c": {
+  "en": "Listening for",
+  "t": "Đã nghe được"
+ },
+ "1df9630b59a7": {
+  "en": "Listen to Vocaloid Radio: one button, the current song, and it keeps playing when your phone is locked.",
+  "t": "Nghe Vocaloid Radio: một nút bấm, bài hát hiện tại, và vẫn phát khi điện thoại của bạn bị khóa."
+ },
+ "21d4d12d6c23": {
+  "en": "The radio's host is slow to answer. Still trying, no need to press again.",
+  "t": "Máy chủ của đài phản hồi chậm. Vẫn đang thử, không cần nhấn lại."
+ },
+ "298c39056151": {
+  "en": "Playing",
+  "t": "Đang phát"
+ },
+ "3b18e8e33250": {
+  "en": "Volume",
+  "t": "Âm lượng"
+ },
+ "3e56348bc8ec": {
+  "en": "Filling the buffer",
+  "t": "Đang nạp bộ đệm"
+ },
+ "41edc0ac1b41": {
+  "en": "Your connection",
+  "t": "Kết nối của bạn"
+ },
+ "55ca69ec12d7": {
+  "en": "It keeps playing when you lock your phone or switch apps. Install it from Settings (the gear) to keep it on your home screen.",
+  "t": "Radio vẫn phát khi bạn khóa điện thoại hoặc chuyển ứng dụng. Cài đặt từ mục Cài đặt (biểu tượng bánh răng) để giữ nó trên màn hình chính."
+ },
+ "58dfde610c52": {
+  "en": "Starting the stream",
+  "t": "Đang bắt đầu luồng phát"
+ },
+ "68b0ab5b1850": {
+  "en": "Stream quality",
+  "t": "Chất lượng luồng"
+ },
+ "6a6cadeac938": {
+  "en": "Pauses to buffer",
+  "t": "Số lần dừng để nạp đệm"
+ },
+ "71ec328b861a": {
+  "en": "Connecting to the radio",
+  "t": "Đang kết nối tới đài"
+ },
+ "8b9e94913a84": {
+  "en": "Reconnects",
+  "t": "Số lần kết nối lại"
+ },
+ "98ac7950da35": {
+  "en": "Listeners <span data-rr-listeners=\"\" translate=\"no\">–</span>",
+  "t": "Người nghe <span data-rr-listeners=\"\" translate=\"no\">–</span>"
+ },
+ "9cf421967c11": {
+  "en": "Listen in the 2014 apps instead",
+  "t": "Nghe bằng các ứng dụng năm 2014"
+ },
+ "ac8b034f721e": {
+  "en": "Recent songs",
+  "t": "Bài hát gần đây"
+ },
+ "c9708425fd65": {
+  "en": "Stream details",
+  "t": "Chi tiết luồng phát"
+ },
+ "d0c9fd5c7af7": {
+  "en": "Radio · Vocaloid Radio Legacy",
+  "t": "Radio · Vocaloid Radio Legacy"
+ },
+ "dcc59de03e1c": {
+  "en": "Time to start",
+  "t": "Thời gian bắt đầu"
+ },
+ "fbe44dde743a": {
+  "en": "Buffer ahead",
+  "t": "Bộ đệm phía trước"
+ }
+}

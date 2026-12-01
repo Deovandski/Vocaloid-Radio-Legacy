@@ -1,0 +1,82 @@
+{
+ "12721938637c": {
+  "en": "Listening for",
+  "t": "再生時間"
+ },
+ "1df9630b59a7": {
+  "en": "Listen to Vocaloid Radio: one button, the current song, and it keeps playing when your phone is locked.",
+  "t": "Vocaloid Radio を聴く：ボタン1つ、今の曲、そしてスマホをロックしても再生が続きます。"
+ },
+ "21d4d12d6c23": {
+  "en": "The radio's host is slow to answer. Still trying, no need to press again.",
+  "t": "ラジオのホストの応答が遅れています。引き続き試しています。もう一度押す必要はありません。"
+ },
+ "298c39056151": {
+  "en": "Playing",
+  "t": "再生中"
+ },
+ "3b18e8e33250": {
+  "en": "Volume",
+  "t": "音量"
+ },
+ "3e56348bc8ec": {
+  "en": "Filling the buffer",
+  "t": "バッファをためています"
+ },
+ "41edc0ac1b41": {
+  "en": "Your connection",
+  "t": "あなたの接続"
+ },
+ "55ca69ec12d7": {
+  "en": "It keeps playing when you lock your phone or switch apps. Install it from Settings (the gear) to keep it on your home screen.",
+  "t": "スマホをロックしたり、アプリを切り替えたりしても再生が続きます。設定（歯車）からインストールすると、ホーム画面に置けます。"
+ },
+ "58dfde610c52": {
+  "en": "Starting the stream",
+  "t": "配信を開始しています"
+ },
+ "68b0ab5b1850": {
+  "en": "Stream quality",
+  "t": "配信の音質"
+ },
+ "6a6cadeac938": {
+  "en": "Pauses to buffer",
+  "t": "バッファのための一時停止"
+ },
+ "71ec328b861a": {
+  "en": "Connecting to the radio",
+  "t": "ラジオに接続しています"
+ },
+ "8b9e94913a84": {
+  "en": "Reconnects",
+  "t": "再接続"
+ },
+ "98ac7950da35": {
+  "en": "Listeners <span data-rr-listeners=\"\" translate=\"no\">–</span>",
+  "t": "リスナー <span data-rr-listeners=\"\" translate=\"no\">–</span>"
+ },
+ "9cf421967c11": {
+  "en": "Listen in the 2014 apps instead",
+  "t": "代わりに 2014年のアプリで聴く"
+ },
+ "ac8b034f721e": {
+  "en": "Recent songs",
+  "t": "最近の曲"
+ },
+ "c9708425fd65": {
+  "en": "Stream details",
+  "t": "配信の詳細"
+ },
+ "d0c9fd5c7af7": {
+  "en": "Radio · Vocaloid Radio Legacy",
+  "t": "ラジオ · Vocaloid Radio Legacy"
+ },
+ "dcc59de03e1c": {
+  "en": "Time to start",
+  "t": "開始までの時間"
+ },
+ "fbe44dde743a": {
+  "en": "Buffer ahead",
+  "t": "バッファの残り"
+ }
+}
