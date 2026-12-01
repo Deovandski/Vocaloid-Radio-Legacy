@@ -1,6 +1,6 @@
 // The web app manifest: what Android, desktop Chrome and Edge need to offer "Install app" for the site.
 // Built here (not in public/) so every address starts with the base path from site.config.json.
-// The same as the Deovandski site's (Deovandski/Deovandski#160). Swap the icons in public/icons/ for the repo's own.
+// The same as the Deovandski site's (Deovandski/Deovandski#160). The icons in public/icons/ are the Vocaloid Radio app's own icon (from vocaloid-radio-android).
 import type { APIRoute } from 'astro';
 import { SITE_DESCRIPTION, SITE_NAME, THEME_COLOR, url } from '../lib/site';
 

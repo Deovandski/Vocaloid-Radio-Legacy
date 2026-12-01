@@ -173,7 +173,9 @@ Every player on a page with the same `stream` shares one audio element and one s
 Nothing is asked of the stream's host until Play is pressed. While playing, the title is asked for every 20 seconds
 while a player is on screen, and once a minute in the background. The sound keeps going when the phone locks; the lock
 screen and media keys get the station, the song, Play and Stop (Media Session). A dropped connection is retried up to
-five times. Stop lets go of the connection. Recent songs are the ones
+five times. Every skin says what the stream is doing; the `clean` skin also counts the seconds while it connects,
+shows three steps (connecting, filling the buffer, playing) and lists the time to start, the buffer ahead, the bitrate,
+the listening time, pauses to buffer and reconnects. Those numbers are read twice a second, only while on screen. Stop lets go of the connection. Recent songs are the ones
 heard since Play (memory only); nothing is saved. Its words are in its markup, so translations cover them. The skins
 keep the apps' own colours on purpose; `--retro-radio-scale` sizes the gadget. The `clean` skin is themed with `--radio-accent`, `--radio-on-accent`,
 `--radio-surface`, `--radio-ink`, `--radio-muted` and `--radio-line`.

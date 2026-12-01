@@ -22,14 +22,15 @@
 // v2: pages and unhashed files are fetched with no-cache; only hashed _astro/ files are saved first.
 // (Saving each shared file once, #23, changed no rule, so it stays v2.)
 // v3: the installed app's start page (radio/) is saved at install too.
-const VERSION = 'v3';
+// v4: the icons changed (the app's own icon; icon.svg became icon.png).
+const VERSION = 'v4';
 const SCOPE = new URL(self.registration.scope);
 const PREFIX = `site${SCOPE.pathname}`;         // "site/Vocaloid-Radio-Legacy/": one name per site on a shared origin
 const CACHE = `${PREFIX}${VERSION}`;
 const HOME = SCOPE.href;
 const START = new URL('radio/', SCOPE).href;   // start_url in src/pages/manifest.webmanifest.ts: change both
 const EXTRA = ['manifest.webmanifest', 'icons/icon-192.png', 'icons/icon-512.png', 'icons/icon-maskable-512.png',
-  'icons/apple-touch-icon.png', 'icon.svg'].map((p) => new URL(p, SCOPE).href);
+  'icons/apple-touch-icon.png', 'icon.png'].map((p) => new URL(p, SCOPE).href);
 const WAIT_MS = 4000;
 const HASHED = new URL('_astro/', SCOPE).href;  // Astro's build files: a new name whenever their content changes
 
