@@ -163,6 +163,7 @@ import RetroRadio from './reusable/RetroRadio.astro';
 | Prop | Default | |
 |---|---|---|
 | `skin` | `phone` | `phone` (Windows Phone 8.1 app 4.2), `android` (Android app 1.0), `gadget` (Windows 7 gadget 2.2) or `clean` (not an old app: one big play/stop button, the song, a volume slider and recent songs). |
+| `background` | none | Phone skin only: a picture's address for the main menu's background. Downloaded when the player first comes on screen. |
 | `artwork` | none | A square picture's address for the lock screen and media controls. |
 | `stream` | (required) | The audio stream's address (https). |
 | `status` | none | An Icecast `status-json.xsl` address, for the song title and listener count. The host must allow other sites to read it; if it doesn't, the player still plays and says the song information isn't available. |

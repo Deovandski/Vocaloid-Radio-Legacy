@@ -1,11 +1,14 @@
 ---
-import { Image } from 'astro:assets';
+import { Image, getImage } from 'astro:assets';
 import Base from '../layouts/Base.astro';
 import PillSwitch from '../components/reusable/PillSwitch.astro';
 import RetroRadio from '../components/reusable/RetroRadio.astro';
 import { RADIO, REPO_URL, SITE_DESCRIPTION, SITE_NAME, legacy, url } from '../lib/site';
 // The author's own flowchart, read straight from the originals (one source).
 import flowchart from '../../Legacy/Docs/Flowchart.png';
+// The Windows Phone app's main menu background: the author's own picture ("Final Art Project 2").
+import phoneBackground from '../assets/phone-main-background.jpg';
+const phoneBg = await getImage({ src: phoneBackground, width: 660, format: 'webp', quality: 70 });
 
 const radio = { stream: RADIO.stream, status: RADIO.status, station: RADIO.name, links: { website: RADIO.website, donate: RADIO.donate } };
 const wp = 'Windows Phone/Vocaloid Radio Windows App';
@@ -37,7 +40,7 @@ const wp = 'Windows Phone/Vocaloid Radio Windows App';
     />
     <div class="skins">
       <div id="skin-phone" role="tabpanel" aria-labelledby="skin-tab-phone">
-        <RetroRadio skin="phone" {...radio} />
+        <RetroRadio skin="phone" {...radio} background={phoneBg.src} />
         <p class="skin-note">Version 4.2 for Windows Phone 8.1. Open Radio Stream, pick a player, then press Play. The phone's Back key works.</p>
       </div>
       <div id="skin-android" role="tabpanel" aria-labelledby="skin-tab-android" hidden>
