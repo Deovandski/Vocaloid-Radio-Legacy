@@ -1,0 +1,82 @@
+{
+ "12721938637c": {
+  "en": "Listening for",
+  "t": "مدة الاستماع"
+ },
+ "1df9630b59a7": {
+  "en": "Listen to Vocaloid Radio: one button, the current song, and it keeps playing when your phone is locked.",
+  "t": "استمع إلى Vocaloid Radio: زر واحد، الأغنية الحالية، ويستمر التشغيل وهاتفك مقفل."
+ },
+ "21d4d12d6c23": {
+  "en": "The radio's host is slow to answer. Still trying, no need to press again.",
+  "t": "خادم الراديو بطيء في الرد. ما زلنا نحاول، لا حاجة للضغط مرة أخرى."
+ },
+ "298c39056151": {
+  "en": "Playing",
+  "t": "يعمل الآن"
+ },
+ "3b18e8e33250": {
+  "en": "Volume",
+  "t": "مستوى الصوت"
+ },
+ "3e56348bc8ec": {
+  "en": "Filling the buffer",
+  "t": "جارٍ ملء التخزين المؤقت"
+ },
+ "41edc0ac1b41": {
+  "en": "Your connection",
+  "t": "اتصالك"
+ },
+ "55ca69ec12d7": {
+  "en": "It keeps playing when you lock your phone or switch apps. Install it from Settings (the gear) to keep it on your home screen.",
+  "t": "يستمر التشغيل عندما تقفل هاتفك أو تنتقل إلى تطبيق آخر. ثبّته من الإعدادات (رمز الترس) ليبقى على شاشتك الرئيسية."
+ },
+ "58dfde610c52": {
+  "en": "Starting the stream",
+  "t": "بدء البث"
+ },
+ "68b0ab5b1850": {
+  "en": "Stream quality",
+  "t": "جودة البث"
+ },
+ "6a6cadeac938": {
+  "en": "Pauses to buffer",
+  "t": "التوقفات للتخزين المؤقت"
+ },
+ "71ec328b861a": {
+  "en": "Connecting to the radio",
+  "t": "جارٍ الاتصال بالراديو"
+ },
+ "8b9e94913a84": {
+  "en": "Reconnects",
+  "t": "مرات إعادة الاتصال"
+ },
+ "98ac7950da35": {
+  "en": "Listeners <span data-rr-listeners=\"\" translate=\"no\">–</span>",
+  "t": "المستمعون <span data-rr-listeners=\"\" translate=\"no\">–</span>"
+ },
+ "9cf421967c11": {
+  "en": "Listen in the 2014 apps instead",
+  "t": "استمع في تطبيقات 2014 بدلًا من ذلك"
+ },
+ "ac8b034f721e": {
+  "en": "Recent songs",
+  "t": "الأغاني الأخيرة"
+ },
+ "c9708425fd65": {
+  "en": "Stream details",
+  "t": "تفاصيل البث"
+ },
+ "d0c9fd5c7af7": {
+  "en": "Radio · Vocaloid Radio Legacy",
+  "t": "الراديو · Vocaloid Radio Legacy"
+ },
+ "dcc59de03e1c": {
+  "en": "Time to start",
+  "t": "الوقت حتى البدء"
+ },
+ "fbe44dde743a": {
+  "en": "Buffer ahead",
+  "t": "المخزَّن مؤقتًا"
+ }
+}

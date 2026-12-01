@@ -1,14 +1,462 @@
 {
+ "01ab010eb21f": {
+  "en": "Dev Blog",
+  "t": "开发博客"
+ },
+ "01cfaaf0ed27": {
+  "en": "<strong>The radio.</strong> Nothing is asked of the radio until you press Play. After that, your browser connects to the radio's host (<span translate=\"no\">vocaloid.radioca.st</span>) for the sound, and asks it for the song title every 20 seconds while a player is on screen (once a minute in the background, so your lock screen shows the song). That host sees your IP address, like any website you visit. Pressing Stop ends both. The list of recent songs lives in the page only and is gone when you leave.",
+  "t": "<strong>电台。</strong>在你按下播放之前，不会向电台发出任何请求。之后，你的浏览器会连接电台的主机（<span translate=\"no\">vocaloid.radioca.st</span>）获取声音，并在播放器显示在屏幕上时每 20 秒询问一次歌名（在后台时每分钟一次，好让锁屏显示歌曲）。和你访问的任何网站一样，那台主机能看到你的 IP 地址。按下停止后两者都会结束。最近歌曲的列表只存在于页面中，离开后就消失。"
+ },
+ "01e41dd862e6": {
+  "en": "Waiting for Buffer...",
+  "t": "正在等待缓冲……"
+ },
+ "028cc16913d0": {
+  "en": "Must have the 128kbps and 192kbps streams with current track, RSS Feed and Recent Songs widgets.",
+  "t": "必须有 128kbps 和 192kbps 直播流，并带有当前曲目、RSS 源和最近歌曲的小部件。"
+ },
+ "0685954e1c12": {
+  "en": "Current listeners <span data-rr-listeners=\"\" translate=\"no\">–</span>",
+  "t": "当前听众 <span data-rr-listeners=\"\" translate=\"no\">–</span>"
+ },
+ "070ec2d5d49d": {
+  "en": "App Blog",
+  "t": "应用博客"
+ },
+ "08a6a2b0bda6": {
+  "en": "<span data-rr-rate=\"\" translate=\"no\">192</span>kbps Stream Status",
+  "t": "<span data-rr-rate=\"\" translate=\"no\">192</span>kbps 直播流状态"
+ },
  "0a4470d64e9d": {
   "en": "Skip to content",
   "t": "跳到正文"
+ },
+ "0a99cf7d2b6a": {
+  "en": "Version 1.0, written in C# with Xamarin, for Android 4.0.3 and newer.",
+  "t": "1.0 版，使用 Xamarin 以 C# 编写，适用于 Android 4.0.3 及更高版本。"
  },
  "0c8df973e24e": {
   "en": "Your Language and Text size choices are saved in this browser only, so the site remembers them next time. They never leave your device.",
   "t": "你在“语言”和“文字大小”中的选择只保存在这个浏览器里，方便网站下次记住。它们不会离开你的设备。"
  },
+ "12569cd097d4": {
+  "en": "VR App Version 1.0",
+  "t": "VR 应用版本 1.0"
+ },
+ "12fa5e6712a4": {
+  "en": "Connection lost. Trying again...",
+  "t": "连接已断开。正在重试……"
+ },
+ "134cfcbe9f2c": {
+  "en": "Volume Down",
+  "t": "降低音量"
+ },
+ "1928f95c598b": {
+  "en": "Android",
+  "t": "Android"
+ },
+ "1a1737000f52": {
+  "en": "The station is run by its own team, not by this site. If it helps your day, <a href=\"https://ko-fi.com/vocaloidradio\">support the station</a>.",
+  "t": "电台由它自己的团队运营，与本站无关。如果它让你的一天更美好，请<a href=\"https://ko-fi.com/vocaloidradio\">支持这个电台</a>。"
+ },
+ "1e218a9ca5c9": {
+  "en": "The main app. Versions 1.0.1 to 3.1 were for Windows Phone 8.0 and started from Windows Phone App Studio. Versions 4 to 4.2 were rewritten as one universal app for Windows Phone 8.1 and Windows 8.1.",
+  "t": "主要的应用。1.0.1 到 3.1 版适用于 Windows Phone 8.0，最初由 Windows Phone App Studio 生成。4 到 4.2 版重写为一个通用应用，适用于 Windows Phone 8.1 和 Windows 8.1。"
+ },
+ "20004ef5c172": {
+  "en": "Windows 7 gadgets, versions 2.2 and 3.1",
+  "t": "Windows 7 小工具，2.2 和 3.1 版"
+ },
+ "2222fa5af601": {
+  "en": "Vocaloid Radio",
+  "t": "Vocaloid Radio"
+ },
+ "23a2344686ae": {
+  "en": "In 2014 the radio had a 128kbps and a 192kbps stream, and the apps let you choose. Today it has one stream, so both players play the same one.",
+  "t": "2014 年，电台有 128kbps 和 192kbps 两个直播流，应用让你自己选择。如今只有一个直播流，所以两个播放器播放的是同一个。"
+ },
+ "23adf7c19bb5": {
+  "en": "Version 1.0 for Android. Play and Stop at the top, the song below, and App Information for the second screen.",
+  "t": "适用于 Android 的 1.0 版。上方是“播放”和“停止”，下方是歌曲，“应用信息”可打开第二个屏幕。"
+ },
+ "258af7cc1877": {
+  "en": "Could not connect to Stream...",
+  "t": "无法连接到直播流……"
+ },
+ "262d5751c219": {
+  "en": "Everything is in the <a href=\"https://github.com/Deovandski/Vocaloid-Radio-Legacy/tree/main/Legacy\"><code>Legacy</code> folder</a>, as it was written. The code is under the <a href=\"https://github.com/Deovandski/Vocaloid-Radio-Legacy/blob/main/LICENSE\">MIT license</a>.",
+  "t": "所有内容都在 <a href=\"https://github.com/Deovandski/Vocaloid-Radio-Legacy/tree/main/Legacy\"><code>Legacy</code> 文件夹</a>里，保持原样。代码采用 <a href=\"https://github.com/Deovandski/Vocaloid-Radio-Legacy/blob/main/LICENSE\">MIT 许可证</a>。"
+ },
+ "26ba95c4e9ea": {
+  "en": "What was left out",
+  "t": "没有收录的内容"
+ },
+ "2865b6362b37": {
+  "en": "Windows Phone",
+  "t": "Windows Phone"
+ },
+ "28a2f188f223": {
+  "en": "Kept playing in the background, with its own audio task.",
+  "t": "通过自己的音频任务在后台持续播放。"
+ },
+ "2dc507fb3f14": {
+  "en": "192kbps = best for WiFi/4G",
+  "t": "192kbps = 最适合 WiFi/4G"
+ },
+ "2e8a57cc5c47": {
+  "en": "Website",
+  "t": "网站"
+ },
+ "30d40f399c14": {
+  "en": "A background service that handles audio focus, keeps Wi-Fi awake and answers the lock screen's media buttons.",
+  "t": "一个后台服务：处理音频焦点，保持 Wi-Fi 不休眠，并响应锁屏上的媒体按钮。"
+ },
+ "468ddb141a60": {
+  "en": "The Vocaloid Radio apps, kept and playable",
+  "t": "Vocaloid Radio 应用：保存下来，仍可播放"
+ },
+ "47cc70aa17cd": {
+  "en": "The apps showed album art and a list of recent songs from the radio host's widgets. Those widgets are not used here: the players show the current song, and list the songs heard since you pressed Play.",
+  "t": "应用曾通过电台主机的小部件显示专辑封面和最近歌曲列表。这里不使用这些小部件：播放器显示当前歌曲，并列出你按下播放后听到的歌曲。"
+ },
+ "4808c01e3ca5": {
+  "en": "Radio Stream",
+  "t": "电台直播"
+ },
+ "491e497f8459": {
+  "en": "The app's page flowchart: Main Menu, then Stream Selection, then the 128kbps Player or the 192kbps Player. A note says all other pages must open from the app's bottom bar on the Main Menu, or from buttons that open a second frame.",
+  "t": "应用的页面流程图：主菜单，然后是直播流选择，再到 128kbps 播放器或 192kbps 播放器。一条备注说明，其他所有页面都必须从主菜单的应用底部栏打开，或通过按钮打开第二个框架。"
+ },
+ "4a7f7912c1cc": {
+  "en": "In 2013 and 2014, Deovandski built the apps for <span translate=\"no\">Vocaloid Radio</span>, a fan-run internet radio: for Windows Phone, Windows 8.1, Android and the Windows 7 desktop. The stores and the phones are gone. The code is now open, and the apps are rebuilt here so the radio still plays.",
+  "t": "2013 和 2014 年，Deovandski 为粉丝运营的网络电台 <span translate=\"no\">Vocaloid Radio</span> 制作了应用：适用于 Windows Phone、Windows 8.1、Android 和 Windows 7 桌面。应用商店和那些手机都已不在。现在代码已经开源，应用也在这里重新做了出来，电台依然可以播放。"
+ },
+ "4aa8f786f10d": {
+  "en": "Play and Stop, with the 128kbps stream.",
+  "t": "播放和停止，使用 128kbps 直播流。"
+ },
+ "4df02cc740c3": {
+  "en": "To open without a connection, the site saves copies of the pages you visit, with their styles and scripts, in your browser's storage. Images are never saved. The copies stay on your device and are never sent anywhere; clearing the site's data removes them.",
+  "t": "为了在没有网络时也能打开，本站会把你访问过的页面连同样式和脚本保存在浏览器的存储空间里。图片从不保存。这些副本留在你的设备上，不会发送到任何地方；清除本站的数据即可删除。"
+ },
+ "4f94c7409555": {
+  "en": "Listen now",
+  "t": "立即收听"
+ },
+ "502a1ba7942a": {
+  "en": "A flyout with the recent songs.",
+  "t": "显示最近歌曲的弹出面板。"
+ },
+ "55e92c75eaa7": {
+  "en": "Server is <span data-rr-server=\"\">–</span>",
+  "t": "服务器<span data-rr-server=\"\">–</span>"
+ },
+ "56af74e757eb": {
+  "en": "Windows Phone 8.1 and Windows 8.1 app, version 4.2",
+  "t": "Windows Phone 8.1 和 Windows 8.1 应用，4.2 版"
+ },
  "5a8495c646df": {
   "en": "This website has no cookies, no analytics and no ads. It's hosted on GitHub Pages, so <a href=\"https://docs.github.com/site-policy/privacy-policies/github-general-privacy-statement\">GitHub</a> sees your IP address when it sends you the page. Questions go to <a href=\"https://github.com/Deovandski/Vocaloid-Radio-Legacy/issues\">GitHub issues</a>.",
   "t": "本网站没有 Cookie、没有统计分析，也没有广告。网站托管在 GitHub Pages 上，因此 <a href=\"https://docs.github.com/site-policy/privacy-policies/github-general-privacy-statement\">GitHub</a> 在向你发送页面时会看到你的 IP 地址。有问题请到 <a href=\"https://github.com/Deovandski/Vocaloid-Radio-Legacy/issues\">GitHub issues</a>。"
+ },
+ "5b1383e0a9dc": {
+  "en": "Volume <span data-rr-volume=\"\" translate=\"no\">80</span>",
+  "t": "音量 <span data-rr-volume=\"\" translate=\"no\">80</span>"
+ },
+ "5d12bd53552c": {
+  "en": "Play",
+  "t": "播放"
+ },
+ "5fea94b3556c": {
+  "en": "You may display Ads but they must not be in the way of the user control.",
+  "t": "可以显示广告，但广告不得妨碍用户操作。"
+ },
+ "6628ce7a4839": {
+  "en": "Turn off Vocaloid Radio",
+  "t": "关闭 Vocaloid Radio"
+ },
+ "6b395f7da3a3": {
+  "en": "Radio is Opening!",
+  "t": "电台正在打开！"
+ },
+ "6d6df1a54f5e": {
+  "en": "Gadget source",
+  "t": "小工具源代码"
+ },
+ "6e13624eb642": {
+  "en": "Which app to show",
+  "t": "显示哪个应用"
+ },
+ "6ef2dc2466f0": {
+  "en": "Open source · 2013 to 2014",
+  "t": "开源 · 2013 至 2014 年"
+ },
+ "74136a259a06": {
+  "en": "Read the source code",
+  "t": "阅读源代码"
+ },
+ "7bdb659fc26b": {
+  "en": "Android app, version 1.0",
+  "t": "Android 应用，1.0 版"
+ },
+ "7c8fb7047f3c": {
+  "en": "Vocaloid Radio Legacy",
+  "t": "Vocaloid Radio Legacy"
+ },
+ "8026ab32f342": {
+  "en": "Version 4.2 for Windows Phone 8.1. Open Radio Stream, pick a player, then press Play. The phone's Back key works.",
+  "t": "适用于 Windows Phone 8.1 的 4.2 版。打开“电台直播”，选一个播放器，然后按“播放”。手机的返回键可以使用。"
+ },
+ "852d92045491": {
+  "en": "Windows Phone and Windows 8.1",
+  "t": "Windows Phone 和 Windows 8.1"
+ },
+ "85b3ddd34b8a": {
+  "en": "Press Play to see the current song",
+  "t": "按“播放” 查看当前歌曲"
+ },
+ "873f2844cbb2": {
+  "en": "Network detected",
+  "t": "已检测到网络"
+ },
+ "8ae0cff66798": {
+  "en": "Text in English, Spanish, Italian and Brazilian Portuguese.",
+  "t": "文字有英语、西班牙语、意大利语和巴西葡萄牙语。"
+ },
+ "91f58a2bcac7": {
+  "en": "Windows Phone source",
+  "t": "Windows Phone 源代码"
+ },
+ "932c566908b3": {
+  "en": "192Kbps Player",
+  "t": "192Kbps 播放器"
+ },
+ "95345e276ffb": {
+  "en": "Donate",
+  "t": "捐助"
+ },
+ "9817a18bb1e2": {
+  "en": "Recent Tracks",
+  "t": "最近的曲目"
+ },
+ "9abad9b596d0": {
+  "en": "Deovandski wrote these rules in September 2014 for anyone building another Vocaloid Radio app. These are the main ones, quoted from <a href=\"https://github.com/Deovandski/Vocaloid-Radio-Legacy/tree/main/Legacy/Docs\">his notes</a>.",
+  "t": "Deovandski 在 2014 年 9 月写下这些规则，供任何想再做一个 Vocaloid Radio 应用的人参考。以下是主要的几条，引自<a href=\"https://github.com/Deovandski/Vocaloid-Radio-Legacy/tree/main/Legacy/Docs\">他的笔记</a>。"
+ },
+ "9e14660edf31": {
+  "en": "Turn on Vocaloid Radio",
+  "t": "打开 Vocaloid Radio"
+ },
+ "9e253470c876": {
+  "en": "Stop",
+  "t": "停止"
+ },
+ "a037b154ca2f": {
+  "en": "Home: first screen",
+  "t": "主页：第一个屏幕"
+ },
+ "a05175f54dda": {
+  "en": "The design rules",
+  "t": "设计规则"
+ },
+ "a07d928061f1": {
+  "en": "Small desktop gadgets, based on David Gevaerts' radio gadget. Version 2.2 was one Full gadget. Version 3.1 split it in two: a Player gadget and an Info gadget.",
+  "t": "小型桌面小工具，基于 David Gevaerts 的电台小工具。2.2 版是一个完整版小工具。3.1 版把它拆成两个：播放器小工具和信息小工具。"
+ },
+ "a1da3dbc7f0d": {
+  "en": "Player and stream status in plain words, from \"Verifying Internet\" to \"Radio is Streaming!\".",
+  "t": "用通俗的文字显示播放器和直播流的状态，从“Verifying Internet”到“Radio is Streaming!”。"
+ },
+ "a24f4772b2d0": {
+  "en": "<span aria-hidden=\"true\">▶</span>Play",
+  "t": "<span aria-hidden=\"true\">▶</span>播放"
+ },
+ "a2ce752a20ee": {
+  "en": "Songs show up here as they play.",
+  "t": "歌曲播放后会显示在这里。"
+ },
+ "a571dfbd5013": {
+  "en": "Radio is Off. Press Play!",
+  "t": "电台已关闭。请按“播放”！"
+ },
+ "a67f73a52076": {
+  "en": "App must show a page with Technical Information where the user can see what is going on with server side issues (When the radio is offline.)",
+  "t": "应用必须有一个“技术信息”页面，让用户看到服务器端出了什么问题（电台离线时）。"
+ },
+ "add11946ccd1": {
+  "en": "Recent Songs",
+  "t": "最近的歌曲"
+ },
+ "b0236b14e9b7": {
+  "en": "128kbps = best for 3G",
+  "t": "128kbps = 最适合 3G"
+ },
+ "b2f1287bf0d4": {
+  "en": "Issues? Please check your connection or try the other stream.",
+  "t": "有问题？请检查你的网络连接，或试试另一个直播流。"
+ },
+ "b41e3ed52086": {
+  "en": "<span aria-hidden=\"true\">■</span>Stop",
+  "t": "<span aria-hidden=\"true\">■</span>停止"
+ },
+ "b52b36b7269f": {
+  "en": "Back",
+  "t": "返回"
+ },
+ "b53f781d5a20": {
+  "en": "This is a memorial, not a product. <span translate=\"no\">Vocaloid Radio</span> belongs to its team, and VOCALOID is a trademark of Yamaha Corporation. This site is not affiliated with either.",
+  "t": "这是一份纪念，不是产品。<span translate=\"no\">Vocaloid Radio</span> 属于它的团队，VOCALOID 是雅马哈株式会社的商标。本站与两者均无关联。"
+ },
+ "b7a351e7c066": {
+  "en": "App Information",
+  "t": "应用信息"
+ },
+ "b89135c34dc7": {
+  "en": "Signing keys, certificates and store identities are not in the repository, and the store and ad IDs in the code now read <code>REDACTED</code>. Pictures are left out too: the apps used fan art and banners that belong to other people. Built files and other people's libraries are not included. The full list is in the <a href=\"https://github.com/Deovandski/Vocaloid-Radio-Legacy/blob/main/Legacy/README.md\">Legacy read-me</a>.",
+  "t": "签名密钥、证书和商店身份信息不在这个仓库里，代码中的商店 ID 和广告 ID 现在显示为 <code>REDACTED</code>。图片也没有收录：应用使用的同人画和横幅属于其他人。构建生成的文件和别人的库也不包含在内。完整清单见 <a href=\"https://github.com/Deovandski/Vocaloid-Radio-Legacy/blob/main/Legacy/README.md\">Legacy 自述文件</a>。"
+ },
+ "b92af10f4606": {
+  "en": "Windows Phone 8.0 apps, versions 2.5.1, 3 and 3.1",
+  "t": "Windows Phone 8.0 应用，2.5.1、3 和 3.1 版"
+ },
+ "b9bc14a8dc3e": {
+  "en": "You must globalize your app! Localization is also important but not necessary at this moment.",
+  "t": "你必须让应用全球化！本地化也很重要，但目前不是必需的。"
+ },
+ "bf388b2a464d": {
+  "en": "Featured Pages",
+  "t": "精选页面"
+ },
+ "c239d9208850": {
+  "en": "App version must be displayed on the main menu or about pages.",
+  "t": "应用版本必须显示在主菜单或“关于”页面上。"
+ },
+ "c362c04996f2": {
+  "en": "The Full gadget, version 2.2, for the Windows 7 desktop, drawn at twice its size. PL opens the recent songs, then play or stop, volume down and volume up.",
+  "t": "完整版小工具 2.2 版，适用于 Windows 7 桌面，按原来两倍的大小绘制。PL 打开最近的歌曲，其后依次是播放或停止、降低音量和提高音量。"
+ },
+ "c3e839df6084": {
+  "en": "Online",
+  "t": "在线"
+ },
+ "c518fb067439": {
+  "en": "Listen",
+  "t": "收听"
+ },
+ "c53d713d8faa": {
+  "en": "128Kbps Player",
+  "t": "128Kbps 播放器"
+ },
+ "cadc6883f7fa": {
+  "en": "More information on the mainPage bottombar or VocaloidRadioApp.blogspot.com",
+  "t": "更多信息请看主页面的底部栏或 VocaloidRadioApp.blogspot.com"
+ },
+ "cbb5e067ce07": {
+  "en": "Windows 7 gadgets",
+  "t": "Windows 7 小工具"
+ },
+ "d059ec8d8e5e": {
+  "en": "Song information is not available right now",
+  "t": "目前无法获取歌曲信息"
+ },
+ "d2d915fd0bf1": {
+  "en": "Request Song",
+  "t": "点歌"
+ },
+ "d4c0f381f215": {
+  "en": "A second screen for the radio's website, featured pages, the developer blog and recent tracks.",
+  "t": "第二个屏幕，可打开电台网站、精选页面、开发博客和最近的曲目。"
+ },
+ "dca767e07a59": {
+  "en": "Volume Up",
+  "t": "提高音量"
+ },
+ "dd420b1d3a77": {
+  "en": "Played the stream through Windows Media Player.",
+  "t": "通过 Windows Media Player 播放直播流。"
+ },
+ "de3c3f3e590e": {
+  "en": "Not Connected to any Network!",
+  "t": "未连接任何网络！"
+ },
+ "e01fa717bacc": {
+  "en": "Offline",
+  "t": "离线"
+ },
+ "e0612ffdbef1": {
+  "en": "The open source code of the Vocaloid Radio apps for Windows Phone, Windows, Android and the Windows 7 desktop, made by Deovandski in 2013 and 2014, with the apps rebuilt on the page so you can still listen.",
+  "t": "Vocaloid Radio 应用的开源代码，涵盖 Windows Phone、Windows、Android 和 Windows 7 桌面，由 Deovandski 于 2013 至 2014 年制作；这些应用在页面上重新做了出来，所以你仍然可以收听。"
+ },
+ "e382a160e140": {
+  "en": "Do not use copyrighted content, you may use public domain and some artworks like the Official Logo because we cannot find the author.",
+  "t": "不要使用受版权保护的内容；可以使用公有领域的内容，以及官方 Logo 之类的部分作品，因为我们找不到作者。"
+ },
+ "e3a710dbe4eb": {
+  "en": "Pick an app and press Play. Each one is redrawn in HTML from its original layout and uses the app's own words. They all play the same live stream of <a href=\"https://vocaloidradio.com/\" translate=\"no\">Vocaloid Radio</a>. Just want the music? Open the <a href=\"/Vocaloid-Radio-Legacy/radio/\">plain radio player</a>.",
+  "t": "选一个应用，然后按“播放”。每个应用都按原来的布局用 HTML 重新绘制，并使用应用自己的文字。它们播放的都是 <a href=\"https://vocaloidradio.com/\" translate=\"no\">Vocaloid Radio</a> 的同一个直播流。只想听音乐？打开<a href=\"/Vocaloid-Radio-Legacy/radio/\">简洁的电台播放器</a>。"
+ },
+ "e3c44121d415": {
+  "en": "Radio is Streaming!",
+  "t": "电台正在播放！"
+ },
+ "e43871739ced": {
+  "en": "<span data-rr-rate=\"\" translate=\"no\">192</span>kbps Player Status",
+  "t": "<span data-rr-rate=\"\" translate=\"no\">192</span>kbps 播放器状态"
+ },
+ "e6154dcb6063": {
+  "en": "Try the 2014 apps",
+  "t": "试试 2014 年的应用"
+ },
+ "eec2f53a3406": {
+  "en": "A 128kbps player (\"best for 3G\") and a 192kbps player (\"best for WiFi/4G\").",
+  "t": "一个 128kbps 播放器（“最适合 3G”）和一个 192kbps 播放器（“最适合 WiFi/4G”）。"
+ },
+ "ef0d0bedaa59": {
+  "en": "Website, App Blog, Request Song and Featured Pages opened web pages inside the apps. The ones whose pages are gone are switched off.",
+  "t": "“网站”“应用博客”“点歌”和“精选页面”会在应用内打开网页。页面已经不存在的那些按钮已停用。"
+ },
+ "f04fda84497c": {
+  "en": "The page flowchart from the design notes.",
+  "t": "设计笔记中的页面流程图。"
+ },
+ "f0a458be60c8": {
+  "en": "Design notes and translation sheets",
+  "t": "设计笔记和翻译表"
+ },
+ "f5976aebd920": {
+  "en": "Must be background capable media. Also must be able to handle changes in audio focus.",
+  "t": "必须支持后台播放媒体，还必须能处理音频焦点的变化。"
+ },
+ "f7763da159b1": {
+  "en": "The source code",
+  "t": "源代码"
+ },
+ "f7ee55fe18a1": {
+  "en": "App Version: 4.2",
+  "t": "应用版本：4.2"
+ },
+ "f82e3cacefd5": {
+  "en": "Start: main menu",
+  "t": "开始：主菜单"
+ },
+ "fa685d57615f": {
+  "en": "Three pages in the player: Radio Stream, Recent Songs and Vocaloid Radio.",
+  "t": "播放器里有三个页面：电台直播、最近的歌曲和 Vocaloid Radio。"
+ },
+ "fa6bd59b0020": {
+  "en": "Volume started at 80 and moved in steps of 10.",
+  "t": "音量从 80 开始，每次调整 10。"
+ },
+ "fcf8b9aab188": {
+  "en": "Android source",
+  "t": "Android 源代码"
+ },
+ "fd709421d226": {
+  "en": "Server Status",
+  "t": "服务器状态"
+ },
+ "ff234a99f925": {
+  "en": "Windows 7 gadget",
+  "t": "Windows 7 小工具"
  }
 }

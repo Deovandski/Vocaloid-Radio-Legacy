@@ -1,0 +1,82 @@
+{
+ "12721938637c": {
+  "en": "Listening for",
+  "t": "सुनते हुए"
+ },
+ "1df9630b59a7": {
+  "en": "Listen to Vocaloid Radio: one button, the current song, and it keeps playing when your phone is locked.",
+  "t": "Vocaloid Radio सुनें: एक बटन, मौजूदा गाना, और फ़ोन लॉक होने पर भी बजता रहता है।"
+ },
+ "21d4d12d6c23": {
+  "en": "The radio's host is slow to answer. Still trying, no need to press again.",
+  "t": "रेडियो का होस्ट जवाब देने में धीमा है। कोशिश जारी है, दोबारा दबाने की ज़रूरत नहीं।"
+ },
+ "298c39056151": {
+  "en": "Playing",
+  "t": "चल रहा है"
+ },
+ "3b18e8e33250": {
+  "en": "Volume",
+  "t": "आवाज़"
+ },
+ "3e56348bc8ec": {
+  "en": "Filling the buffer",
+  "t": "बफ़र भर रहा है"
+ },
+ "41edc0ac1b41": {
+  "en": "Your connection",
+  "t": "आपका कनेक्शन"
+ },
+ "55ca69ec12d7": {
+  "en": "It keeps playing when you lock your phone or switch apps. Install it from Settings (the gear) to keep it on your home screen.",
+  "t": "फ़ोन लॉक करने या ऐप बदलने पर भी यह बजता रहता है। इसे होम स्क्रीन पर रखने के लिए सेटिंग्स (गियर) से इंस्टॉल करें।"
+ },
+ "58dfde610c52": {
+  "en": "Starting the stream",
+  "t": "स्ट्रीम शुरू हो रही है"
+ },
+ "68b0ab5b1850": {
+  "en": "Stream quality",
+  "t": "स्ट्रीम की गुणवत्ता"
+ },
+ "6a6cadeac938": {
+  "en": "Pauses to buffer",
+  "t": "बफ़र के लिए रुकावटें"
+ },
+ "71ec328b861a": {
+  "en": "Connecting to the radio",
+  "t": "रेडियो से कनेक्ट हो रहा है"
+ },
+ "8b9e94913a84": {
+  "en": "Reconnects",
+  "t": "दोबारा कनेक्शन"
+ },
+ "98ac7950da35": {
+  "en": "Listeners <span data-rr-listeners=\"\" translate=\"no\">–</span>",
+  "t": "श्रोता <span data-rr-listeners=\"\" translate=\"no\">–</span>"
+ },
+ "9cf421967c11": {
+  "en": "Listen in the 2014 apps instead",
+  "t": "इसके बजाय 2014 के ऐप में सुनें"
+ },
+ "ac8b034f721e": {
+  "en": "Recent songs",
+  "t": "हाल के गाने"
+ },
+ "c9708425fd65": {
+  "en": "Stream details",
+  "t": "स्ट्रीम का ब्योरा"
+ },
+ "d0c9fd5c7af7": {
+  "en": "Radio · Vocaloid Radio Legacy",
+  "t": "रेडियो · Vocaloid Radio Legacy"
+ },
+ "dcc59de03e1c": {
+  "en": "Time to start",
+  "t": "शुरू होने में लगा समय"
+ },
+ "fbe44dde743a": {
+  "en": "Buffer ahead",
+  "t": "आगे का बफ़र"
+ }
+}

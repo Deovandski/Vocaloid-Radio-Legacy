@@ -1,0 +1,82 @@
+{
+ "12721938637c": {
+  "en": "Listening for",
+  "t": "已收听"
+ },
+ "1df9630b59a7": {
+  "en": "Listen to Vocaloid Radio: one button, the current song, and it keeps playing when your phone is locked.",
+  "t": "收听 Vocaloid Radio：一个按钮，当前歌曲，手机锁屏后也继续播放。"
+ },
+ "21d4d12d6c23": {
+  "en": "The radio's host is slow to answer. Still trying, no need to press again.",
+  "t": "电台的主机响应较慢。仍在尝试，无需再按一次。"
+ },
+ "298c39056151": {
+  "en": "Playing",
+  "t": "正在播放"
+ },
+ "3b18e8e33250": {
+  "en": "Volume",
+  "t": "音量"
+ },
+ "3e56348bc8ec": {
+  "en": "Filling the buffer",
+  "t": "正在填充缓冲区"
+ },
+ "41edc0ac1b41": {
+  "en": "Your connection",
+  "t": "你的网络"
+ },
+ "55ca69ec12d7": {
+  "en": "It keeps playing when you lock your phone or switch apps. Install it from Settings (the gear) to keep it on your home screen.",
+  "t": "锁定手机或切换应用后仍会继续播放。可在“设置”（齿轮）中安装，把它放到主屏幕上。"
+ },
+ "58dfde610c52": {
+  "en": "Starting the stream",
+  "t": "启动直播流"
+ },
+ "68b0ab5b1850": {
+  "en": "Stream quality",
+  "t": "直播流音质"
+ },
+ "6a6cadeac938": {
+  "en": "Pauses to buffer",
+  "t": "缓冲暂停次数"
+ },
+ "71ec328b861a": {
+  "en": "Connecting to the radio",
+  "t": "正在连接电台"
+ },
+ "8b9e94913a84": {
+  "en": "Reconnects",
+  "t": "重连次数"
+ },
+ "98ac7950da35": {
+  "en": "Listeners <span data-rr-listeners=\"\" translate=\"no\">–</span>",
+  "t": "听众 <span data-rr-listeners=\"\" translate=\"no\">–</span>"
+ },
+ "9cf421967c11": {
+  "en": "Listen in the 2014 apps instead",
+  "t": "改用 2014 年的应用收听"
+ },
+ "ac8b034f721e": {
+  "en": "Recent songs",
+  "t": "最近的歌曲"
+ },
+ "c9708425fd65": {
+  "en": "Stream details",
+  "t": "直播流详情"
+ },
+ "d0c9fd5c7af7": {
+  "en": "Radio · Vocaloid Radio Legacy",
+  "t": "电台 · Vocaloid Radio Legacy"
+ },
+ "dcc59de03e1c": {
+  "en": "Time to start",
+  "t": "启动用时"
+ },
+ "fbe44dde743a": {
+  "en": "Buffer ahead",
+  "t": "已缓冲"
+ }
+}

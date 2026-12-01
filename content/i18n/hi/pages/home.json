@@ -1,14 +1,462 @@
 {
+ "01ab010eb21f": {
+  "en": "Dev Blog",
+  "t": "डेवलपर ब्लॉग"
+ },
+ "01cfaaf0ed27": {
+  "en": "<strong>The radio.</strong> Nothing is asked of the radio until you press Play. After that, your browser connects to the radio's host (<span translate=\"no\">vocaloid.radioca.st</span>) for the sound, and asks it for the song title every 20 seconds while a player is on screen (once a minute in the background, so your lock screen shows the song). That host sees your IP address, like any website you visit. Pressing Stop ends both. The list of recent songs lives in the page only and is gone when you leave.",
+  "t": "<strong>रेडियो।</strong> जब तक आप ‘चलाएँ’ नहीं दबाते, रेडियो से कुछ नहीं माँगा जाता। उसके बाद आपका ब्राउज़र आवाज़ के लिए रेडियो के होस्ट (<span translate=\"no\">vocaloid.radioca.st</span>) से जुड़ता है, और जब तक कोई प्लेयर स्क्रीन पर है, हर 20 सेकंड में उससे गाने का नाम पूछता है (बैकग्राउंड में मिनट में एक बार, ताकि आपकी लॉक स्क्रीन गाना दिखा सके)। वह होस्ट आपका IP पता देखता है, जैसे कोई भी वेबसाइट जिस पर आप जाते हैं। ‘रोकें’ दबाने से दोनों बंद हो जाते हैं। हाल के गानों की सूची सिर्फ़ पेज में रहती है और आपके जाने पर मिट जाती है।"
+ },
+ "01e41dd862e6": {
+  "en": "Waiting for Buffer...",
+  "t": "बफ़र का इंतज़ार..."
+ },
+ "028cc16913d0": {
+  "en": "Must have the 128kbps and 192kbps streams with current track, RSS Feed and Recent Songs widgets.",
+  "t": "128kbps और 192kbps स्ट्रीम होनी चाहिए, साथ में मौजूदा ट्रैक, RSS फ़ीड और हाल के गानों के विजेट।"
+ },
+ "0685954e1c12": {
+  "en": "Current listeners <span data-rr-listeners=\"\" translate=\"no\">–</span>",
+  "t": "मौजूदा श्रोता <span data-rr-listeners=\"\" translate=\"no\">–</span>"
+ },
+ "070ec2d5d49d": {
+  "en": "App Blog",
+  "t": "ऐप ब्लॉग"
+ },
+ "08a6a2b0bda6": {
+  "en": "<span data-rr-rate=\"\" translate=\"no\">192</span>kbps Stream Status",
+  "t": "<span data-rr-rate=\"\" translate=\"no\">192</span>kbps स्ट्रीम की स्थिति"
+ },
  "0a4470d64e9d": {
   "en": "Skip to content",
   "t": "सामग्री पर जाएँ"
+ },
+ "0a99cf7d2b6a": {
+  "en": "Version 1.0, written in C# with Xamarin, for Android 4.0.3 and newer.",
+  "t": "संस्करण 1.0, Xamarin के साथ C# में लिखा गया, Android 4.0.3 और उससे नए के लिए।"
  },
  "0c8df973e24e": {
   "en": "Your Language and Text size choices are saved in this browser only, so the site remembers them next time. They never leave your device.",
   "t": "आपकी भाषा और टेक्स्ट के आकार की पसंद सिर्फ़ इसी ब्राउज़र में सेव होती है, ताकि साइट अगली बार उसे याद रखे। यह कभी आपके डिवाइस से बाहर नहीं जाती।"
  },
+ "12569cd097d4": {
+  "en": "VR App Version 1.0",
+  "t": "VR ऐप संस्करण 1.0"
+ },
+ "12fa5e6712a4": {
+  "en": "Connection lost. Trying again...",
+  "t": "कनेक्शन टूट गया। फिर कोशिश हो रही है..."
+ },
+ "134cfcbe9f2c": {
+  "en": "Volume Down",
+  "t": "आवाज़ कम करें"
+ },
+ "1928f95c598b": {
+  "en": "Android",
+  "t": "Android"
+ },
+ "1a1737000f52": {
+  "en": "The station is run by its own team, not by this site. If it helps your day, <a href=\"https://ko-fi.com/vocaloidradio\">support the station</a>.",
+  "t": "स्टेशन को उसकी अपनी टीम चलाती है, यह साइट नहीं। अगर यह आपका दिन अच्छा बनाता है, तो <a href=\"https://ko-fi.com/vocaloidradio\">स्टेशन को सहयोग दें</a>।"
+ },
+ "1e218a9ca5c9": {
+  "en": "The main app. Versions 1.0.1 to 3.1 were for Windows Phone 8.0 and started from Windows Phone App Studio. Versions 4 to 4.2 were rewritten as one universal app for Windows Phone 8.1 and Windows 8.1.",
+  "t": "मुख्य ऐप। संस्करण 1.0.1 से 3.1 Windows Phone 8.0 के लिए थे और Windows Phone App Studio से शुरू हुए। संस्करण 4 से 4.2 को Windows Phone 8.1 और Windows 8.1 के लिए एक यूनिवर्सल ऐप के रूप में दोबारा लिखा गया।"
+ },
+ "20004ef5c172": {
+  "en": "Windows 7 gadgets, versions 2.2 and 3.1",
+  "t": "Windows 7 गैजेट, संस्करण 2.2 और 3.1"
+ },
+ "2222fa5af601": {
+  "en": "Vocaloid Radio",
+  "t": "Vocaloid Radio"
+ },
+ "23a2344686ae": {
+  "en": "In 2014 the radio had a 128kbps and a 192kbps stream, and the apps let you choose. Today it has one stream, so both players play the same one.",
+  "t": "2014 में रेडियो की एक 128kbps और एक 192kbps स्ट्रीम थी, और ऐप आपको चुनने देते थे। आज एक ही स्ट्रीम है, इसलिए दोनों प्लेयर वही चलाते हैं।"
+ },
+ "23adf7c19bb5": {
+  "en": "Version 1.0 for Android. Play and Stop at the top, the song below, and App Information for the second screen.",
+  "t": "Android के लिए संस्करण 1.0। ऊपर ‘चलाएँ’ और ‘रोकें’, नीचे गाना, और दूसरी स्क्रीन के लिए ‘ऐप की जानकारी’।"
+ },
+ "258af7cc1877": {
+  "en": "Could not connect to Stream...",
+  "t": "स्ट्रीम से कनेक्ट नहीं हो सका..."
+ },
+ "262d5751c219": {
+  "en": "Everything is in the <a href=\"https://github.com/Deovandski/Vocaloid-Radio-Legacy/tree/main/Legacy\"><code>Legacy</code> folder</a>, as it was written. The code is under the <a href=\"https://github.com/Deovandski/Vocaloid-Radio-Legacy/blob/main/LICENSE\">MIT license</a>.",
+  "t": "सब कुछ <a href=\"https://github.com/Deovandski/Vocaloid-Radio-Legacy/tree/main/Legacy\"><code>Legacy</code> फ़ोल्डर</a> में है, जैसा लिखा गया था। कोड <a href=\"https://github.com/Deovandski/Vocaloid-Radio-Legacy/blob/main/LICENSE\">MIT लाइसेंस</a> के तहत है।"
+ },
+ "26ba95c4e9ea": {
+  "en": "What was left out",
+  "t": "क्या छोड़ दिया गया"
+ },
+ "2865b6362b37": {
+  "en": "Windows Phone",
+  "t": "Windows Phone"
+ },
+ "28a2f188f223": {
+  "en": "Kept playing in the background, with its own audio task.",
+  "t": "अपने ऑडियो टास्क के साथ बैकग्राउंड में बजता रहता था।"
+ },
+ "2dc507fb3f14": {
+  "en": "192kbps = best for WiFi/4G",
+  "t": "192kbps = WiFi/4G के लिए सबसे अच्छा"
+ },
+ "2e8a57cc5c47": {
+  "en": "Website",
+  "t": "वेबसाइट"
+ },
+ "30d40f399c14": {
+  "en": "A background service that handles audio focus, keeps Wi-Fi awake and answers the lock screen's media buttons.",
+  "t": "एक बैकग्राउंड सेवा जो ऑडियो फ़ोकस सँभालती है, Wi-Fi को जगाए रखती है और लॉक स्क्रीन के मीडिया बटनों का जवाब देती है।"
+ },
+ "468ddb141a60": {
+  "en": "The Vocaloid Radio apps, kept and playable",
+  "t": "Vocaloid Radio के ऐप, सहेजे हुए और अब भी चलने लायक"
+ },
+ "47cc70aa17cd": {
+  "en": "The apps showed album art and a list of recent songs from the radio host's widgets. Those widgets are not used here: the players show the current song, and list the songs heard since you pressed Play.",
+  "t": "ऐप रेडियो के होस्ट के विजेट से एल्बम आर्ट और हाल के गानों की सूची दिखाते थे। वे विजेट यहाँ इस्तेमाल नहीं होते: प्लेयर मौजूदा गाना दिखाते हैं, और ‘चलाएँ’ दबाने के बाद सुने गए गानों की सूची बनाते हैं।"
+ },
+ "4808c01e3ca5": {
+  "en": "Radio Stream",
+  "t": "रेडियो स्ट्रीम"
+ },
+ "491e497f8459": {
+  "en": "The app's page flowchart: Main Menu, then Stream Selection, then the 128kbps Player or the 192kbps Player. A note says all other pages must open from the app's bottom bar on the Main Menu, or from buttons that open a second frame.",
+  "t": "ऐप के पेजों का फ़्लोचार्ट: मुख्य मेन्यू, फिर स्ट्रीम का चुनाव, फिर 128kbps प्लेयर या 192kbps प्लेयर। एक नोट कहता है कि बाकी सभी पेज मुख्य मेन्यू पर ऐप की निचली पट्टी से खुलने चाहिए, या उन बटनों से जो दूसरा फ़्रेम खोलते हैं।"
+ },
+ "4a7f7912c1cc": {
+  "en": "In 2013 and 2014, Deovandski built the apps for <span translate=\"no\">Vocaloid Radio</span>, a fan-run internet radio: for Windows Phone, Windows 8.1, Android and the Windows 7 desktop. The stores and the phones are gone. The code is now open, and the apps are rebuilt here so the radio still plays.",
+  "t": "2013 और 2014 में Deovandski ने <span translate=\"no\">Vocaloid Radio</span> के लिए ऐप बनाए, जो प्रशंसकों द्वारा चलाया जाने वाला एक इंटरनेट रेडियो है: Windows Phone, Windows 8.1, Android और Windows 7 डेस्कटॉप के लिए। स्टोर और वे फ़ोन अब नहीं रहे। अब कोड खुला है, और ऐप यहाँ दोबारा बनाए गए हैं ताकि रेडियो बजता रहे।"
+ },
+ "4aa8f786f10d": {
+  "en": "Play and Stop, with the 128kbps stream.",
+  "t": "चलाएँ और रोकें, 128kbps स्ट्रीम के साथ।"
+ },
+ "4df02cc740c3": {
+  "en": "To open without a connection, the site saves copies of the pages you visit, with their styles and scripts, in your browser's storage. Images are never saved. The copies stay on your device and are never sent anywhere; clearing the site's data removes them.",
+  "t": "बिना कनेक्शन के खुलने के लिए, साइट आपके देखे हुए पेजों की प्रतियाँ, उनके स्टाइल और स्क्रिप्ट के साथ, आपके ब्राउज़र के स्टोरेज में सहेजती है। तस्वीरें कभी नहीं सहेजी जातीं। प्रतियाँ आपके डिवाइस पर रहती हैं और कहीं नहीं भेजी जातीं; साइट का डेटा मिटाने से वे हट जाती हैं।"
+ },
+ "4f94c7409555": {
+  "en": "Listen now",
+  "t": "अभी सुनें"
+ },
+ "502a1ba7942a": {
+  "en": "A flyout with the recent songs.",
+  "t": "हाल के गानों वाला एक फ़्लाईआउट।"
+ },
+ "55e92c75eaa7": {
+  "en": "Server is <span data-rr-server=\"\">–</span>",
+  "t": "सर्वर <span data-rr-server=\"\">–</span>"
+ },
+ "56af74e757eb": {
+  "en": "Windows Phone 8.1 and Windows 8.1 app, version 4.2",
+  "t": "Windows Phone 8.1 और Windows 8.1 ऐप, संस्करण 4.2"
+ },
  "5a8495c646df": {
   "en": "This website has no cookies, no analytics and no ads. It's hosted on GitHub Pages, so <a href=\"https://docs.github.com/site-policy/privacy-policies/github-general-privacy-statement\">GitHub</a> sees your IP address when it sends you the page. Questions go to <a href=\"https://github.com/Deovandski/Vocaloid-Radio-Legacy/issues\">GitHub issues</a>.",
   "t": "इस वेबसाइट पर न कुकीज़ हैं, न एनालिटिक्स, न विज्ञापन। यह GitHub Pages पर होस्ट है, इसलिए पेज भेजते समय <a href=\"https://docs.github.com/site-policy/privacy-policies/github-general-privacy-statement\">GitHub</a> आपका IP पता देखता है। सवाल <a href=\"https://github.com/Deovandski/Vocaloid-Radio-Legacy/issues\">GitHub इश्यू</a> में पूछें।"
+ },
+ "5b1383e0a9dc": {
+  "en": "Volume <span data-rr-volume=\"\" translate=\"no\">80</span>",
+  "t": "आवाज़ <span data-rr-volume=\"\" translate=\"no\">80</span>"
+ },
+ "5d12bd53552c": {
+  "en": "Play",
+  "t": "चलाएँ"
+ },
+ "5fea94b3556c": {
+  "en": "You may display Ads but they must not be in the way of the user control.",
+  "t": "आप विज्ञापन दिखा सकते हैं, पर वे उपयोगकर्ता के नियंत्रण के रास्ते में नहीं आने चाहिए।"
+ },
+ "6628ce7a4839": {
+  "en": "Turn off Vocaloid Radio",
+  "t": "Vocaloid Radio बंद करें"
+ },
+ "6b395f7da3a3": {
+  "en": "Radio is Opening!",
+  "t": "रेडियो खुल रहा है!"
+ },
+ "6d6df1a54f5e": {
+  "en": "Gadget source",
+  "t": "गैजेट का सोर्स"
+ },
+ "6e13624eb642": {
+  "en": "Which app to show",
+  "t": "कौन सा ऐप दिखाना है"
+ },
+ "6ef2dc2466f0": {
+  "en": "Open source · 2013 to 2014",
+  "t": "ओपन सोर्स · 2013 से 2014"
+ },
+ "74136a259a06": {
+  "en": "Read the source code",
+  "t": "सोर्स कोड पढ़ें"
+ },
+ "7bdb659fc26b": {
+  "en": "Android app, version 1.0",
+  "t": "Android ऐप, संस्करण 1.0"
+ },
+ "7c8fb7047f3c": {
+  "en": "Vocaloid Radio Legacy",
+  "t": "Vocaloid Radio Legacy"
+ },
+ "8026ab32f342": {
+  "en": "Version 4.2 for Windows Phone 8.1. Open Radio Stream, pick a player, then press Play. The phone's Back key works.",
+  "t": "Windows Phone 8.1 के लिए संस्करण 4.2। ‘रेडियो स्ट्रीम’ खोलें, कोई प्लेयर चुनें, फिर ‘चलाएँ’ दबाएँ। फ़ोन की ‘वापस’ कुंजी काम करती है।"
+ },
+ "852d92045491": {
+  "en": "Windows Phone and Windows 8.1",
+  "t": "Windows Phone और Windows 8.1"
+ },
+ "85b3ddd34b8a": {
+  "en": "Press Play to see the current song",
+  "t": "मौजूदा गाना देखने के लिए ‘चलाएँ’ दबाएँ"
+ },
+ "873f2844cbb2": {
+  "en": "Network detected",
+  "t": "नेटवर्क मिल गया"
+ },
+ "8ae0cff66798": {
+  "en": "Text in English, Spanish, Italian and Brazilian Portuguese.",
+  "t": "टेक्स्ट अंग्रेज़ी, स्पेनिश, इतालवी और ब्राज़ीलियाई पुर्तगाली में।"
+ },
+ "91f58a2bcac7": {
+  "en": "Windows Phone source",
+  "t": "Windows Phone का सोर्स"
+ },
+ "932c566908b3": {
+  "en": "192Kbps Player",
+  "t": "192Kbps प्लेयर"
+ },
+ "95345e276ffb": {
+  "en": "Donate",
+  "t": "दान करें"
+ },
+ "9817a18bb1e2": {
+  "en": "Recent Tracks",
+  "t": "हाल के ट्रैक"
+ },
+ "9abad9b596d0": {
+  "en": "Deovandski wrote these rules in September 2014 for anyone building another Vocaloid Radio app. These are the main ones, quoted from <a href=\"https://github.com/Deovandski/Vocaloid-Radio-Legacy/tree/main/Legacy/Docs\">his notes</a>.",
+  "t": "Deovandski ने ये नियम सितंबर 2014 में उन सबके लिए लिखे जो कोई और Vocaloid Radio ऐप बनाएँ। ये मुख्य नियम हैं, <a href=\"https://github.com/Deovandski/Vocaloid-Radio-Legacy/tree/main/Legacy/Docs\">उनके नोट्स</a> से उद्धृत।"
+ },
+ "9e14660edf31": {
+  "en": "Turn on Vocaloid Radio",
+  "t": "Vocaloid Radio चालू करें"
+ },
+ "9e253470c876": {
+  "en": "Stop",
+  "t": "रोकें"
+ },
+ "a037b154ca2f": {
+  "en": "Home: first screen",
+  "t": "होम: पहली स्क्रीन"
+ },
+ "a05175f54dda": {
+  "en": "The design rules",
+  "t": "डिज़ाइन के नियम"
+ },
+ "a07d928061f1": {
+  "en": "Small desktop gadgets, based on David Gevaerts' radio gadget. Version 2.2 was one Full gadget. Version 3.1 split it in two: a Player gadget and an Info gadget.",
+  "t": "छोटे डेस्कटॉप गैजेट, David Gevaerts के रेडियो गैजेट पर आधारित। संस्करण 2.2 एक ही पूरा गैजेट था। संस्करण 3.1 ने इसे दो में बाँट दिया: एक प्लेयर गैजेट और एक जानकारी गैजेट।"
+ },
+ "a1da3dbc7f0d": {
+  "en": "Player and stream status in plain words, from \"Verifying Internet\" to \"Radio is Streaming!\".",
+  "t": "प्लेयर और स्ट्रीम की स्थिति सरल शब्दों में, “Verifying Internet” से “Radio is Streaming!” तक।"
+ },
+ "a24f4772b2d0": {
+  "en": "<span aria-hidden=\"true\">▶</span>Play",
+  "t": "<span aria-hidden=\"true\">▶</span>चलाएँ"
+ },
+ "a2ce752a20ee": {
+  "en": "Songs show up here as they play.",
+  "t": "गाने बजने पर यहाँ दिखते हैं।"
+ },
+ "a571dfbd5013": {
+  "en": "Radio is Off. Press Play!",
+  "t": "रेडियो बंद है। ‘चलाएँ’ दबाएँ!"
+ },
+ "a67f73a52076": {
+  "en": "App must show a page with Technical Information where the user can see what is going on with server side issues (When the radio is offline.)",
+  "t": "ऐप में ‘तकनीकी जानकारी’ का एक पेज होना चाहिए जहाँ उपयोगकर्ता देख सके कि सर्वर की ओर की समस्याओं में क्या चल रहा है (जब रेडियो ऑफ़लाइन हो)।"
+ },
+ "add11946ccd1": {
+  "en": "Recent Songs",
+  "t": "हाल के गाने"
+ },
+ "b0236b14e9b7": {
+  "en": "128kbps = best for 3G",
+  "t": "128kbps = 3G के लिए सबसे अच्छा"
+ },
+ "b2f1287bf0d4": {
+  "en": "Issues? Please check your connection or try the other stream.",
+  "t": "कोई समस्या? अपना कनेक्शन जाँचें या दूसरी स्ट्रीम आज़माएँ।"
+ },
+ "b41e3ed52086": {
+  "en": "<span aria-hidden=\"true\">■</span>Stop",
+  "t": "<span aria-hidden=\"true\">■</span>रोकें"
+ },
+ "b52b36b7269f": {
+  "en": "Back",
+  "t": "वापस"
+ },
+ "b53f781d5a20": {
+  "en": "This is a memorial, not a product. <span translate=\"no\">Vocaloid Radio</span> belongs to its team, and VOCALOID is a trademark of Yamaha Corporation. This site is not affiliated with either.",
+  "t": "यह एक स्मृति है, उत्पाद नहीं। <span translate=\"no\">Vocaloid Radio</span> उसकी टीम का है, और VOCALOID Yamaha Corporation का ट्रेडमार्क है। यह साइट दोनों में से किसी से जुड़ी नहीं है।"
+ },
+ "b7a351e7c066": {
+  "en": "App Information",
+  "t": "ऐप की जानकारी"
+ },
+ "b89135c34dc7": {
+  "en": "Signing keys, certificates and store identities are not in the repository, and the store and ad IDs in the code now read <code>REDACTED</code>. Pictures are left out too: the apps used fan art and banners that belong to other people. Built files and other people's libraries are not included. The full list is in the <a href=\"https://github.com/Deovandski/Vocaloid-Radio-Legacy/blob/main/Legacy/README.md\">Legacy read-me</a>.",
+  "t": "साइनिंग कुंजियाँ, प्रमाणपत्र और स्टोर की पहचानें रिपॉज़िटरी में नहीं हैं, और कोड में स्टोर और विज्ञापन की ID की जगह अब <code>REDACTED</code> लिखा है। तस्वीरें भी छोड़ दी गई हैं: ऐप ऐसे फ़ैन आर्ट और बैनर इस्तेमाल करते थे जो दूसरों के हैं। बिल्ड की हुई फ़ाइलें और दूसरों की लाइब्रेरी शामिल नहीं हैं। पूरी सूची <a href=\"https://github.com/Deovandski/Vocaloid-Radio-Legacy/blob/main/Legacy/README.md\">Legacy की रीड-मी</a> में है।"
+ },
+ "b92af10f4606": {
+  "en": "Windows Phone 8.0 apps, versions 2.5.1, 3 and 3.1",
+  "t": "Windows Phone 8.0 ऐप, संस्करण 2.5.1, 3 और 3.1"
+ },
+ "b9bc14a8dc3e": {
+  "en": "You must globalize your app! Localization is also important but not necessary at this moment.",
+  "t": "आपको अपना ऐप वैश्विक बनाना ही होगा! स्थानीयकरण भी ज़रूरी है, पर अभी अनिवार्य नहीं।"
+ },
+ "bf388b2a464d": {
+  "en": "Featured Pages",
+  "t": "चुनिंदा पेज"
+ },
+ "c239d9208850": {
+  "en": "App version must be displayed on the main menu or about pages.",
+  "t": "ऐप का संस्करण मुख्य मेन्यू या ‘परिचय’ पेजों पर दिखना चाहिए।"
+ },
+ "c362c04996f2": {
+  "en": "The Full gadget, version 2.2, for the Windows 7 desktop, drawn at twice its size. PL opens the recent songs, then play or stop, volume down and volume up.",
+  "t": "पूरा गैजेट, संस्करण 2.2, Windows 7 डेस्कटॉप के लिए, अपने आकार से दोगुना बनाया गया। PL हाल के गाने खोलता है, फिर चलाएँ या रोकें, आवाज़ कम करें और आवाज़ बढ़ाएँ।"
+ },
+ "c3e839df6084": {
+  "en": "Online",
+  "t": "ऑनलाइन"
+ },
+ "c518fb067439": {
+  "en": "Listen",
+  "t": "सुनें"
+ },
+ "c53d713d8faa": {
+  "en": "128Kbps Player",
+  "t": "128Kbps प्लेयर"
+ },
+ "cadc6883f7fa": {
+  "en": "More information on the mainPage bottombar or VocaloidRadioApp.blogspot.com",
+  "t": "और जानकारी मुख्य पेज की निचली पट्टी पर या VocaloidRadioApp.blogspot.com पर"
+ },
+ "cbb5e067ce07": {
+  "en": "Windows 7 gadgets",
+  "t": "Windows 7 गैजेट"
+ },
+ "d059ec8d8e5e": {
+  "en": "Song information is not available right now",
+  "t": "गाने की जानकारी अभी उपलब्ध नहीं है"
+ },
+ "d2d915fd0bf1": {
+  "en": "Request Song",
+  "t": "गाने का अनुरोध"
+ },
+ "d4c0f381f215": {
+  "en": "A second screen for the radio's website, featured pages, the developer blog and recent tracks.",
+  "t": "रेडियो की वेबसाइट, चुनिंदा पेज, डेवलपर ब्लॉग और हाल के ट्रैक के लिए दूसरी स्क्रीन।"
+ },
+ "dca767e07a59": {
+  "en": "Volume Up",
+  "t": "आवाज़ बढ़ाएँ"
+ },
+ "dd420b1d3a77": {
+  "en": "Played the stream through Windows Media Player.",
+  "t": "स्ट्रीम को Windows Media Player से चलाते थे।"
+ },
+ "de3c3f3e590e": {
+  "en": "Not Connected to any Network!",
+  "t": "किसी नेटवर्क से कनेक्ट नहीं है!"
+ },
+ "e01fa717bacc": {
+  "en": "Offline",
+  "t": "ऑफ़लाइन"
+ },
+ "e0612ffdbef1": {
+  "en": "The open source code of the Vocaloid Radio apps for Windows Phone, Windows, Android and the Windows 7 desktop, made by Deovandski in 2013 and 2014, with the apps rebuilt on the page so you can still listen.",
+  "t": "Windows Phone, Windows, Android और Windows 7 डेस्कटॉप के लिए Vocaloid Radio ऐप का ओपन सोर्स कोड, जिसे Deovandski ने 2013 और 2014 में बनाया। ऐप इस पेज पर दोबारा बनाए गए हैं ताकि आप अब भी सुन सकें।"
+ },
+ "e382a160e140": {
+  "en": "Do not use copyrighted content, you may use public domain and some artworks like the Official Logo because we cannot find the author.",
+  "t": "कॉपीराइट वाली सामग्री इस्तेमाल न करें; आप पब्लिक डोमेन और आधिकारिक लोगो जैसे कुछ आर्टवर्क इस्तेमाल कर सकते हैं, क्योंकि हमें उसका रचनाकार नहीं मिल रहा।"
+ },
+ "e3a710dbe4eb": {
+  "en": "Pick an app and press Play. Each one is redrawn in HTML from its original layout and uses the app's own words. They all play the same live stream of <a href=\"https://vocaloidradio.com/\" translate=\"no\">Vocaloid Radio</a>. Just want the music? Open the <a href=\"/Vocaloid-Radio-Legacy/radio/\">plain radio player</a>.",
+  "t": "कोई ऐप चुनें और ‘चलाएँ’ दबाएँ। हर ऐप को उसके मूल लेआउट से HTML में दोबारा बनाया गया है और उसमें ऐप के अपने शब्द हैं। सभी <a href=\"https://vocaloidradio.com/\" translate=\"no\">Vocaloid Radio</a> की एक ही लाइव स्ट्रीम चलाते हैं। सिर्फ़ संगीत चाहिए? <a href=\"/Vocaloid-Radio-Legacy/radio/\">सादा रेडियो प्लेयर</a> खोलें।"
+ },
+ "e3c44121d415": {
+  "en": "Radio is Streaming!",
+  "t": "रेडियो स्ट्रीम हो रहा है!"
+ },
+ "e43871739ced": {
+  "en": "<span data-rr-rate=\"\" translate=\"no\">192</span>kbps Player Status",
+  "t": "<span data-rr-rate=\"\" translate=\"no\">192</span>kbps प्लेयर की स्थिति"
+ },
+ "e6154dcb6063": {
+  "en": "Try the 2014 apps",
+  "t": "2014 के ऐप आज़माएँ"
+ },
+ "eec2f53a3406": {
+  "en": "A 128kbps player (\"best for 3G\") and a 192kbps player (\"best for WiFi/4G\").",
+  "t": "एक 128kbps प्लेयर (“3G के लिए सबसे अच्छा”) और एक 192kbps प्लेयर (“WiFi/4G के लिए सबसे अच्छा”)।"
+ },
+ "ef0d0bedaa59": {
+  "en": "Website, App Blog, Request Song and Featured Pages opened web pages inside the apps. The ones whose pages are gone are switched off.",
+  "t": "‘वेबसाइट’, ‘ऐप ब्लॉग’, ‘गाने का अनुरोध’ और ‘चुनिंदा पेज’ ऐप के अंदर वेब पेज खोलते थे। जिनके पेज अब नहीं रहे, वे बंद कर दिए गए हैं।"
+ },
+ "f04fda84497c": {
+  "en": "The page flowchart from the design notes.",
+  "t": "डिज़ाइन नोट्स से पेजों का फ़्लोचार्ट।"
+ },
+ "f0a458be60c8": {
+  "en": "Design notes and translation sheets",
+  "t": "डिज़ाइन नोट्स और अनुवाद की शीट"
+ },
+ "f5976aebd920": {
+  "en": "Must be background capable media. Also must be able to handle changes in audio focus.",
+  "t": "बैकग्राउंड में चलने वाला मीडिया होना चाहिए। ऑडियो फ़ोकस में बदलाव भी सँभाल सके।"
+ },
+ "f7763da159b1": {
+  "en": "The source code",
+  "t": "सोर्स कोड"
+ },
+ "f7ee55fe18a1": {
+  "en": "App Version: 4.2",
+  "t": "ऐप संस्करण: 4.2"
+ },
+ "f82e3cacefd5": {
+  "en": "Start: main menu",
+  "t": "स्टार्ट: मुख्य मेन्यू"
+ },
+ "fa685d57615f": {
+  "en": "Three pages in the player: Radio Stream, Recent Songs and Vocaloid Radio.",
+  "t": "प्लेयर में तीन पेज: रेडियो स्ट्रीम, हाल के गाने और Vocaloid Radio।"
+ },
+ "fa6bd59b0020": {
+  "en": "Volume started at 80 and moved in steps of 10.",
+  "t": "आवाज़ 80 से शुरू होती थी और 10-10 करके बदलती थी।"
+ },
+ "fcf8b9aab188": {
+  "en": "Android source",
+  "t": "Android का सोर्स"
+ },
+ "fd709421d226": {
+  "en": "Server Status",
+  "t": "सर्वर की स्थिति"
+ },
+ "ff234a99f925": {
+  "en": "Windows 7 gadget",
+  "t": "Windows 7 गैजेट"
  }
 }

@@ -1,0 +1,82 @@
+{
+ "12721938637c": {
+  "en": "Listening for",
+  "t": "ฟังมาแล้ว"
+ },
+ "1df9630b59a7": {
+  "en": "Listen to Vocaloid Radio: one button, the current song, and it keeps playing when your phone is locked.",
+  "t": "ฟัง Vocaloid Radio: ปุ่มเดียว เพลงปัจจุบัน และเล่นต่อแม้โทรศัพท์ล็อกอยู่"
+ },
+ "21d4d12d6c23": {
+  "en": "The radio's host is slow to answer. Still trying, no need to press again.",
+  "t": "โฮสต์ของวิทยุตอบช้า ยังพยายามอยู่ ไม่ต้องกดซ้ำ"
+ },
+ "298c39056151": {
+  "en": "Playing",
+  "t": "กำลังเล่น"
+ },
+ "3b18e8e33250": {
+  "en": "Volume",
+  "t": "ระดับเสียง"
+ },
+ "3e56348bc8ec": {
+  "en": "Filling the buffer",
+  "t": "กำลังเติมบัฟเฟอร์"
+ },
+ "41edc0ac1b41": {
+  "en": "Your connection",
+  "t": "การเชื่อมต่อของคุณ"
+ },
+ "55ca69ec12d7": {
+  "en": "It keeps playing when you lock your phone or switch apps. Install it from Settings (the gear) to keep it on your home screen.",
+  "t": "เล่นต่อเมื่อคุณล็อกโทรศัพท์หรือสลับแอป ติดตั้งได้จากการตั้งค่า (รูปเฟือง) เพื่อเก็บไว้บนหน้าจอหลัก"
+ },
+ "58dfde610c52": {
+  "en": "Starting the stream",
+  "t": "กำลังเริ่มสตรีม"
+ },
+ "68b0ab5b1850": {
+  "en": "Stream quality",
+  "t": "คุณภาพสตรีม"
+ },
+ "6a6cadeac938": {
+  "en": "Pauses to buffer",
+  "t": "จำนวนครั้งที่หยุดรอบัฟเฟอร์"
+ },
+ "71ec328b861a": {
+  "en": "Connecting to the radio",
+  "t": "กำลังเชื่อมต่อกับวิทยุ"
+ },
+ "8b9e94913a84": {
+  "en": "Reconnects",
+  "t": "จำนวนครั้งที่เชื่อมต่อใหม่"
+ },
+ "98ac7950da35": {
+  "en": "Listeners <span data-rr-listeners=\"\" translate=\"no\">–</span>",
+  "t": "ผู้ฟัง <span data-rr-listeners=\"\" translate=\"no\">–</span>"
+ },
+ "9cf421967c11": {
+  "en": "Listen in the 2014 apps instead",
+  "t": "ฟังในแอปปี 2014 แทน"
+ },
+ "ac8b034f721e": {
+  "en": "Recent songs",
+  "t": "เพลงล่าสุด"
+ },
+ "c9708425fd65": {
+  "en": "Stream details",
+  "t": "รายละเอียดสตรีม"
+ },
+ "d0c9fd5c7af7": {
+  "en": "Radio · Vocaloid Radio Legacy",
+  "t": "วิทยุ · Vocaloid Radio Legacy"
+ },
+ "dcc59de03e1c": {
+  "en": "Time to start",
+  "t": "เวลาจนเริ่มเล่น"
+ },
+ "fbe44dde743a": {
+  "en": "Buffer ahead",
+  "t": "บัฟเฟอร์ล่วงหน้า"
+ }
+}
