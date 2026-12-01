@@ -1,15 +1,19 @@
-# Vocaloid Radio Legacy
+## Vocaloid Radio Legacy
+![Vocaloid Radio logo](/Documents/VocaloidRadioLogo.jpg)
 
 The source code of the Vocaloid Radio apps, made open, and a website that remembers them.
 
 In 2013 and 2014, [Deovandski](https://github.com/Deovandski) built the apps for Vocaloid Radio, a fan-run internet radio: for Windows Phone, Windows 8.1, Android and the Windows 7 desktop. The stores and the phones are gone. This repository keeps the code, and its website rebuilds the apps in the browser so the radio still plays.
 
-**Website:** https://deovandski.github.io/Vocaloid-Radio-Legacy/
+**Website:** https://deovandski.github.io/Vocaloid-Radio-Legacy/ · **Listen:** https://deovandski.github.io/Vocaloid-Radio-Legacy/radio/
+
+The later versions of the apps, with their full history, are in [vocaloid-radio-windows](https://github.com/Deovandski/vocaloid-radio-windows) and [vocaloid-radio-android](https://github.com/Deovandski/vocaloid-radio-android).
 
 ## What is here
 
 | Path | What it is |
 |---|---|
+| [Documents/](Documents) | The Vocaloid Radio logo at the top of this page, the same file as in the two app repositories. It is the station's, not part of the MIT license, and the website does not use it. |
 | [Legacy/](Legacy) | The original source code, kept as it was: the Windows Phone and Windows 8.1 apps (C#, XAML), the Android app (Xamarin, C#), the Windows 7 gadgets (HTML, JavaScript) and the design notes. Its [read-me](Legacy/README.md) lists what was left out and why. |
 | [src/](src) | The website (Astro + TypeScript). The home page has the three recreated apps (`src/components/reusable/RetroRadio.astro`), the story of each app and the design rules. `/radio/` is a plain player; the installed app opens there and keeps playing in the background. |
 | [content/i18n/](content/i18n) | The website's translations (14 languages besides English). |
@@ -17,7 +21,7 @@ In 2013 and 2014, [Deovandski](https://github.com/Deovandski) built the apps for
 
 ## No keys, no store identities
 
-Signing keys, certificates, the Android keystore and the store manifests were never added to this repository. Store and ad IDs inside the code read `REDACTED`. `.gitignore` blocks the file types and CI fails if one is committed. Pictures from the apps are left out as well, because most were fan art and banners that belong to other people.
+Signing keys, certificates, the Android keystore and the store manifests were never added to this repository. Store and ad IDs inside the code read `REDACTED`. `.gitignore` blocks the file types and CI fails if one is committed. Pictures from the apps are left out as well, because most were fan art and banners that belong to other people. The one exception is the station's logo in this read-me's heading.
 
 ## Listening
 
