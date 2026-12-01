@@ -18,14 +18,15 @@ const wp = 'Windows Phone/Vocaloid Radio Windows App';
     </h1>
     <p class="lead">In 2013 and 2014, Deovandski built the apps for <span translate="no">Vocaloid Radio</span>, a fan-run internet radio: for Windows Phone, Windows 8.1, Android and the Windows 7 desktop. The stores and the phones are gone. The code is now open, and the apps are rebuilt here so the radio still plays.</p>
     <div class="actions">
-      <a class="btn" href={url('#listen')}>Listen now</a>
+      <a class="btn" href={url('radio/')}>Listen now</a>
+      <a class="btn ghost" href={url('#listen')}>Try the 2014 apps</a>
       <a class="btn ghost" href={`${REPO_URL}/tree/main/Legacy`}>Read the source code</a>
     </div>
   </div>
 
   <section id="listen">
     <h2>Listen</h2>
-    <p class="lede">Pick an app and press Play. Each one is redrawn in HTML from its original layout and uses the app's own words. They all play the same live stream of <a href={RADIO.website} translate="no">Vocaloid Radio</a>.</p>
+    <p class="lede">Pick an app and press Play. Each one is redrawn in HTML from its original layout and uses the app's own words. They all play the same live stream of <a href={RADIO.website} translate="no">Vocaloid Radio</a>. Just want the music? Open the <a href={url('radio/')}>plain radio player</a>.</p>
     <PillSwitch
       label="Which app to show"
       options={[
@@ -133,7 +134,7 @@ const wp = 'Windows Phone/Vocaloid Radio Windows App';
   <section id="privacy">
     <h2>Privacy</h2>
     <p class="lede">This website has no cookies, no analytics and no ads. It's hosted on GitHub Pages, so <a href="https://docs.github.com/site-policy/privacy-policies/github-general-privacy-statement">GitHub</a> sees your IP address when it sends you the page. Questions go to <a href={`${REPO_URL}/issues`}>GitHub issues</a>.</p>
-    <p class="lede"><strong>The radio.</strong> Nothing is asked of the radio until you press Play. After that, your browser connects to the radio's host (<span translate="no">vocaloid.radioca.st</span>) for the sound, and asks it for the song title every 20 seconds while a player is on screen. That host sees your IP address, like any website you visit. Pressing Stop ends both. The list of recent songs lives in the page only and is gone when you leave.</p>
+    <p class="lede"><strong>The radio.</strong> Nothing is asked of the radio until you press Play. After that, your browser connects to the radio's host (<span translate="no">vocaloid.radioca.st</span>) for the sound, and asks it for the song title every 20 seconds while a player is on screen (once a minute in the background, so your lock screen shows the song). That host sees your IP address, like any website you visit. Pressing Stop ends both. The list of recent songs lives in the page only and is gone when you leave.</p>
     <p class="lede">Your Language and Text size choices are saved in this browser only, so the site remembers them next time. They never leave your device.</p>
     <p class="lede">To open without a connection, the site saves copies of the pages you visit, with their styles and scripts, in your browser's storage. Images are never saved. The copies stay on your device and are never sent anywhere; clearing the site's data removes them.</p>
   </section>

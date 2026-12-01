@@ -154,6 +154,8 @@ html[lang^="zh"] body, html[lang="ja"] body, html[lang="ko"] body, html[lang="th
 /* ---------- Home page: the players, the app cards, the rules ---------- */
 h3 { font-size: calc(21px * var(--scale)); line-height: 1.2; margin: 26px 0 8px; }
 #listen .pill-switch { margin: 22px auto 18px; --switch-surface: var(--paper-2); --switch-text: var(--ink-soft); --switch-text-hover: var(--ink); --switch-accent: var(--accent); --switch-on-text: var(--night); }
+.radio-page { display: grid; justify-items: center; padding: 12px 0 0; --radio-accent: var(--accent); --radio-on-accent: var(--night); --radio-surface: var(--paper-2); --radio-ink: var(--ink); --radio-muted: var(--ink-soft); --radio-line: var(--rule); }
+.radio-page .retro-radio { width: 100%; font-family: var(--sans); font-size: calc(17px * var(--scale)); }
 .skins { display: grid; justify-items: center; }
 .skins > div { width: 100%; display: grid; justify-items: center; }
 .skin-note { max-width: 34rem; text-align: center; color: var(--ink-soft); font-size: calc(15px * var(--scale)); margin: 16px 0 0; }

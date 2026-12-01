@@ -21,11 +21,13 @@
 // Change VERSION to throw away everything saved and start over (do it whenever this file's rules change).
 // v2: pages and unhashed files are fetched with no-cache; only hashed _astro/ files are saved first.
 // (Saving each shared file once, #23, changed no rule, so it stays v2.)
-const VERSION = 'v2';
+// v3: the installed app's start page (radio/) is saved at install too.
+const VERSION = 'v3';
 const SCOPE = new URL(self.registration.scope);
 const PREFIX = `site${SCOPE.pathname}`;         // "site/Vocaloid-Radio-Legacy/": one name per site on a shared origin
 const CACHE = `${PREFIX}${VERSION}`;
 const HOME = SCOPE.href;
+const START = new URL('radio/', SCOPE).href;   // start_url in src/pages/manifest.webmanifest.ts: change both
 const EXTRA = ['manifest.webmanifest', 'icons/icon-192.png', 'icons/icon-512.png', 'icons/icon-maskable-512.png',
   'icons/apple-touch-icon.png', 'icon.svg'].map((p) => new URL(p, SCOPE).href);
 const WAIT_MS = 4000;
@@ -69,6 +71,7 @@ async function savePage(pageUrl) {
 self.addEventListener('install', (event) => {
   event.waitUntil((async () => {
     await savePage(HOME).catch(() => {});
+    await savePage(START).catch(() => {});
     const cache = await caches.open(CACHE);
     await saveMissing(cache, EXTRA);
     await self.skipWaiting();
