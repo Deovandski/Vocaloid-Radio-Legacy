@@ -58,12 +58,12 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v7
-      - name: Look for REPO-NAME left over from the template
+      - name: Look for Vocaloid-Radio-Legacy left over from the template
         shell: bash
         run: |
-          left=$(git grep -l 'REPO-NAME' -- ':!README.md' || true)
+          left=$(git grep -l 'Vocaloid-Radio-Legacy' -- ':!README.md' || true)
           if [ -n "$left" ]; then
-            echo "::warning::REPO-NAME is still in these files; see 'Starting a new repo' in README.md:"
+            echo "::warning::Vocaloid-Radio-Legacy is still in these files; see 'Starting a new repo' in README.md:"
             echo "$left"
           fi
 

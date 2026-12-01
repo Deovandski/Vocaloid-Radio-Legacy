@@ -1,0 +1,32 @@
+Selection_128KbpsPlayer.Text
+Selection_192KbpsPlayer.Text
+Selection_bestFor3G.Text              128kbps = best for 3G
+Selection_bestForWifi4G.Text     192kbps = best for WiFi/4G
+192_PlayerStatus.Text                         192kbps Player Status
+192_StreamStatus.Text    
+192_Issues.Text                Issues? Please check your connection or try the 128kbps stream.
+192_MoreInfo.Text  More information on the mainPage bottombar or VocaloidRadioApp.blogspot.com
+
+128_PlayerStatus.Text                         128kbps Player Status
+128_StreamStatus.Text    
+128_Issues.Text                Issues? Please check your connection or try the 192kbps stream.
+128_MoreInfo.Text  More information on the mainPage bottombar or VocaloidRadioApp.blogspot.com
+
+== Uid.Label
+
+
+== Uid.Header
+192_RadioStream.Header
+192_RecentSongs.Header
+192_VocaloidRadio.Header
+
+128_RadioStream.Header
+128_RecentSongs.Header
+128_VocaloidRadio.Header
+
+== Uid.Content
+192.Stop.Content
+192.Play.Content
+
+128.Stop.Content
+128.Play.Content

@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<gadget>
+  <name>VR Full Gadget</name>
+  <namespace>VRFull.Gadgets</namespace>
+  <version>2.2.0.0</version>
+  <author name="Deovandski">
+    <info url="www.vocaloidradioapp.blogspot.com" />
+  </author>
+  <copyright>Deovandski</copyright>
+  <description>With this Gadget you will be able to listen to Vocaloid Radio directly from your desktop. Always download form the oficial source. By using this app you agree with the license.  More information on VocaloidRadioApp.blogspot.com</description>
+  <icons>
+    <icon width="128" height="128" src="icon.png" />
+  </icons>
+  <hosts>
+    <host name="sidebar">
+      <base type="HTML" apiVersion="1.0.0" src="gadget.htm" />
+      <permissions>Full</permissions>
+      <platform minPlatformVersion="1.0" />
+    </host>
+  </hosts>
+</gadget>

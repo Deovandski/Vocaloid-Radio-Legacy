@@ -1,0 +1,48 @@
+﻿body 
+{
+    width:122;
+    height:180;
+    padding-top:0;
+    padding-left:0;
+    background-image: url(../images/RadioW.png);
+}
+
+div#PlayControle 
+{
+	position:absolute;
+	width:28px;
+	height:28px;
+	top:159;
+	left:34;
+	z-index:1;
+}
+
+div#playlist 
+{
+	position:absolute;
+	width:28px;
+	height:28px;
+	top:159;
+	left:6;
+	z-index:1;
+}
+
+div#volumeup
+{
+    position:absolute;
+    width: 28px;
+    height: 28px;
+    top:159;
+    left:61;
+    z-index:1;
+}
+
+div#volumedown
+{
+    position:absolute;
+    width: 28px;
+    height: 28px;
+    top:159;
+    left:90;
+    z-index:1;
+}

@@ -1,11 +1,11 @@
 {
+ "12fff897901e": {
+  "en": "Built with AI assistance from the author's originals: <a href=\"https://github.com/Deovandski/Vocaloid-Radio-Legacy/blob/main/AI-DISCLOSURE.md\">AI disclosure</a>. <a href=\"/Vocaloid-Radio-Legacy/#privacy\">Privacy</a>.",
+  "t": "Hecho con ayuda de IA a partir de los originales del autor: <a href=\"https://github.com/Deovandski/Vocaloid-Radio-Legacy/blob/main/AI-DISCLOSURE.md\">declaración sobre IA</a>. <a href=\"/Vocaloid-Radio-Legacy/#privacy\">Privacidad</a>."
+ },
  "15c61d430df1": {
   "en": "You’re using the installed app.",
   "t": "Estás usando la aplicación instalada."
- },
- "26e57c67a024": {
-  "en": "Made by <a href=\"https://github.com/Deovandski\">Deovandski</a>. © 2026 Deovandski Skibinski Junior. Code under the <a href=\"https://github.com/Deovandski/REPO-NAME/blob/main/LICENSE\">MIT license</a>.",
-  "t": "Hecho por <a href=\"https://github.com/Deovandski\">Deovandski</a>. © 2026 Deovandski Skibinski Junior. Código bajo la <a href=\"https://github.com/Deovandski/REPO-NAME/blob/main/LICENSE\">licencia MIT</a>."
  },
  "3cc6e124a8e4": {
   "en": "Text size",
@@ -23,14 +23,6 @@
   "en": "Main",
   "t": "Principal"
  },
- "6b21fb791ac0": {
-  "en": "About",
-  "t": "Acerca de"
- },
- "70440046a3dc": {
-  "en": "Notes",
-  "t": "Notas"
- },
  "89b86ab0e66f": {
   "en": "Language",
   "t": "Idioma"
@@ -42,10 +34,6 @@
  "9e3f4c60afcd": {
   "en": "No install button? Open this page in Chrome (⋮ → Open in Chrome), then ⋮ → Install app.",
   "t": "¿No ves el botón de instalar? Abre esta página en Chrome (⋮ → Abrir en Chrome) y luego ⋮ → Instalar aplicación."
- },
- "a2c46c859bf4": {
-  "en": "Built with AI assistance from the author's originals: <a href=\"https://github.com/Deovandski/REPO-NAME/blob/main/AI-DISCLOSURE.md\">AI disclosure</a>. <a href=\"/REPO-NAME/#privacy\">Privacy</a>.",
-  "t": "Hecho con ayuda de IA a partir de los originales del autor: <a href=\"https://github.com/Deovandski/REPO-NAME/blob/main/AI-DISCLOSURE.md\">declaración sobre IA</a>. <a href=\"/REPO-NAME/#privacy\">Privacidad</a>."
  },
  "b5608ea73b86": {
   "en": "Stats for nerds",
@@ -62,6 +50,10 @@
  "bd1cf21678f6": {
   "en": "Installed! Open it from your home screen or app list.",
   "t": "¡Instalada! Ábrela desde la pantalla de inicio o la lista de aplicaciones."
+ },
+ "c616323f828a": {
+  "en": "Made by <a href=\"https://github.com/Deovandski\">Deovandski</a>. © 2026 Deovandski Skibinski Junior. Code under the <a href=\"https://github.com/Deovandski/Vocaloid-Radio-Legacy/blob/main/LICENSE\">MIT license</a>.",
+  "t": "Hecho por <a href=\"https://github.com/Deovandski\">Deovandski</a>. © 2026 Deovandski Skibinski Junior. Código bajo la <a href=\"https://github.com/Deovandski/Vocaloid-Radio-Legacy/blob/main/LICENSE\">licencia MIT</a>."
  },
  "c7f73bb54d92": {
   "en": "Settings",

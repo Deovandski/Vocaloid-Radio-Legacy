@@ -1,0 +1,18 @@
+﻿body 
+{
+    width:109;
+    height:168;
+    padding-top:0;
+    padding-left:0;
+    background-image: url(../images/RadioW.png);
+}
+
+div#playlist 
+{
+	position:absolute;
+	width:28px;
+	height:28px;
+	top:149;
+	left:42;
+	z-index:1;
+}

@@ -1,0 +1,33 @@
+﻿body 
+{
+    width:260;
+    height:500;
+}
+.rsel
+{
+    width:150;
+}
+.but
+{
+    width:80;
+}
+.tdesc
+{
+    padding-top:0px;
+    font-size:xx-small;
+}
+.textf
+{
+    font-size:xx-small;
+    vertical-align:top;
+    width:170;
+    height:18;
+}
+.descf
+{
+    font-size:xx-small;
+    vertical-align:top;
+    width:170;
+    height:45;
+    overflow:hidden;
+}
