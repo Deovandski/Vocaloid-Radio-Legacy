@@ -12,7 +12,7 @@ export const GET: APIRoute = () => {
     short_name: SITE_NAME,
     description: SITE_DESCRIPTION,
     lang: 'en',
-    start_url: base,
+    start_url: url('radio/'), // (public/sw.js saves this page at install: change both) the installed app opens on the plain radio player
     scope: base, // covers every language folder too (/zh/, /ja/, …)
     display: 'standalone',
     background_color: THEME_COLOR,
@@ -24,7 +24,10 @@ export const GET: APIRoute = () => {
     ],
     // Long-press the installed app's icon to see these. Example:
     // { name: 'Notes', short_name: 'Notes', url: url('notes/'), icons: [{ src: url('icons/icon-192.png'), sizes: '192x192', type: 'image/png' }] },
-    shortcuts: [],
+    shortcuts: [
+      { name: 'Radio', short_name: 'Radio', url: url('radio/'), icons: [{ src: url('icons/icon-192.png'), sizes: '192x192', type: 'image/png' }] },
+      { name: 'The 2014 apps', short_name: '2014 apps', url: base, icons: [{ src: url('icons/icon-192.png'), sizes: '192x192', type: 'image/png' }] },
+    ],
   };
   return new Response(JSON.stringify(manifest, null, 2), { headers: { 'Content-Type': 'application/manifest+json' } });
 };

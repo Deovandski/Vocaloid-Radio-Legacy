@@ -12,7 +12,7 @@ The Settings menu (the gear, top right) saves your Language and Text size choice
 
 The website is also offered in other languages. Those versions were translated ahead of time by AI (Claude) from the English original and say so in a banner at the top.
 
-**The radio players.** The home page has players that play Vocaloid Radio's public stream. Nothing is asked of the radio until you press Play. After that, your browser connects to the radio's host (`vocaloid.radioca.st`) for the sound, and asks it for the current song title and listener count every 20 seconds while a player is on screen. That host is not part of this website; it sees your IP address, like any website you visit. Pressing Stop ends both. The list of recent songs is kept in the page's memory only and is gone when you leave. The players save nothing.
+**The radio players.** The home page and the Radio page (where the installed app opens) have players that play Vocaloid Radio's public stream. Nothing is asked of the radio until you press Play. After that, your browser connects to the radio's host (`vocaloid.radioca.st`) for the sound, and asks it for the current song title and listener count every 20 seconds while a player is on screen, and once a minute while the page is in the background (so your lock screen can show the song). That host is not part of this website; it sees your IP address, like any website you visit. Pressing Stop ends both. The list of recent songs is kept in the page's memory only and is gone when you leave. The players save nothing.
 
 **The old apps.** The apps in `Legacy/` are no longer published anywhere. Their code is kept for reading; this website does not run it.
 

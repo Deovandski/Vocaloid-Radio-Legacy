@@ -6,28 +6,35 @@
  *                   pages (Radio Stream, Recent Songs, Vocaloid Radio), Stop and Play.
  *   skin="android"  Android app 1.0: Play, Stop, App Information, the song panel and the second screen.
  *   skin="gadget"   Windows 7 desktop gadget 2.2: playlist, play/stop, volume down and up, and the flyout.
+ *   skin="clean"    not an old app: a plain modern player (one big play/stop button, the song, a volume slider and
+ *                   the recent songs), for a page people open just to listen, such as an installed app's start page.
  *
  *   <RetroRadio skin="phone" stream="https://example.com/stream" status="https://example.com/status-json.xsl"
  *     links={{ website: 'https://example.com/', blog: 'https://blog.example.com/' }} />
  *
  * Props:
- *   skin     'phone' | 'android' | 'gadget'. Default 'phone'.
+ *   skin     'phone' | 'android' | 'gadget' | 'clean'. Default 'phone'.
  *   stream   the audio stream's address (https). Required.
  *   status   optional: an Icecast status-json.xsl address, for the song title and listener count.
  *   station  the station's name. Default "Vocaloid Radio".
+ *   artwork  optional: a square picture's address (512px is good) for the phone's lock screen and media controls.
  *   links    optional addresses for the menu buttons: website, blog, request, donate, featured. A button with no
  *            address is shown switched off.
  *
  * Every player on a page with the same `stream` shares one audio element, so they stay in step. Nothing is asked of
- * the stream's host until Play is pressed; while playing, the song title is asked for every 20 seconds, and only
- * while the player is on screen. Recent songs are the ones heard since Play was pressed (kept in memory only).
+ * the stream's host until Play is pressed; while playing, the song title is asked for every 20 seconds while a player
+ * is on screen, and once a minute while the page is in the background (for the lock screen). Recent songs are the ones heard since Play was pressed (kept in memory only).
  * Nothing is saved. All words are in the markup, so translations cover them. No imports from the site.
+ * Background play: the sound keeps going when the phone locks or the app is put away. The lock screen and media keys
+ * get the station, the song, Play and Stop (Media Session). A dropped connection is retried up to five times.
  * Keyboard: every control is a button or a link. Animations stop for prefers-reduced-motion.
- * Theme: the skins keep the apps' own colours on purpose; --retro-radio-scale (1) sizes the gadget.
+ * Theme: the old apps keep their own colours on purpose; --retro-radio-scale (1) sizes the gadget. The clean skin uses
+ * --radio-accent (#3fd0d8), --radio-on-accent (#07090a), --radio-surface (#161c1f), --radio-ink (#e7eded),
+ * --radio-muted (#9fabb0) and --radio-line (#2a3236).
  */
 interface Links { website?: string; blog?: string; request?: string; donate?: string; featured?: string }
-interface Props { skin?: 'phone' | 'android' | 'gadget'; stream: string; status?: string; station?: string; links?: Links }
-const { skin = 'phone', stream, status, station = 'Vocaloid Radio', links = {} } = Astro.props;
+interface Props { skin?: 'phone' | 'android' | 'gadget' | 'clean'; stream: string; status?: string; station?: string; artwork?: string; links?: Links }
+const { skin = 'phone', stream, status, station = 'Vocaloid Radio', artwork, links = {} } = Astro.props;
 const uid = `rr-${Math.random().toString(36).slice(2, 8)}`;
 const tiles = [
   { key: 'website', label: 'Website', href: links.website, icon: 'M12 2a10 10 0 100 20 10 10 0 000-20zm0 2c1.2 0 2.7 2.4 3.2 6H8.8C9.3 6.4 10.8 4 12 4zM4.3 14a8 8 0 010-4h2.5a22 22 0 000 4zm.8 2h2.1c.3 1.500.8 2.8 1.4 3.7A8 8 0 015.1 16zm2.1-8H5.1a8 8 0 013.5-3.7C8 5.2 7.5 6.5 7.2 8zM12 20c-1.2 0-2.7-2.4-3.2-6h6.4c-.5 3.6-2 6-3.2 6zm3.4-.3c.6-.9 1.1-2.2 1.4-3.7h2.1a8 8 0 01-3.5 3.7zM17.2 14a22 22 0 000-4h2.5a8 8 0 010 4zm-.4-6c-.3-1.5-.8-2.8-1.4-3.7A8 8 0 0118.9 8z' },
@@ -38,7 +45,7 @@ const tiles = [
   { key: 'featured', label: 'Featured Pages', href: links.featured, icon: 'M12 2l3 6.5 7 .9-5.1 4.8 1.3 6.9L12 17.7 5.8 21.1l1.3-6.9L2 9.4l7-.9z' },
 ];
 ---
-<div class={`retro-radio retro-radio--${skin}`} data-retro-radio data-stream={stream} data-status={status} data-skin={skin}>
+<div class={`retro-radio retro-radio--${skin}`} data-retro-radio data-stream={stream} data-status={status} data-skin={skin} data-station={station} data-artwork={artwork}>
   {/* Words the script writes (the apps' own status texts), kept here so translations cover them. */}
   <div hidden data-rr-words>
     <span data-w="off">Radio is Off. Press Play!</span>
@@ -46,6 +53,7 @@ const tiles = [
     <span data-w="buffering">Waiting for Buffer...</span>
     <span data-w="playing">Radio is Streaming!</span>
     <span data-w="error">Could not connect to Stream...</span>
+    <span data-w="retry">Connection lost. Trying again...</span>
     <span data-w="net-on">Network detected</span>
     <span data-w="net-off">Not Connected to any Network!</span>
     <span data-w="online">Online</span>
@@ -172,6 +180,21 @@ const tiles = [
     </div>
   )}
 
+  {skin === 'clean' && (
+    <div class="rr-clean">
+      <p class="rr-clean__live"><span class="rr-clean__dot" aria-hidden="true"></span><span translate="no">{station}</span></p>
+      <button type="button" class="rr-clean__play" data-rr-toggle aria-label={`Turn on ${station}`}><span data-rr-toggle-icon aria-hidden="true">▶</span></button>
+      <p class="rr-clean__state" data-rr-state aria-live="polite"></p>
+      <p class="rr-clean__title" data-rr-title aria-live="polite"></p>
+      <p class="rr-clean__meta">Listeners <span data-rr-listeners translate="no">–</span></p>
+      <label class="rr-clean__vol"><span>Volume</span><input type="range" min="0" max="100" step="5" value="80" data-rr-range /></label>
+      <details class="rr-clean__recent">
+        <summary>Recent songs</summary>
+        <ol class="rr-recent" data-rr-recent></ol>
+      </details>
+    </div>
+  )}
+
   {skin === 'gadget' && (
     <div class="rr-desk">
       <div class="rr-gadget">
@@ -288,29 +311,55 @@ const tiles = [
   .rr-gadget__vol { color: #000076; font-size: 12px; margin-top: 6px; }
   .rr-flyout { width: min(260px, 100%); max-height: 360px; overflow-y: auto; border: 2px solid #0b5f9c; border-radius: 6px; font-family: "Segoe UI", system-ui, sans-serif; }
   .rr-flyout__state { padding: 8px 10px; font-size: 13px; background: rgba(0, 0, 0, .25); }
+
+  /* the clean player (not an old app) */
+  .rr-clean { --_accent: var(--radio-accent, #3fd0d8); --_ink: var(--radio-ink, #e7eded); --_muted: var(--radio-muted, #9fabb0); --_line: var(--radio-line, #2a3236);
+    width: min(26rem, 100%); display: grid; justify-items: center; gap: 10px; text-align: center; padding: 28px 22px 20px; border-radius: 22px;
+    background: var(--radio-surface, #161c1f); color: var(--_ink); border: 1px solid var(--_line); font-family: inherit; }
+  .rr-clean__live { display: flex; align-items: center; gap: 8px; font-weight: 700; letter-spacing: .04em; }
+  .rr-clean__dot { width: 10px; height: 10px; border-radius: 50%; background: var(--_muted); }
+  .is-playing .rr-clean__dot { background: #ff4d6d; animation: rr-pulse 1.6s ease-in-out infinite; }
+  @keyframes rr-pulse { 50% { opacity: .35; } }
+  .rr-clean__play { width: 116px; height: 116px; margin: 8px 0 4px; border-radius: 50%; border: 0; background: var(--_accent); color: var(--radio-on-accent, #07090a); font-size: 44px; line-height: 1; display: grid; place-items: center; }
+  .rr-clean__play:hover { filter: brightness(1.08); }
+  .rr-clean__play:active { transform: scale(.96); }
+  .rr-clean__state { color: var(--_muted); font-size: .9em; min-height: 1.3em; }
+  .rr-clean__title { font-size: 1.2em; font-weight: 700; min-height: 2.6em; overflow-wrap: anywhere; }
+  .rr-clean__meta { color: var(--_muted); font-size: .9em; }
+  .rr-clean__vol { display: flex; align-items: center; gap: 12px; width: 100%; margin-top: 8px; color: var(--_muted); font-size: .9em; }
+  .rr-clean__vol input { flex: 1; accent-color: var(--_accent); height: 28px; }
+  .rr-clean__recent { width: 100%; border-top: 1px solid var(--_line); margin-top: 8px; padding-top: 10px; text-align: start; }
+  .rr-clean__recent summary { cursor: pointer; font-weight: 700; padding: 6px 0; }
+  .rr-clean__recent .rr-recent li { border-color: var(--_line); padding-inline: 0; }
+  @media (prefers-reduced-motion: reduce) { .is-playing .rr-clean__dot { animation: none; } }
 </style>
 
 <script>
   // One shared audio element and song list per stream address, so every skin on the page stays in step.
-  type State = 'off' | 'opening' | 'buffering' | 'playing' | 'error';
+  type State = 'off' | 'opening' | 'buffering' | 'playing' | 'retry' | 'error';
   interface Shared {
     audio: HTMLAudioElement; state: State; title: string; listeners: string; server: 'online' | 'offline' | '';
     recent: { at: string; title: string }[]; status: string; timer: number; asked: boolean; roots: Set<HTMLElement>;
+    stream: string; station: string; artwork: string; askedAt: number; tries: number; retry: number;
   }
   const shared = new Map<string, Shared>();
   const clock = () => new Date().toLocaleTimeString([], { hour: '2-digit', minute: '2-digit' });
 
-  function get(stream: string, status: string): Shared {
+  function get(stream: string, status: string, station: string, artwork: string): Shared {
     let s = shared.get(stream);
-    if (s) { if (!s.status) s.status = status; return s; }
+    if (s) { s.status ||= status; s.artwork ||= artwork; return s; }
     const audio = new Audio();
     audio.preload = 'none';
     audio.volume = 0.8;
-    const made: Shared = { audio, state: 'off', title: '', listeners: '', server: '', recent: [], status, timer: 0, asked: false, roots: new Set() };
+    const made: Shared = { audio, state: 'off', title: '', listeners: '', server: '', recent: [], status, timer: 0, asked: false, roots: new Set(),
+      stream, station, artwork, askedAt: 0, tries: 0, retry: 0 };
     const set = (state: State) => { made.state = state; paintAll(made); };
-    audio.addEventListener('playing', () => set('playing'));
+    audio.addEventListener('playing', () => { made.tries = 0; set('playing'); });
     audio.addEventListener('waiting', () => { if (made.state !== 'off') set('buffering'); });
-    audio.addEventListener('error', () => { if (made.state !== 'off') set('error'); });
+    // A live stream that errors or ends has dropped (a tunnel, a switch from Wi-Fi): try again, a few times.
+    const dropped = () => { if (made.state !== 'off') reconnect(made); };
+    audio.addEventListener('error', dropped);
+    audio.addEventListener('ended', dropped);
     audio.addEventListener('volumechange', () => paintAll(made));
     shared.set(stream, made);
     return made;
@@ -318,6 +367,7 @@ const tiles = [
 
   async function ask(s: Shared) {
     if (!s.status) return;
+    s.askedAt = Date.now();
     try {
       const r = await fetch(s.status, { cache: 'no-store' });
       const sources = (await r.json())?.icestats?.source;
@@ -330,7 +380,7 @@ const tiles = [
         s.title = title;
         s.recent.unshift({ at: clock(), title });
         s.recent.length = Math.min(s.recent.length, 20);
-        if ('mediaSession' in navigator) navigator.mediaSession.metadata = new MediaMetadata({ title });
+        media(s);
       }
     } catch {
       s.server = ''; // the host didn't answer, or doesn't let other sites read its status
@@ -339,27 +389,60 @@ const tiles = [
     paintAll(s);
   }
 
-  function play(stream: string, s: Shared) {
+  // The lock screen, media keys and headphones: station, song, Play and Stop. This is also what lets a phone keep
+  // the sound going with the screen off.
+  function media(s: Shared) {
+    if (!('mediaSession' in navigator)) return;
+    const ms = navigator.mediaSession;
+    ms.metadata = new MediaMetadata({
+      title: s.title || s.station, artist: s.title ? s.station : '',
+      artwork: s.artwork ? [{ src: s.artwork, sizes: '512x512', type: 'image/png' }] : [],
+    });
+    ms.playbackState = s.state === 'off' || s.state === 'error' ? 'paused' : 'playing';
+    const set = (a: MediaSessionAction, f: () => void) => { try { ms.setActionHandler(a, f); } catch { /* not supported here */ } };
+    set('play', () => play(s));
+    set('pause', () => stop(s));
+    set('stop', () => stop(s));
+  }
+
+  function connect(s: Shared) {
+    s.audio.src = s.stream;
+    s.audio.play().catch(() => { if (s.state !== 'off') reconnect(s); });
+  }
+
+  function reconnect(s: Shared) {
+    clearTimeout(s.retry);
+    if (s.tries >= 5) { clearInterval(s.timer); s.state = 'error'; media(s); paintAll(s); return; }
+    s.tries++;
+    s.state = 'retry';
+    paintAll(s);
+    s.retry = window.setTimeout(() => { if (s.state === 'retry') connect(s); }, 3000);
+  }
+
+  function play(s: Shared) {
     if (s.state !== 'off' && s.state !== 'error') return;
     s.state = 'opening';
-    s.audio.src = stream;
-    s.audio.play().catch(() => { if (s.state !== 'off') { s.state = 'error'; paintAll(s); } });
+    s.tries = 0;
+    connect(s);
     void ask(s);
     clearInterval(s.timer);
-    // Ask again every 20 seconds, but only while a player is on screen and the tab is showing.
+    // Ask for the song every 20 seconds while a player is on screen; in the background once a minute, for the lock screen.
     s.timer = window.setInterval(() => {
-      if (document.hidden || ![...s.roots].some((r) => r.offsetParent)) return;
-      void ask(s);
+      const seen = !document.hidden && [...s.roots].some((r) => r.offsetParent);
+      if (seen || Date.now() - s.askedAt >= 60000) void ask(s);
     }, 20000);
+    media(s);
     paintAll(s);
   }
 
   function stop(s: Shared) {
     clearInterval(s.timer);
+    clearTimeout(s.retry);
     s.state = 'off';
     s.audio.pause();
     s.audio.removeAttribute('src');
     s.audio.load(); // lets go of the connection to the stream
+    media(s);
     paintAll(s);
   }
 
@@ -376,6 +459,7 @@ const tiles = [
     all('[data-rr-listeners]', (el) => { el.textContent = s.listeners || '–'; });
     all('[data-rr-server]', (el) => { el.textContent = s.server ? w(s.server) : '–'; });
     all('[data-rr-volume]', (el) => { el.textContent = String(Math.round(s.audio.volume * 100)); });
+    root.querySelectorAll<HTMLInputElement>('[data-rr-range]').forEach((el) => { el.value = String(Math.round(s.audio.volume * 100)); });
     all('[data-rr-play]', (el) => el.setAttribute('aria-pressed', String(on)));
     all('[data-rr-toggle]', (el) => el.setAttribute('aria-label', w(on ? 'turn-off' : 'turn-on')));
     all('[data-rr-toggle-icon]', (el) => { el.textContent = on ? '■' : '▶'; });
@@ -392,7 +476,7 @@ const tiles = [
 
   document.querySelectorAll<HTMLElement>('[data-retro-radio]').forEach((root) => {
     const stream = root.dataset.stream ?? '';
-    const s = get(stream, root.dataset.status ?? '');
+    const s = get(stream, root.dataset.status ?? '', root.dataset.station ?? '', root.dataset.artwork ?? '');
     s.roots.add(root);
     const trail: string[] = [];
     const view = () => root.querySelector<HTMLElement>('[data-view]:not([hidden])')?.dataset.view ?? 'menu';
@@ -420,9 +504,9 @@ const tiles = [
         if (el.dataset.go === 'menu') trail.length = 0;
         show(el.dataset.go, el.dataset.go !== 'menu');
       } else if (el.hasAttribute('data-rr-back')) { const to = trail.pop(); if (to) show(to, false); }
-      else if (el.hasAttribute('data-rr-play')) play(stream, s);
+      else if (el.hasAttribute('data-rr-play')) play(s);
       else if (el.hasAttribute('data-rr-stop')) stop(s);
-      else if (el.hasAttribute('data-rr-toggle')) { if (s.state === 'off' || s.state === 'error') play(stream, s); else stop(s); }
+      else if (el.hasAttribute('data-rr-toggle')) { if (s.state === 'off' || s.state === 'error') play(s); else stop(s); }
       else if (el.dataset.rrVol) s.audio.volume = Math.min(1, Math.max(0, Math.round(s.audio.volume * 100 + Number(el.dataset.rrVol)) / 100));
       else if (el.hasAttribute('data-rr-flyout')) {
         const fly = document.getElementById(el.getAttribute('aria-controls') ?? '');
@@ -430,6 +514,7 @@ const tiles = [
       } else if (el.hasAttribute('data-rr-show-recent')) root.querySelector('[data-rr-recent]')?.scrollIntoView({ block: 'nearest' });
       else if (el.getAttribute('role') === 'tab') tab(el);
     });
+    root.querySelector<HTMLInputElement>('[data-rr-range]')?.addEventListener('input', (e) => { s.audio.volume = Number((e.target as HTMLInputElement).value) / 100; });
     root.querySelector('.rr-pivot')?.addEventListener('keydown', (e) => {
       const k = (e as KeyboardEvent).key;
       if (k !== 'ArrowLeft' && k !== 'ArrowRight') return;

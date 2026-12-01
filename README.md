@@ -11,7 +11,7 @@ In 2013 and 2014, [Deovandski](https://github.com/Deovandski) built the apps for
 | Path | What it is |
 |---|---|
 | [Legacy/](Legacy) | The original source code, kept as it was: the Windows Phone and Windows 8.1 apps (C#, XAML), the Android app (Xamarin, C#), the Windows 7 gadgets (HTML, JavaScript) and the design notes. Its [read-me](Legacy/README.md) lists what was left out and why. |
-| [src/](src) | The website (Astro + TypeScript). The home page has the three recreated apps (`src/components/reusable/RetroRadio.astro`), the story of each app and the design rules. |
+| [src/](src) | The website (Astro + TypeScript). The home page has the three recreated apps (`src/components/reusable/RetroRadio.astro`), the story of each app and the design rules. `/radio/` is a plain player; the installed app opens there and keeps playing in the background. |
 | [content/i18n/](content/i18n) | The website's translations (14 languages besides English). |
 | [tools/](tools), [docs/](docs) | The build and translation tools, and why the site is built this way. |
 

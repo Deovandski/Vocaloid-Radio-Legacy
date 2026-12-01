@@ -1,0 +1,14 @@
+---
+// The installed app opens here (start_url in manifest.webmanifest.ts): just the radio, nothing else to load.
+import Base from '../layouts/Base.astro';
+import RetroRadio from '../components/reusable/RetroRadio.astro';
+import { RADIO, url } from '../lib/site';
+---
+<Base title="Radio" section="Vocaloid Radio Legacy" description="Listen to Vocaloid Radio: one button, the current song, and it keeps playing when your phone is locked.">
+  <div class="radio-page">
+    <h1 class="visually-hidden">Radio</h1>
+    <RetroRadio skin="clean" stream={RADIO.stream} status={RADIO.status} station={RADIO.name} artwork={url('icons/icon-512.png')} />
+    <p class="skin-note">It keeps playing when you lock your phone or switch apps. Install it from Settings (the gear) to keep it on your home screen.</p>
+    <p class="skin-note"><a href={url('#listen')}>Listen in the 2014 apps instead</a> · <a href={RADIO.website} translate="no">vocaloidradio.com</a> · <a href={url('#privacy')}>Privacy</a></p>
+  </div>
+</Base>
