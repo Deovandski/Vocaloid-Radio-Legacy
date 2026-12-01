@@ -1,0 +1,82 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  site:
+    name: Site checks and builds
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-node@v7
+        with:
+          node-version: "22"
+          cache: npm
+      - run: npm ci
+      # Astro keeps every resized picture in node_modules/.astro/assets/; npm ci wipes node_modules, so without this
+      # every run re-encodes every picture (on the Deovandski site: about 5.5 minutes down to 36 seconds). Restored after
+      # npm ci. A new cache is saved per commit, and the prefix brings back the latest, so only new pictures get encoded.
+      - name: Restore resized pictures from the last build
+        uses: actions/cache@v6
+        with:
+          path: node_modules/.astro
+          key: astro-${{ runner.os }}-${{ github.sha }}
+          restore-keys: astro-${{ runner.os }}-
+      - name: Type check (TypeScript, .astro files, content schemas)
+        run: npm run check
+      - name: Build the site in every language
+        run: npm run build
+      # What each page costs a visitor (perf-budget.json; CLAUDE.md › Performance). It only reports: over budget warns.
+      - name: Performance budget
+        run: node tools/perf-budget.ts --markdown >> "$GITHUB_STEP_SUMMARY" || echo "::warning::A page is over its performance budget. See the run summary and perf-budget.json."
+
+  translations:
+    name: Translations (reports only, never blocks)
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-node@v7
+        with:
+          node-version: "22"
+          cache: npm
+      - name: How much of the site is translated
+        run: |
+          npm ci
+          npx astro build
+          node tools/i18n.ts status | tee -a "$GITHUB_STEP_SUMMARY"
+
+  placeholders:
+    name: Template placeholders (reports only)
+    if: github.repository != 'Deovandski/Deovandski-repo-template'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - name: Look for REPO-NAME left over from the template
+        shell: bash
+        run: |
+          left=$(git grep -l 'REPO-NAME' -- ':!README.md' || true)
+          if [ -n "$left" ]; then
+            echo "::warning::REPO-NAME is still in these files; see 'Starting a new repo' in README.md:"
+            echo "$left"
+          fi
+
+  secrets:
+    name: No secrets or signing keys
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - shell: bash
+        run: |
+          bad=$(git ls-files | grep -Ei '(^|/)\.env(\.|$)|\.(pfx|cer|pem|key|p12)$' || true)
+          if [ -n "$bad" ]; then
+            echo "::error::These files must not be committed:"
+            echo "$bad"
+            exit 1
+          fi
