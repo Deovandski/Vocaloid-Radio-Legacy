@@ -3,18 +3,19 @@
 This repository was built with an AI assistant, **Claude** (by Anthropic), working from Deovandski's originals and direction. This page says plainly which parts are human work, which parts the AI wrote, and how the two fit together. Keep it up to date as the project grows.
 
 ## The short version
-- **The ideas and the originals are human-made.** _(Say what they are: the story, the art, the 2017 code, the design files…)_ They are Deovandski Skibinski Junior's _(and name any artists)_.
-- **No AI-generated images.** _(Keep this line only if it stays true.)_
-- **Some things are AI-written, and they're labeled.** The website's code and its own text (menus, buttons, help), the build and translation tools, and the docs. _(List anything else.)_
-- **The translations are AI-written, and every translated page says so.** The website is offered in Chinese, Japanese, Portuguese, Spanish, Arabic, Korean, Malay, Thai, German, Vietnamese, Italian, French, Hindi and Indonesian. Claude translated the English ahead of time (not machine translation on the fly), following the author's rules: names are written by sound, never translated. Each translated page carries a banner saying it was AI-translated from the original, with a link to the English. English is the source; if a translation and the English disagree, the English wins.
-- **A human decides.** Deovandski directs the work, sets the rules and chooses what gets committed.
+- **The apps are human-made.** Everything in `Legacy/` is Deovandski Skibinski Junior's work from 2013 and 2014: the Windows Phone and Windows 8.1 apps, the Android app, the Windows 7 gadgets and the design notes. Parts that started from other people's code are named in [Legacy/README.md](Legacy/README.md).
+- **No AI-generated images.** The recreated apps on the website are drawn with HTML and CSS; the one picture is the author's own flowchart.
+- **Some things are AI-written, and they're labeled.** The website's code and its own text, the recreated players, the build and translation tools, and the docs. The text inside the recreated apps is the apps' own; the design rules are quoted from the author's notes.
+- **The AI chose what to publish, by the author's rules.** It read the original folder, left out keys, certificates, store identities, pictures and built files, and replaced store and ad IDs with `REDACTED`. The list is in [Legacy/README.md](Legacy/README.md).
+- **The translations are AI-written, and every translated page says so.** The website is offered in Chinese, Japanese, Portuguese, Spanish, Arabic, Korean, Malay, Thai, German, Vietnamese, Italian, French, Hindi and Indonesian. Claude translates the English ahead of time (not machine translation on the fly). Each translated page carries a banner saying it was AI-translated from the original, with a link to the English. English is the source; if a translation and the English disagree, the English wins.
+- **A human decides.** Deovandski directs the work, sets the rules and chooses what gets merged.
 
 ## Attribution statement
 Modeled on the questions in IBM's [AI Attribution Toolkit](https://www.research.ibm.com/blog/AI-attribution-toolkit) (what AI was used, what it contributed, how much humans shaped it, and who is accountable):
 
-> **AI system:** Claude, a large language model by Anthropic, used as an assistant with access to the repository files (_month year_).
-> **Human contribution:** _(the originals, the concept, the rules, review and approval of every commit)_.
-> **AI contribution:** _(e.g. designing and coding the website and its tools; translating the website; writing the docs)_.
+> **AI system:** Claude, a large language model by Anthropic, used as an assistant with access to the repository files and the author's original folder (November 2026).
+> **Human contribution:** the apps and their source code, the design notes, the idea of a memorial site where the radio still plays, the rules, review and approval.
+> **AI contribution:** reading the original code; choosing and scrubbing the files to publish; designing and coding the website and the recreated players; writing the docs.
 > **Human modification:** Deovandski reviews and requests changes.
 > **Accountability:** Deovandski Skibinski Junior.
 
@@ -22,10 +23,12 @@ Modeled on the questions in IBM's [AI Attribution Toolkit](https://www.research.
 
 | Path | Where it comes from | What the AI did |
 |---|---|---|
-| [src/](src) | _(the author's content and design choices)_ | Designed and coded the layout, components, pages, the Settings menu (Language, Text size) and the styles. The site's own interface text is AI-written. |
+| [Legacy/](Legacy) | The author's original folder, written in 2013 and 2014. | Copied the source files; left out keys, store identities, pictures and built files; replaced store and ad IDs with `REDACTED`. Wrote `Legacy/README.md`. Nothing else was changed. |
+| [src/components/reusable/RetroRadio.astro](src/components/reusable/RetroRadio.astro) | The layouts, colours and words of the original apps (`Legacy/`). | Rebuilt the three apps in HTML and CSS and wrote the player script. |
+| [src/](src) | Facts from the original code and notes; the layout from Deovandski-repo-template. | Designed and coded the pages and styles. The site's own text is AI-written; the design rules are quoted. |
 | [tools/](tools) | `i18n.ts` is a TypeScript port of [HusbandOutWorld's](https://github.com/Deovandski/HusbandOutWorld) `tools/i18n.py`. | Written by the AI. |
 | [public/icons/](public/icons) | Placeholders rendered from `public/icon.svg`. | Converted to app icons by the AI. Replace them with the project's own. |
-| [content/i18n](content/i18n) | The website's English. | **Translated by the AI**, segment by segment. Name spellings in each `glossary.json` follow the author's rule (by sound, never translated) and match HusbandOutWorld's. |
+| [content/i18n](content/i18n) | The website's English. | **Translated by the AI**, segment by segment. |
 | [.github/](.github) | The workflows of Deovandski's other repositories. | Written by the AI. |
 | [README.md](README.md), [CLAUDE.md](CLAUDE.md), [docs/](docs), [PRIVACY.md](PRIVACY.md), [SECURITY.md](SECURITY.md), this page | Patterns from Deovandski's other repositories. | Written by the AI, from [Deovandski-repo-template](https://github.com/Deovandski/Deovandski-repo-template). |
 

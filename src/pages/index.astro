@@ -1,41 +1,140 @@
 ---
+import { Image } from 'astro:assets';
 import Base from '../layouts/Base.astro';
-import { REPO_URL, SITE_DESCRIPTION, SITE_NAME, url } from '../lib/site';
+import PillSwitch from '../components/reusable/PillSwitch.astro';
+import RetroRadio from '../components/reusable/RetroRadio.astro';
+import { RADIO, REPO_URL, SITE_DESCRIPTION, SITE_NAME, legacy, url } from '../lib/site';
+// The author's own flowchart, read straight from the originals (one source).
+import flowchart from '../../Legacy/Docs/Flowchart.png';
+
+const radio = { stream: RADIO.stream, status: RADIO.status, station: RADIO.name, links: { website: RADIO.website, donate: RADIO.donate } };
+const wp = 'Windows Phone/Vocaloid Radio Windows App';
 ---
 <Base title={SITE_NAME} description={SITE_DESCRIPTION}>
   <div class="hero">
-    <span class="badge">A short label</span>
+    <span class="badge">Open source · 2013 to 2014</span>
     <h1><span translate="no">{SITE_NAME}</span>
-      <span class="sub">What it is, in one line</span>
+      <span class="sub">The Vocaloid Radio apps, kept and playable</span>
     </h1>
-    <p class="lead">A paragraph that tells a visitor what this is and why it exists.</p>
+    <p class="lead">In 2013 and 2014, Deovandski built the apps for <span translate="no">Vocaloid Radio</span>, a fan-run internet radio: for Windows Phone, Windows 8.1, Android and the Windows 7 desktop. The stores and the phones are gone. The code is now open, and the apps are rebuilt here so the radio still plays.</p>
     <div class="actions">
-      <a class="btn" href={REPO_URL}>Source on GitHub</a>
-      <a class="btn ghost" href={url('notes/')}>Read the notes</a>
+      <a class="btn" href={url('#listen')}>Listen now</a>
+      <a class="btn ghost" href={`${REPO_URL}/tree/main/Legacy`}>Read the source code</a>
     </div>
   </div>
 
-  <section id="about">
-    <h2>About</h2>
-    <p class="lede">Replace this with the project's own content. Every heading, paragraph, list item, button and alt text becomes a translation segment; mark anything that must stay as it is with <code>translate="no"</code>.</p>
-    <p><button class="btn small" id="demo" type="button">Press me</button> <span id="demo-out" aria-live="polite"></span></p>
+  <section id="listen">
+    <h2>Listen</h2>
+    <p class="lede">Pick an app and press Play. Each one is redrawn in HTML from its original layout and uses the app's own words. They all play the same live stream of <a href={RADIO.website} translate="no">Vocaloid Radio</a>.</p>
+    <PillSwitch
+      label="Which app to show"
+      options={[
+        { id: 'skin-tab-phone', controls: 'skin-phone', label: 'Windows Phone' },
+        { id: 'skin-tab-android', controls: 'skin-android', label: 'Android' },
+        { id: 'skin-tab-gadget', controls: 'skin-gadget', label: 'Windows 7 gadget' },
+      ]}
+    />
+    <div class="skins">
+      <div id="skin-phone" role="tabpanel" aria-labelledby="skin-tab-phone">
+        <RetroRadio skin="phone" {...radio} />
+        <p class="skin-note">Version 4.2 for Windows Phone 8.1. Open Radio Stream, pick a player, then press Play. The phone's Back key works.</p>
+      </div>
+      <div id="skin-android" role="tabpanel" aria-labelledby="skin-tab-android" hidden>
+        <RetroRadio skin="android" {...radio} />
+        <p class="skin-note">Version 1.0 for Android. Play and Stop at the top, the song below, and App Information for the second screen.</p>
+      </div>
+      <div id="skin-gadget" role="tabpanel" aria-labelledby="skin-tab-gadget" hidden>
+        <RetroRadio skin="gadget" {...radio} />
+        <p class="skin-note">The Full gadget, version 2.2, for the Windows 7 desktop, drawn at twice its size. PL opens the recent songs, then play or stop, volume down and volume up.</p>
+      </div>
+    </div>
+    <ul class="notes">
+      <li>The station is run by its own team, not by this site. If it helps your day, <a href={RADIO.donate}>support the station</a>.</li>
+      <li>In 2014 the radio had a 128kbps and a 192kbps stream, and the apps let you choose. Today it has one stream, so both players play the same one.</li>
+      <li>The apps showed album art and a list of recent songs from the radio host's widgets. Those widgets are not used here: the players show the current song, and list the songs heard since you pressed Play.</li>
+      <li>Website, App Blog, Request Song and Featured Pages opened web pages inside the apps. The ones whose pages are gone are switched off.</li>
+    </ul>
+  </section>
+
+  <section id="apps">
+    <h2>The apps</h2>
+    <div class="app-cards">
+      <article>
+        <h3>Windows Phone and Windows 8.1</h3>
+        <p class="app-meta" translate="no">C# · XAML · 1.0.1 → 4.2</p>
+        <p>The main app. Versions 1.0.1 to 3.1 were for Windows Phone 8.0 and started from Windows Phone App Studio. Versions 4 to 4.2 were rewritten as one universal app for Windows Phone 8.1 and Windows 8.1.</p>
+        <ul>
+          <li>Kept playing in the background, with its own audio task.</li>
+          <li>A 128kbps player ("best for 3G") and a 192kbps player ("best for WiFi/4G").</li>
+          <li>Three pages in the player: Radio Stream, Recent Songs and Vocaloid Radio.</li>
+          <li>Player and stream status in plain words, from "Verifying Internet" to "Radio is Streaming!".</li>
+          <li>Text in English, Spanish, Italian and Brazilian Portuguese.</li>
+        </ul>
+        <p><a href={legacy(wp)}>Windows Phone source</a></p>
+      </article>
+      <article>
+        <h3>Android</h3>
+        <p class="app-meta" translate="no">Xamarin · C# · 1.0</p>
+        <p>Version 1.0, written in C# with Xamarin, for Android 4.0.3 and newer.</p>
+        <ul>
+          <li>Play and Stop, with the 128kbps stream.</li>
+          <li>A background service that handles audio focus, keeps Wi-Fi awake and answers the lock screen's media buttons.</li>
+          <li>A second screen for the radio's website, featured pages, the developer blog and recent tracks.</li>
+        </ul>
+        <p><a href={legacy('Android')}>Android source</a></p>
+      </article>
+      <article>
+        <h3>Windows 7 gadgets</h3>
+        <p class="app-meta" translate="no">HTML · CSS · JavaScript · 1.0 → 3.1</p>
+        <p>Small desktop gadgets, based on David Gevaerts' radio gadget. Version 2.2 was one Full gadget. Version 3.1 split it in two: a Player gadget and an Info gadget.</p>
+        <ul>
+          <li>Played the stream through Windows Media Player.</li>
+          <li>Volume started at 80 and moved in steps of 10.</li>
+          <li>A flyout with the recent songs.</li>
+        </ul>
+        <p><a href={legacy('Windows Gadget')}>Gadget source</a></p>
+      </article>
+    </div>
+  </section>
+
+  <section id="rules">
+    <h2>The design rules</h2>
+    <p class="lede">Deovandski wrote these rules in September 2014 for anyone building another Vocaloid Radio app. These are the main ones, quoted from <a href={legacy('Docs')}>his notes</a>.</p>
+    <ol class="rules">
+      <li>Must be background capable media. Also must be able to handle changes in audio focus.</li>
+      <li>Must have the 128kbps and 192kbps streams with current track, RSS Feed and Recent Songs widgets.</li>
+      <li>Do not use copyrighted content, you may use public domain and some artworks like the Official Logo because we cannot find the author.</li>
+      <li>App must show a page with Technical Information where the user can see what is going on with server side issues (When the radio is offline.)</li>
+      <li>You may display Ads but they must not be in the way of the user control.</li>
+      <li>App version must be displayed on the main menu or about pages.</li>
+      <li>You must globalize your app! Localization is also important but not necessary at this moment.</li>
+    </ol>
+    <figure class="flow">
+      <Image src={flowchart} alt="The app's page flowchart: Main Menu, then Stream Selection, then the 128kbps Player or the 192kbps Player. A note says all other pages must open from the app's bottom bar on the Main Menu, or from buttons that open a second frame." widths={[480, 800, 1310]} sizes="(max-width: 860px) 92vw, 800px" data-date-label="2014" />
+      <figcaption>The page flowchart from the design notes.</figcaption>
+    </figure>
+  </section>
+
+  <section id="source">
+    <h2>The source code</h2>
+    <p class="lede">Everything is in the <a href={`${REPO_URL}/tree/main/Legacy`}><code>Legacy</code> folder</a>, as it was written. The code is under the <a href={`${REPO_URL}/blob/main/LICENSE`}>MIT license</a>.</p>
+    <ul class="notes">
+      <li><a href={legacy(`${wp}/Windows 8.1 Target/Version 4.2`)}>Windows Phone 8.1 and Windows 8.1 app, version 4.2</a></li>
+      <li><a href={legacy(`${wp}/Windows 8.0 Target`)}>Windows Phone 8.0 apps, versions 2.5.1, 3 and 3.1</a></li>
+      <li><a href={legacy('Android')}>Android app, version 1.0</a></li>
+      <li><a href={legacy('Windows Gadget')}>Windows 7 gadgets, versions 2.2 and 3.1</a></li>
+      <li><a href={legacy('Docs')}>Design notes and translation sheets</a></li>
+    </ul>
+    <h3>What was left out</h3>
+    <p class="lede">Signing keys, certificates and store identities are not in the repository, and the store and ad IDs in the code now read <code>REDACTED</code>. Pictures are left out too: the apps used fan art and banners that belong to other people. Built files and other people's libraries are not included. The full list is in the <a href={`${REPO_URL}/blob/main/Legacy/README.md`}>Legacy read-me</a>.</p>
+    <p class="lede">This is a memorial, not a product. <span translate="no">Vocaloid Radio</span> belongs to its team, and VOCALOID is a trademark of Yamaha Corporation. This site is not affiliated with either.</p>
   </section>
 
   <section id="privacy">
     <h2>Privacy</h2>
     <p class="lede">This website has no cookies, no analytics and no ads. It's hosted on GitHub Pages, so <a href="https://docs.github.com/site-policy/privacy-policies/github-general-privacy-statement">GitHub</a> sees your IP address when it sends you the page. Questions go to <a href={`${REPO_URL}/issues`}>GitHub issues</a>.</p>
+    <p class="lede"><strong>The radio.</strong> Nothing is asked of the radio until you press Play. After that, your browser connects to the radio's host (<span translate="no">vocaloid.radioca.st</span>) for the sound, and asks it for the song title every 20 seconds while a player is on screen. That host sees your IP address, like any website you visit. Pressing Stop ends both. The list of recent songs lives in the page only and is gone when you leave.</p>
     <p class="lede">Your Language and Text size choices are saved in this browser only, so the site remembers them next time. They never leave your device.</p>
     <p class="lede">To open without a connection, the site saves copies of the pages you visit, with their styles and scripts, in your browser's storage. Images are never saved. The copies stay on your device and are never sent anywhere; clearing the site's data removes them.</p>
   </section>
-
-  <Fragment slot="ui-strings">
-    <span data-k="demo-done">Pressed. This sentence came from the page, so it is translated too.</span>
-  </Fragment>
 </Base>
-
-<script>
-  // Example of script text from #ui-strings. Delete it with the demo button.
-  import { t } from '../scripts/i18n.ts';
-  const out = document.querySelector('#demo-out');
-  document.querySelector('#demo')?.addEventListener('click', () => { if (out) out.textContent = t('demo-done'); });
-</script>

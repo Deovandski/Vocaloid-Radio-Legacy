@@ -21,3 +21,8 @@ Desktop.ini
 *.cer
 *.pem
 *.key
+*.keystore
+*.jks
+*.p12
+*.snk
+Package.StoreAssociation.xml

@@ -1,0 +1,446 @@
+---
+/**
+ * RetroRadio: an internet radio player dressed as one of three 2014 apps, recreated in HTML and CSS from the
+ * Vocaloid Radio source code in Legacy/ (no pictures from the apps are used):
+ *   skin="phone"    Windows Phone 8.1 app 4.2: main menu tiles, stream selection, and the player with its three
+ *                   pages (Radio Stream, Recent Songs, Vocaloid Radio), Stop and Play.
+ *   skin="android"  Android app 1.0: Play, Stop, App Information, the song panel and the second screen.
+ *   skin="gadget"   Windows 7 desktop gadget 2.2: playlist, play/stop, volume down and up, and the flyout.
+ *
+ *   <RetroRadio skin="phone" stream="https://example.com/stream" status="https://example.com/status-json.xsl"
+ *     links={{ website: 'https://example.com/', blog: 'https://blog.example.com/' }} />
+ *
+ * Props:
+ *   skin     'phone' | 'android' | 'gadget'. Default 'phone'.
+ *   stream   the audio stream's address (https). Required.
+ *   status   optional: an Icecast status-json.xsl address, for the song title and listener count.
+ *   station  the station's name. Default "Vocaloid Radio".
+ *   links    optional addresses for the menu buttons: website, blog, request, donate, featured. A button with no
+ *            address is shown switched off.
+ *
+ * Every player on a page with the same `stream` shares one audio element, so they stay in step. Nothing is asked of
+ * the stream's host until Play is pressed; while playing, the song title is asked for every 20 seconds, and only
+ * while the player is on screen. Recent songs are the ones heard since Play was pressed (kept in memory only).
+ * Nothing is saved. All words are in the markup, so translations cover them. No imports from the site.
+ * Keyboard: every control is a button or a link. Animations stop for prefers-reduced-motion.
+ * Theme: the skins keep the apps' own colours on purpose; --retro-radio-scale (1) sizes the gadget.
+ */
+interface Links { website?: string; blog?: string; request?: string; donate?: string; featured?: string }
+interface Props { skin?: 'phone' | 'android' | 'gadget'; stream: string; status?: string; station?: string; links?: Links }
+const { skin = 'phone', stream, status, station = 'Vocaloid Radio', links = {} } = Astro.props;
+const uid = `rr-${Math.random().toString(36).slice(2, 8)}`;
+const tiles = [
+  { key: 'website', label: 'Website', href: links.website, icon: 'M12 2a10 10 0 100 20 10 10 0 000-20zm0 2c1.2 0 2.7 2.4 3.2 6H8.8C9.3 6.4 10.8 4 12 4zM4.3 14a8 8 0 010-4h2.5a22 22 0 000 4zm.8 2h2.1c.3 1.500.8 2.8 1.4 3.7A8 8 0 015.1 16zm2.1-8H5.1a8 8 0 013.5-3.7C8 5.2 7.5 6.5 7.2 8zM12 20c-1.2 0-2.7-2.4-3.2-6h6.4c-.5 3.6-2 6-3.2 6zm3.4-.3c.6-.9 1.1-2.2 1.4-3.7h2.1a8 8 0 01-3.5 3.7zM17.2 14a22 22 0 000-4h2.5a8 8 0 010 4zm-.4-6c-.3-1.5-.8-2.8-1.4-3.7A8 8 0 0118.9 8z' },
+  { key: 'blog', label: 'App Blog', href: links.blog, icon: 'M4 4h16v12H8l-4 4zm3 3v2h10V7zm0 4v2h7v-2z' },
+  { key: 'stream', label: 'Radio Stream', href: undefined, icon: 'M9 3v10.6A4 4 0 1011 17V7h8V3z' },
+  { key: 'request', label: 'Request Song', href: links.request, icon: 'M6 3h9l4 4v14H6zm8 1.5V8h3.5zM9 12v2h7v-2zm0 4v2h7v-2z' },
+  { key: 'donate', label: 'Donate', href: links.donate, icon: 'M12 21s-8-5.3-8-11a4.5 4.5 0 018-2.8A4.5 4.5 0 0120 10c0 5.7-8 11-8 11z' },
+  { key: 'featured', label: 'Featured Pages', href: links.featured, icon: 'M12 2l3 6.5 7 .9-5.1 4.8 1.3 6.9L12 17.7 5.8 21.1l1.3-6.9L2 9.4l7-.9z' },
+];
+---
+<div class={`retro-radio retro-radio--${skin}`} data-retro-radio data-stream={stream} data-status={status} data-skin={skin}>
+  {/* Words the script writes (the apps' own status texts), kept here so translations cover them. */}
+  <div hidden data-rr-words>
+    <span data-w="off">Radio is Off. Press Play!</span>
+    <span data-w="opening">Radio is Opening!</span>
+    <span data-w="buffering">Waiting for Buffer...</span>
+    <span data-w="playing">Radio is Streaming!</span>
+    <span data-w="error">Could not connect to Stream...</span>
+    <span data-w="net-on">Network detected</span>
+    <span data-w="net-off">Not Connected to any Network!</span>
+    <span data-w="online">Online</span>
+    <span data-w="offline">Offline</span>
+    <span data-w="no-title">Press Play to see the current song</span>
+    <span data-w="no-info">Song information is not available right now</span>
+    <span data-w="no-recent">Songs show up here as they play.</span>
+    <span data-w="turn-on">Turn on {station}</span>
+    <span data-w="turn-off">Turn off {station}</span>
+  </div>
+
+  {skin === 'phone' && (
+    <div class="rr-phone">
+      <div class="rr-phone__screen">
+        <div class="rr-statusbar" aria-hidden="true" translate="no"><span>▂▄▆</span><span data-rr-clock>12:00</span></div>
+
+        <div class="rr-view rr-menu" data-view="menu">
+          <p class="rr-menu__title" translate="no">{station}</p>
+          <div class="rr-tiles">
+            {tiles.map((t) => t.key === 'stream' ? (
+              <button type="button" class="rr-tile" data-go="select">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d={t.icon} /></svg><span>{t.label}</span>
+              </button>
+            ) : t.href ? (
+              <a class="rr-tile" href={t.href} target="_blank" rel="noopener">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d={t.icon} /></svg><span>{t.label}</span>
+              </a>
+            ) : (
+              <span class="rr-tile rr-tile--off" aria-disabled="true">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d={t.icon} /></svg><span>{t.label}</span>
+              </span>
+            ))}
+          </div>
+          <div class="rr-appbar"><span class="rr-appbar__help" aria-hidden="true">?</span><span>App Version: 4.2</span></div>
+        </div>
+
+        <div class="rr-view rr-select" data-view="select" hidden>
+          <div class="rr-tiles">
+            <button type="button" class="rr-tile" data-go="player" data-rate="128"><b translate="no">128</b><span>128Kbps Player</span></button>
+            <button type="button" class="rr-tile" data-go="player" data-rate="192"><b translate="no">192</b><span>192Kbps Player</span></button>
+          </div>
+          <p class="rr-select__hint">128kbps = best for 3G</p>
+          <p class="rr-select__hint">192kbps = best for WiFi/4G</p>
+        </div>
+
+        <div class="rr-view rr-player" data-view="player" hidden>
+          <div class="rr-pivot" role="tablist" aria-label={station}>
+            <button type="button" role="tab" id={`${uid}-t1`} aria-controls={`${uid}-p1`} aria-selected="true">Radio Stream</button>
+            <button type="button" role="tab" id={`${uid}-t2`} aria-controls={`${uid}-p2`} aria-selected="false" tabindex="-1">Recent Songs</button>
+            <button type="button" role="tab" id={`${uid}-t3`} aria-controls={`${uid}-p3`} aria-selected="false" tabindex="-1" translate="no">{station}</button>
+          </div>
+          <div class="rr-pane" role="tabpanel" id={`${uid}-p1`} aria-labelledby={`${uid}-t1`}>
+            <div class="rr-song">
+              <div class="rr-art" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M9 3v10.6A4 4 0 1011 17V7h8V3z" /></svg></div>
+              <p class="rr-song__title" data-rr-title aria-live="polite"></p>
+              <p class="rr-song__meta">Server Status</p>
+              <p class="rr-song__meta">Current listeners <span data-rr-listeners translate="no">–</span></p>
+              <p class="rr-song__meta">Server is <span data-rr-server>–</span></p>
+            </div>
+            <dl class="rr-status">
+              <div><dt><span data-rr-rate translate="no">192</span>kbps Player Status</dt><dd data-rr-net>_</dd></div>
+              <div><dt><span data-rr-rate translate="no">192</span>kbps Stream Status</dt><dd data-rr-state aria-live="polite">_</dd></div>
+            </dl>
+            <div class="rr-buttons">
+              <button type="button" data-rr-stop>Stop</button>
+              <button type="button" data-rr-play>Play</button>
+            </div>
+          </div>
+          <div class="rr-pane rr-pane--recent" role="tabpanel" id={`${uid}-p2`} aria-labelledby={`${uid}-t2`} hidden>
+            <ol class="rr-recent" data-rr-recent></ol>
+          </div>
+          <div class="rr-pane rr-pane--about" role="tabpanel" id={`${uid}-p3`} aria-labelledby={`${uid}-t3`} hidden>
+            <p>Issues? Please check your connection or try the other stream.</p>
+            <p>More information on the mainPage bottombar or VocaloidRadioApp.blogspot.com</p>
+          </div>
+        </div>
+      </div>
+      <div class="rr-phone__keys">
+        <button type="button" data-rr-back aria-label="Back">←</button>
+        <button type="button" data-go="menu" aria-label="Start: main menu"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 5l8-1.2V11H3zm9-1.4L21 2v9h-9zM3 12.5h8V20l-8-1.2zm9 0h9V22l-9-1.4z" /></svg></button>
+        <span aria-hidden="true">⌕</span>
+      </div>
+    </div>
+  )}
+
+  {skin === 'android' && (
+    <div class="rr-droid">
+      <div class="rr-droid__screen">
+        <div class="rr-statusbar" aria-hidden="true" translate="no"><span>▂▄▆</span><span data-rr-clock>12:00</span></div>
+        <div class="rr-view" data-view="menu">
+          <p class="rr-droid__bar" translate="no">{station}</p>
+          <div class="rr-droid__body">
+            <div class="rr-droid__row">
+              <button type="button" class="rr-holo" data-rr-play><span aria-hidden="true">▶</span>Play</button>
+              <button type="button" class="rr-holo" data-rr-stop><span aria-hidden="true">■</span>Stop</button>
+            </div>
+            <button type="button" class="rr-holo rr-holo--wide" data-go="info">App Information</button>
+            <div class="rr-song">
+              <div class="rr-art" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M9 3v10.6A4 4 0 1011 17V7h8V3z" /></svg></div>
+              <p class="rr-song__title" data-rr-title aria-live="polite"></p>
+              <p class="rr-song__meta">Server Status</p>
+              <p class="rr-song__meta">Current listeners <span data-rr-listeners translate="no">–</span></p>
+              <p class="rr-song__meta">Server is <span data-rr-server>–</span></p>
+              <p class="rr-song__meta rr-song__state" data-rr-state aria-live="polite"></p>
+            </div>
+          </div>
+        </div>
+        <div class="rr-view" data-view="info" hidden>
+          <p class="rr-droid__bar">VR App Version 1.0</p>
+          <div class="rr-droid__grid">
+            {links.website ? <a class="rr-holo" href={links.website} target="_blank" rel="noopener" translate="no">{station}</a> : <span class="rr-holo rr-holo--off" translate="no">{station}</span>}
+            {links.featured ? <a class="rr-holo" href={links.featured} target="_blank" rel="noopener">Featured Pages</a> : <span class="rr-holo rr-holo--off">Featured Pages</span>}
+            {links.blog ? <a class="rr-holo" href={links.blog} target="_blank" rel="noopener">Dev Blog</a> : <span class="rr-holo rr-holo--off">Dev Blog</span>}
+            <button type="button" class="rr-holo" data-rr-show-recent>Recent Tracks</button>
+          </div>
+          <div class="rr-pane--recent rr-droid__web"><ol class="rr-recent" data-rr-recent></ol></div>
+        </div>
+      </div>
+      <div class="rr-phone__keys">
+        <button type="button" data-rr-back aria-label="Back">◁</button>
+        <button type="button" data-go="menu" aria-label="Home: first screen">○</button>
+        <span aria-hidden="true">□</span>
+      </div>
+    </div>
+  )}
+
+  {skin === 'gadget' && (
+    <div class="rr-desk">
+      <div class="rr-gadget">
+        <p class="rr-gadget__name" translate="no">{station}</p>
+        <p class="rr-gadget__server">Server is <span data-rr-server>–</span></p>
+        <div class="rr-art" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M9 3v10.6A4 4 0 1011 17V7h8V3z" /></svg></div>
+        <p class="rr-gadget__song" data-rr-title aria-live="polite"></p>
+        <div class="rr-gadget__keys">
+          <button type="button" data-rr-flyout aria-expanded="false" aria-controls={`${uid}-fly`} aria-label="Display Recent Songs" translate="no">PL</button>
+          <button type="button" data-rr-toggle aria-label={`Turn on ${station}`}><span data-rr-toggle-icon aria-hidden="true">▶</span></button>
+          <button type="button" data-rr-vol="-10" aria-label="Volume Down">−</button>
+          <button type="button" data-rr-vol="10" aria-label="Volume Up">+</button>
+        </div>
+        <p class="rr-gadget__vol">Volume <span data-rr-volume translate="no">80</span></p>
+      </div>
+      <div class="rr-flyout rr-pane--recent" id={`${uid}-fly`} hidden>
+        <p class="rr-flyout__state" data-rr-state aria-live="polite"></p>
+        <ol class="rr-recent" data-rr-recent></ol>
+      </div>
+    </div>
+  )}
+</div>
+
+<style is:global>
+  .retro-radio { --rr-sky: #7fd1f4; --rr-navy: #0b0b61; --rr-recent: #173f6e; font-family: "Segoe UI", "Segoe WP", system-ui, sans-serif; line-height: 1.3; display: grid; justify-items: center; direction: ltr; /* the devices keep their own layout in every language */ }
+  .retro-radio *, .retro-radio *::before { box-sizing: border-box; }
+  :where(.retro-radio) :where(p, ol, dl, dd) { margin: 0; padding: 0; }
+  :where(.retro-radio) button { font: inherit; cursor: pointer; }
+  .retro-radio [hidden] { display: none !important; }
+  .retro-radio :focus-visible { outline: 3px solid #ffd54a; outline-offset: 2px; }
+
+  /* shared pieces */
+  .rr-statusbar { display: flex; justify-content: space-between; padding: 3px 10px; font-size: 11px; color: #fff; background: #000; }
+  .rr-art { width: 96px; height: 96px; margin: 0 auto 8px; display: grid; place-items: center; background: rgba(255, 255, 255, .12); border: 1px solid rgba(127, 209, 244, .5); }
+  .rr-art svg { width: 56%; fill: var(--rr-sky); }
+  .retro-radio.is-playing .rr-art svg { animation: rr-bob 1.2s ease-in-out infinite alternate; }
+  @keyframes rr-bob { to { transform: translateY(-5px); } }
+  @media (prefers-reduced-motion: reduce) { .retro-radio.is-playing .rr-art svg { animation: none; } }
+  .rr-song { background: var(--rr-navy); color: var(--rr-sky); text-align: center; padding: 14px 10px; }
+  .rr-song__title { font-size: 16px; min-height: 2.6em; overflow-wrap: anywhere; }
+  .rr-song__meta { font-size: 13px; }
+  .rr-song__meta:first-of-type { margin-top: 8px; }
+  .rr-pane--recent { background: var(--rr-recent); color: #d4d4d4; }
+  .rr-recent { list-style: none; font-size: 13px; }
+  .rr-recent li { padding: 7px 10px; border-bottom: 1px solid rgba(255, 255, 255, .14); overflow-wrap: anywhere; }
+  .rr-recent li time { opacity: .75; margin-inline-end: 8px; }
+  .rr-recent li.rr-empty { opacity: .8; border: 0; text-align: center; padding: 18px 10px; }
+
+  /* the two phones */
+  .rr-phone, .rr-droid { width: min(330px, 100%); background: #111; border-radius: 30px; padding: 16px 12px 8px; box-shadow: 0 12px 34px rgba(0, 0, 0, .35), inset 0 0 0 2px #2c2c2c; }
+  .rr-phone__screen, .rr-droid__screen { height: 540px; display: flex; flex-direction: column; overflow: hidden; background: #000; }
+  .rr-view { flex: 1; min-height: 0; display: flex; flex-direction: column; }
+  .rr-phone__keys { display: flex; justify-content: space-around; align-items: center; padding: 8px 0 4px; color: #ddd; font-size: 20px; }
+  .rr-phone__keys button { background: none; border: 0; color: inherit; width: 48px; height: 40px; border-radius: 8px; display: grid; place-items: center; }
+  .rr-phone__keys button:hover { background: #2a2a2a; }
+  .rr-phone__keys svg { width: 20px; fill: currentColor; }
+
+  /* Windows Phone 4.2 */
+  .rr-menu, .rr-select { background: linear-gradient(#2e7fc0, #0f2f6b 70%, #0a1d47); padding: 6px 12px 0; }
+  .rr-menu__title { font-size: 34px; font-weight: 300; color: var(--rr-sky); text-align: center; margin: 4px 0 10px; }
+  .rr-tiles { display: grid; grid-template-columns: 1fr 1fr; gap: 10px 14px; justify-items: center; }
+  .rr-tile { width: 130px; height: 130px; display: grid; grid-template-rows: 1fr auto; justify-items: center; align-items: center; padding: 10px 6px 8px; background: rgba(226, 232, 238, .65); color: #0d1c3f; border: 0; text-decoration: none; font-weight: 700; font-size: 14px; text-align: center; }
+  .rr-tile svg { width: 62px; fill: #0d1c3f; }
+  .rr-tile b { font-size: 44px; font-weight: 300; }
+  .rr-tile:hover { background: rgba(240, 246, 250, .85); }
+  .rr-tile:active { transform: scale(.97); }
+  .rr-tile--off { opacity: .45; }
+  .rr-appbar { margin: auto -12px 0; background: #1f1f1f; color: #bbb; font-size: 12px; display: flex; align-items: center; gap: 12px; padding: 8px 14px; }
+  .rr-appbar__help { width: 26px; height: 26px; border: 2px solid #fff; color: #fff; border-radius: 50%; display: grid; place-items: center; font-weight: 700; }
+  .rr-select { padding-top: 50px; }
+  .rr-select__hint { color: var(--rr-sky); font-size: 23px; font-weight: 300; text-align: center; margin-top: 22px; }
+  .rr-player { background: linear-gradient(#10315e, #050b1c); color: #fff; }
+  .rr-pivot { display: flex; gap: 18px; padding: 10px 12px 8px; overflow-x: auto; scrollbar-width: none; }
+  .rr-pivot button { background: none; border: 0; padding: 0; color: rgba(255, 255, 255, .45); font-size: 30px; font-weight: 300; white-space: nowrap; }
+  .rr-pivot button[aria-selected="true"] { color: #fff; }
+  .rr-pane { flex: 1; min-height: 0; overflow-y: auto; display: flex; flex-direction: column; }
+  .rr-player .rr-song { flex: 1; display: flex; flex-direction: column; justify-content: center; margin: 0 12px; }
+  .rr-status { display: grid; grid-template-columns: 1fr 1fr; text-align: center; padding: 10px 6px; font-size: 14px; }
+  .rr-status dt { font-weight: 700; }
+  .rr-status dd { min-height: 2.6em; }
+  .rr-buttons { display: grid; grid-template-columns: 1fr 1fr; }
+  .rr-buttons button { background: #000; color: #fff; border: 2px solid #fff; margin: 6px; padding: 14px 0; font-size: 18px; }
+  .rr-buttons button:hover { background: #222; }
+  .rr-buttons button[aria-pressed="true"] { background: #fff; color: #000; }
+  .rr-pane--about { padding: 16px 12px; gap: 18px; color: var(--rr-sky); font-size: 21px; font-weight: 300; background: none; }
+
+  /* Android 1.0 */
+  .rr-droid__screen { background: #e4e4e4; font-family: Roboto, "Segoe UI", system-ui, sans-serif; }
+  .rr-droid__bar { background: #000; color: #fff; padding: 10px 12px; font-size: 17px; border-bottom: 2px solid #33b5e5; }
+  .rr-droid__body { flex: 1; min-height: 0; padding: 8px; display: flex; flex-direction: column; gap: 14px; }
+  .rr-droid__row { display: flex; justify-content: space-between; padding: 0 6px; }
+  .rr-holo { display: grid; justify-items: center; gap: 2px; min-width: 96px; padding: 8px 10px; background: linear-gradient(#d9d9d9, #c4c4c4); color: #222; border: 1px solid #a9a9a9; border-radius: 2px; font-size: 14px; text-decoration: none; text-align: center; }
+  .rr-holo span { font-size: 18px; }
+  .rr-holo:hover { background: #cfe9f6; }
+  .rr-holo[aria-pressed="true"] { box-shadow: inset 0 -3px 0 #33b5e5; }
+  .rr-holo--wide { width: 100%; }
+  .rr-holo--off { opacity: .5; }
+  .rr-droid__body .rr-song { flex: 1; display: flex; flex-direction: column; justify-content: center; }
+  .rr-song__state { margin-top: 8px; font-style: italic; }
+  .rr-droid__grid { display: grid; grid-template-columns: 1fr 1fr; background: #cfcfcf; }
+  .rr-droid__web { flex: 1; min-height: 0; overflow-y: auto; }
+
+  /* Windows 7 gadget 2.2, drawn at twice its 122 x 180 size */
+  .rr-desk { display: flex; flex-wrap: wrap; gap: 14px; align-items: flex-start; justify-content: center; padding: 26px 18px; width: min(560px, 100%); border-radius: 10px; background: linear-gradient(160deg, #1b5a9c, #0b2a55 60%, #071a36); box-shadow: inset 0 0 0 1px rgba(255, 255, 255, .15); }
+  .rr-gadget { width: calc(244px * var(--retro-radio-scale, 1)); min-height: 360px; display: flex; flex-direction: column; align-items: center; text-align: center; padding: 12px 10px 10px; background: linear-gradient(#35b0f2, #1590dc); border: 2px solid #0b5f9c; border-radius: 6px; box-shadow: 4px 4px 0 rgba(0, 0, 0, .35); }
+  .rr-gadget__name { color: #000076; font-weight: 700; font-size: 20px; }
+  .rr-gadget__server { color: #000076; font-size: 16px; margin-bottom: 10px; }
+  .rr-gadget .rr-art { width: 120px; height: 120px; background: rgba(0, 0, 118, .18); border-color: rgba(0, 0, 118, .4); }
+  .rr-gadget .rr-art svg { fill: #e8f7ff; }
+  .rr-gadget__song { color: #e8f7ff; font-size: 15px; flex: 1; overflow-wrap: anywhere; }
+  .rr-gadget__keys { display: grid; grid-template-columns: repeat(4, 1fr); gap: 6px; width: 100%; margin-top: 10px; }
+  .rr-gadget__keys button { height: 44px; background: linear-gradient(#f4f4f4, #b9b9b9); border: 2px solid #333; border-radius: 4px; color: #111; font-weight: 700; font-size: 18px; }
+  .rr-gadget__keys button:hover { background: linear-gradient(#cfcfcf, #8f8f8f); }
+  .rr-gadget__vol { color: #000076; font-size: 12px; margin-top: 6px; }
+  .rr-flyout { width: min(260px, 100%); max-height: 360px; overflow-y: auto; border: 2px solid #0b5f9c; border-radius: 6px; font-family: "Segoe UI", system-ui, sans-serif; }
+  .rr-flyout__state { padding: 8px 10px; font-size: 13px; background: rgba(0, 0, 0, .25); }
+</style>
+
+<script>
+  // One shared audio element and song list per stream address, so every skin on the page stays in step.
+  type State = 'off' | 'opening' | 'buffering' | 'playing' | 'error';
+  interface Shared {
+    audio: HTMLAudioElement; state: State; title: string; listeners: string; server: 'online' | 'offline' | '';
+    recent: { at: string; title: string }[]; status: string; timer: number; asked: boolean; roots: Set<HTMLElement>;
+  }
+  const shared = new Map<string, Shared>();
+  const clock = () => new Date().toLocaleTimeString([], { hour: '2-digit', minute: '2-digit' });
+
+  function get(stream: string, status: string): Shared {
+    let s = shared.get(stream);
+    if (s) { if (!s.status) s.status = status; return s; }
+    const audio = new Audio();
+    audio.preload = 'none';
+    audio.volume = 0.8;
+    const made: Shared = { audio, state: 'off', title: '', listeners: '', server: '', recent: [], status, timer: 0, asked: false, roots: new Set() };
+    const set = (state: State) => { made.state = state; paintAll(made); };
+    audio.addEventListener('playing', () => set('playing'));
+    audio.addEventListener('waiting', () => { if (made.state !== 'off') set('buffering'); });
+    audio.addEventListener('error', () => { if (made.state !== 'off') set('error'); });
+    audio.addEventListener('volumechange', () => paintAll(made));
+    shared.set(stream, made);
+    return made;
+  }
+
+  async function ask(s: Shared) {
+    if (!s.status) return;
+    try {
+      const r = await fetch(s.status, { cache: 'no-store' });
+      const sources = (await r.json())?.icestats?.source;
+      const list: Record<string, unknown>[] = Array.isArray(sources) ? sources : sources ? [sources] : [];
+      const src = list.find((x) => typeof x.title === 'string' && x.title) ?? list[0];
+      s.server = src ? 'online' : 'offline';
+      s.listeners = String(list.reduce((n, x) => n + (Number(x.listeners) || 0), 0));
+      const title = typeof src?.title === 'string' ? src.title : '';
+      if (title && title !== s.title) {
+        s.title = title;
+        s.recent.unshift({ at: clock(), title });
+        s.recent.length = Math.min(s.recent.length, 20);
+        if ('mediaSession' in navigator) navigator.mediaSession.metadata = new MediaMetadata({ title });
+      }
+    } catch {
+      s.server = ''; // the host didn't answer, or doesn't let other sites read its status
+    }
+    s.asked = true;
+    paintAll(s);
+  }
+
+  function play(stream: string, s: Shared) {
+    if (s.state !== 'off' && s.state !== 'error') return;
+    s.state = 'opening';
+    s.audio.src = stream;
+    s.audio.play().catch(() => { if (s.state !== 'off') { s.state = 'error'; paintAll(s); } });
+    void ask(s);
+    clearInterval(s.timer);
+    // Ask again every 20 seconds, but only while a player is on screen and the tab is showing.
+    s.timer = window.setInterval(() => {
+      if (document.hidden || ![...s.roots].some((r) => r.offsetParent)) return;
+      void ask(s);
+    }, 20000);
+    paintAll(s);
+  }
+
+  function stop(s: Shared) {
+    clearInterval(s.timer);
+    s.state = 'off';
+    s.audio.pause();
+    s.audio.removeAttribute('src');
+    s.audio.load(); // lets go of the connection to the stream
+    paintAll(s);
+  }
+
+  function paintAll(s: Shared) { s.roots.forEach((r) => paint(r, s)); }
+
+  function paint(root: HTMLElement, s: Shared) {
+    const w = (k: string) => root.querySelector(`[data-rr-words] [data-w="${k}"]`)?.textContent ?? '';
+    const all = (sel: string, f: (el: HTMLElement) => void) => root.querySelectorAll<HTMLElement>(sel).forEach(f);
+    root.classList.toggle('is-playing', s.state === 'playing');
+    const on = s.state !== 'off' && s.state !== 'error';
+    all('[data-rr-state]', (el) => { el.textContent = w(s.state); });
+    all('[data-rr-net]', (el) => { el.textContent = w(navigator.onLine ? 'net-on' : 'net-off'); });
+    all('[data-rr-title]', (el) => { el.textContent = s.title || (s.asked ? w('no-info') : w('no-title')); });
+    all('[data-rr-listeners]', (el) => { el.textContent = s.listeners || '–'; });
+    all('[data-rr-server]', (el) => { el.textContent = s.server ? w(s.server) : '–'; });
+    all('[data-rr-volume]', (el) => { el.textContent = String(Math.round(s.audio.volume * 100)); });
+    all('[data-rr-play]', (el) => el.setAttribute('aria-pressed', String(on)));
+    all('[data-rr-toggle]', (el) => el.setAttribute('aria-label', w(on ? 'turn-off' : 'turn-on')));
+    all('[data-rr-toggle-icon]', (el) => { el.textContent = on ? '■' : '▶'; });
+    all('[data-rr-recent]', (el) => {
+      el.replaceChildren(...(s.recent.length ? s.recent.map((x) => {
+        const li = document.createElement('li'), time = document.createElement('time');
+        time.textContent = x.at;
+        li.append(time, x.title);
+        li.translate = false;
+        return li;
+      }) : [Object.assign(document.createElement('li'), { className: 'rr-empty', textContent: w('no-recent') })]));
+    });
+  }
+
+  document.querySelectorAll<HTMLElement>('[data-retro-radio]').forEach((root) => {
+    const stream = root.dataset.stream ?? '';
+    const s = get(stream, root.dataset.status ?? '');
+    s.roots.add(root);
+    const trail: string[] = [];
+    const view = () => root.querySelector<HTMLElement>('[data-view]:not([hidden])')?.dataset.view ?? 'menu';
+    const show = (name: string, remember = true) => {
+      if (name === view()) return;
+      if (remember) trail.push(view());
+      root.querySelectorAll<HTMLElement>('[data-view]').forEach((v) => { v.hidden = v.dataset.view !== name; });
+      root.querySelector<HTMLElement>(`[data-view="${name}"] button, [data-view="${name}"] a`)?.focus({ preventScroll: true });
+    };
+    const tab = (btn: HTMLElement) => {
+      btn.parentElement?.querySelectorAll<HTMLElement>('[role="tab"]').forEach((b) => {
+        const sel = b === btn;
+        b.setAttribute('aria-selected', String(sel));
+        b.tabIndex = sel ? 0 : -1;
+        const pane = document.getElementById(b.getAttribute('aria-controls') ?? '');
+        if (pane) pane.hidden = !sel;
+      });
+    };
+
+    root.addEventListener('click', (e) => {
+      const el = (e.target as HTMLElement).closest<HTMLElement>('button');
+      if (!el || !root.contains(el)) return;
+      if (el.dataset.go) {
+        if (el.dataset.rate) root.querySelectorAll('[data-rr-rate]').forEach((r) => { r.textContent = el.dataset.rate ?? ''; });
+        if (el.dataset.go === 'menu') trail.length = 0;
+        show(el.dataset.go, el.dataset.go !== 'menu');
+      } else if (el.hasAttribute('data-rr-back')) { const to = trail.pop(); if (to) show(to, false); }
+      else if (el.hasAttribute('data-rr-play')) play(stream, s);
+      else if (el.hasAttribute('data-rr-stop')) stop(s);
+      else if (el.hasAttribute('data-rr-toggle')) { if (s.state === 'off' || s.state === 'error') play(stream, s); else stop(s); }
+      else if (el.dataset.rrVol) s.audio.volume = Math.min(1, Math.max(0, Math.round(s.audio.volume * 100 + Number(el.dataset.rrVol)) / 100));
+      else if (el.hasAttribute('data-rr-flyout')) {
+        const fly = document.getElementById(el.getAttribute('aria-controls') ?? '');
+        if (fly) { fly.hidden = !fly.hidden; el.setAttribute('aria-expanded', String(!fly.hidden)); }
+      } else if (el.hasAttribute('data-rr-show-recent')) root.querySelector('[data-rr-recent]')?.scrollIntoView({ block: 'nearest' });
+      else if (el.getAttribute('role') === 'tab') tab(el);
+    });
+    root.querySelector('.rr-pivot')?.addEventListener('keydown', (e) => {
+      const k = (e as KeyboardEvent).key;
+      if (k !== 'ArrowLeft' && k !== 'ArrowRight') return;
+      const tabs = [...root.querySelectorAll<HTMLElement>('.rr-pivot [role="tab"]')];
+      const step = k === 'ArrowRight' ? 1 : -1; // the devices are always left to right
+      const next = tabs[(tabs.findIndex((b) => b.getAttribute('aria-selected') === 'true') + step + tabs.length) % tabs.length];
+      if (next) { tab(next); next.focus(); }
+    });
+    root.querySelectorAll('[data-rr-clock]').forEach((c) => { c.textContent = clock(); });
+    paint(root, s);
+  });
+  addEventListener('online', () => shared.forEach(paintAll));
+  addEventListener('offline', () => shared.forEach(paintAll));
+</script>

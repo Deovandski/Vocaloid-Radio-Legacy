@@ -10,6 +10,8 @@ Copy one into another repo as is.
 | [InstallApp.astro](InstallApp.astro) | An "Install app" button for an installable site (PWA): shown only when the browser can install it right now, otherwise a short line on how (open in Chrome on Android, Share → Add to Home Screen on iPhone), and "You’re using the installed app" inside the app. From Deovandski/Deovandski (Deovandski#292), unchanged. | Settings › App (#17) |
 | [NavMenu.astro](NavMenu.astro) | The site's main menu: a row of pill links on wide screens; on phones (640px and narrower) one button with the current page's name and ▾ that drops down every link (44px rows). A `<details>`, so it works without JavaScript; closes on Esc, a press outside, or following a link. From Deovandski/Deovandski (Deovandski#402), unchanged. | The header, every page (in `Base.astro`, from `NAV`; #23) |
 | [PixelLoader.astro](PixelLoader.astro) | A full-screen "one moment" cover while a page loads: a pixel-art sprite (drawn from shapes on a 32 × 32 grid at build time, no image file) under a speech bubble. Lifts once the page's scripts and fonts are ready. From Deovandski/Deovandski (Deovandski#337), unchanged. | Every page (first in `Base.astro`): Peeta, "Please wait a sec" (#21) |
+| [RetroRadio.astro](RetroRadio.astro) | An internet radio player dressed as one of three 2014 apps (Windows Phone 8.1 app, Android app, Windows 7 gadget), drawn in HTML and CSS from the Vocaloid Radio source code. Players with the same stream share one audio element. Nothing is asked of the stream's host until Play. New here. | Home page › Listen |
+| [PillSwitch.astro](PillSwitch.astro) | A centred pill switch between two or more views: pressing an option shows its panel and hides the others; arrow keys, Home and End move between options. From Deovandski/Deovandski, with one type fix (`aria-selected` is written as "true" or "false" so `astro check` passes here). | Home page › Listen (which app to show) |
 | [TerminalScreen.astro](TerminalScreen.astro) | An old-school computer terminal (green on black, amber headings, scan lines, blinking cursor) that types its text out one character at a time, fast. Click or any key shows it all; reduced motion shows it all at once. New here (nothing like it in the other repos). | Stats for nerds (`/debug/`, #19) |
 
 ## NavMenu
@@ -147,3 +149,31 @@ Line classes: `.term-h` (amber heading), `.term-row` with `.term-k` and `.term-v
 `.term-hi`, `.term-amber`, `.term-warn`, `.term-gap` (empty line), `.term-bar` and `.term-pre` (keep spaces). It is
 always left to right and `translate="no"`. Theme with `--term-bg`, `--term-ink`, `--term-dim`, `--term-amber`,
 `--term-warn`, `--term-font`, `--term-size`, `--term-size-phone`, `--term-key` and `--term-key-phone`.
+
+## RetroRadio
+
+```astro
+---
+import RetroRadio from './reusable/RetroRadio.astro';
+---
+<RetroRadio skin="phone" stream="https://example.com/stream" status="https://example.com/status-json.xsl"
+  links={{ website: 'https://example.com/' }} />
+```
+
+| Prop | Default | |
+|---|---|---|
+| `skin` | `phone` | `phone` (Windows Phone 8.1 app 4.2), `android` (Android app 1.0) or `gadget` (Windows 7 gadget 2.2). |
+| `stream` | (required) | The audio stream's address (https). |
+| `status` | none | An Icecast `status-json.xsl` address, for the song title and listener count. The host must allow other sites to read it; if it doesn't, the player still plays and says the song information isn't available. |
+| `station` | `Vocaloid Radio` | The station's name. |
+| `links` | `{}` | Addresses for the menu buttons: `website`, `blog`, `request`, `donate`, `featured`. A button with no address is shown switched off. |
+
+Every player on a page with the same `stream` shares one audio element and one song list, so they stay in step.
+Nothing is asked of the stream's host until Play is pressed. While playing, the title is asked for every 20 seconds,
+only while a player is on screen and the tab is showing. Stop lets go of the connection. Recent songs are the ones
+heard since Play (memory only); nothing is saved. Its words are in its markup, so translations cover them. The skins
+keep the apps' own colours on purpose; `--retro-radio-scale` sizes the gadget.
+
+## PillSwitch
+
+See the top comment in [PillSwitch.astro](PillSwitch.astro) for its props, events and theme variables.

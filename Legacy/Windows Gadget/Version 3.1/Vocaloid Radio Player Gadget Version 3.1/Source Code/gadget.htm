@@ -1,0 +1,24 @@
+<!--VR Audio Player Gadget_Deovandski -->
+<!--Version 2.2_Updated on 9/10/2014 -->
+<html xmlns="http://www.w3.org/1999/xhtml" >
+<head>
+    <!--Script/CSS references-->     
+    <link type="text/css" rel="stylesheet" href="css/gadget.css" />
+    <script type="text/javascript" src="js/gadget.js"></script>
+    <script type="text/javascript" src="js/jquery-1.11.1.js"></script>
+    <script language="javascript" type="text/javascript" src="http://curiosity.shoutca.st/system/streaminfo.js"></script>
+    <!--Player Object-->     
+    <object id="player" classid="CLSID:6BF52A52-394A-11d3-B153-00C04F79FAA6"  width="0" height="0"></object>
+</head>
+<body onLoad="gadgetInit();"> 
+    <!--Button Control--> 
+    <div id="PlayControle">
+        <img  alt="Turn on Vocaloid Radio" src="images/PlayBut.png" onmouseover="this.src='images/PlayButDark.png';" onmouseout="this.src='images/PlayBut.png';" onclick="startRadio();" /></div>
+    <div id="playlist">
+        <img  alt="Display Recent Songs" src="images/PLBut.png" onmouseover="this.src='images/PLButDark.png';" onmouseout="this.src='images/PLBut.png';" onclick="playlist();" /></div>
+    <div id="volumedown">
+        <img  alt="Volume Down" src="images/VolMin.png" onmouseover="this.src='images/VolMinDark.png';" onmouseout="this.src='images/VolMin.png';" onclick="volumeDown();" /></div>
+    <div id="volumeup">
+        <img  alt="Volume Up" src="images/VolUp.png" onmouseover="this.src='images/VolUpDark.png';" onmouseout="this.src='images/VolUp.png';" onclick="volumeUp();" /></div>
+</body>
+</html>
