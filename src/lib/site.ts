@@ -8,7 +8,11 @@ export const site = config;
 /** The site's name: header, home page, browser tab and installed app. */
 export const SITE_NAME = 'Vocaloid Radio Legacy';
 /** One or two sentences: the home page's description for search engines and link previews, and the app's. */
-export const SITE_DESCRIPTION = 'The open source code of the Vocaloid Radio apps for Windows Phone, Windows, Android and the Windows 7 desktop, made by Deovandski in 2013 and 2014, with the apps rebuilt on the page so you can still listen.';
+export const SITE_DESCRIPTION =
+  'The open source code of the Vocaloid Radio apps for Windows Phone, Windows, Android and the Windows 7 desktop, made by Deovandski in 2013 and 2014, with the apps rebuilt on the page so you can still listen.';
+/** What a shared link shows (LinkedIn, WhatsApp, Discord…): a 1200 × 630 picture in public/, made from
+ *  tools/link-preview.html, and its description. */
+export const LINK_PREVIEW = { src: 'link-preview.jpg', alt: SITE_NAME };
 /** Browser bar and app colour: the icon's background. CSS can't import this, so --night in site.css repeats it. */
 export const THEME_COLOR = '#07090a';
 /** localStorage key for Settings. Base.astro puts it on <html data-store>, where its inline script and
@@ -33,7 +37,7 @@ export const NAV: { href: string; label: string }[] = [
   { href: url('#listen'), label: 'The 2014 players' },
   { href: url('#apps'), label: 'The apps' },
   { href: url('#source'), label: 'Source code' },
-  { href: url('#privacy'), label: 'Privacy' },
+  { href: url('privacy/'), label: 'Privacy' },
   { href: REPO_URL, label: 'GitHub' },
 ];
 

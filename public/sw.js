@@ -12,6 +12,8 @@
 // an old page (GitHub Pages lets browsers keep pages for 10 minutes). When nothing changed, the server answers with a
 // tiny "not modified". With no answer in 4 seconds, or no signal, the saved copy is used if there is one.
 // So the first visit after a deploy always shows the new pages.
+// With no signal, a translated page that was never saved (/ja/notes/) opens its English copy (/notes/) when that one is
+// saved (#46, as in Deovandski/Deovandski#616). The address stays /ja/notes/, and Base.astro's redirect leaves it there.
 // Saved first: only files whose names change with every build (Astro's _astro/ files, which carry a hash), so a
 // saved copy can never be an old version of a file that changed. Everything else (pages, the manifest, scripts,
 // styles and fonts in public/) is network first the same way as pages, and saved for offline use.
@@ -23,7 +25,10 @@
 // (Saving each shared file once, #23, changed no rule, so it stays v2.)
 // v3: the installed app's start page (radio/) is saved at install too.
 // v4: the icons changed (the app's own icon; icon.svg became icon.png).
-const VERSION = 'v4';
+// v5: a translated page that was never saved opens its English copy. When an address has moved, the browser follows the
+//     move by itself: a page that a worker fetched through a redirect is refused, so whoever had been here before got an
+//     error or an old copy at the old address.
+const VERSION = 'v5';
 const SCOPE = new URL(self.registration.scope);
 const PREFIX = `site${SCOPE.pathname}`;         // "site/Vocaloid-Radio-Legacy/": one name per site on a shared origin
 const CACHE = `${PREFIX}${VERSION}`;
@@ -39,6 +44,14 @@ const fresh = (href) => new Request(href, { cache: 'no-cache', credentials: 'sam
 const inScope = (url) => url.origin === SCOPE.origin && url.href.startsWith(SCOPE.href);
 /** A page's address without #hash or ?query, so /notes/?x and /notes/#top share one saved copy. */
 const pageKey = (url) => url.origin + url.pathname;
+
+/** The saved English copy of a translated page's address (/ja/notes/ -> /notes/), if there is one. A first folder counts
+ *  as a language only when that copy's own Language menu lists it, so a page of the site's own (/faq/) never does. */
+async function savedEnglish(cache, key) {
+  const [, lang, rest] = /^([^/]+)\/(.*)$/.exec(key.slice(SCOPE.href.length)) ?? [];
+  const copy = lang && (await cache.match(SCOPE.href + rest));
+  return copy && (await copy.clone().text()).includes(`<option value="${lang}"`) ? copy : undefined;
+}
 
 /** Same-site stylesheets, scripts and preloads in a page's HTML (never its images). */
 function assetsOf(html, pageUrl) {
@@ -97,7 +110,8 @@ self.addEventListener('message', (event) => {
  *  so it is fetched again by its address. */
 async function networkFirst(request, key) {
   const cache = await caches.open(CACHE);
-  const network = fetch(request.url, { cache: 'no-cache', credentials: 'same-origin' }).then((res) => {
+  const redirect = request.mode === 'navigate' ? 'manual' : 'follow'; // a page that moved: the browser goes there itself
+  const network = fetch(request.url, { cache: 'no-cache', credentials: 'same-origin', redirect }).then((res) => {
     if (res.ok) cache.put(key, res.clone());
     return res;
   });
@@ -108,7 +122,14 @@ async function networkFirst(request, key) {
   } catch {
     // no signal: fall through to the saved copy
   }
-  return (await cache.match(key)) ?? network;
+  const saved = await cache.match(key);
+  if (saved) return saved;
+  // Never saved: wait for the network. With no signal, a translated page can still open in English.
+  return network.catch(async (error) => {
+    const english = request.mode === 'navigate' && (await savedEnglish(cache, key));
+    if (english) return english;
+    throw error;
+  });
 }
 
 self.addEventListener('fetch', (event) => {

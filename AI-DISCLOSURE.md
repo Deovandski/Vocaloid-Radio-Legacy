@@ -28,6 +28,7 @@ Modeled on the questions in IBM's [AI Attribution Toolkit](https://www.research.
 | [src/](src) | Facts from the original code and notes; the layout from Deovandski-repo-template. | Designed and coded the pages and styles. The site's own text is AI-written; the design rules are quoted. |
 | [tools/](tools) | `i18n.ts` is a TypeScript port of [HusbandOutWorld's](https://github.com/Deovandski/HusbandOutWorld) `tools/i18n.py`. | Written by the AI. |
 | [public/icons/](public/icons), `public/icon.png` | The Vocaloid Radio app's own icon, from [vocaloid-radio-android](https://github.com/Deovandski/vocaloid-radio-android) (`ic_launcher-web.png`). | Resized it to the sizes a website needs. Nothing was redrawn. |
+| [public/link-preview.jpg](public/link-preview.jpg) | Words from the home page, in `tools/link-preview.html`. | Laid out by the AI in HTML and CSS. No picture is used. |
 | [content/i18n](content/i18n) | The website's English. | **Translated by the AI**, segment by segment. |
 | [.github/](.github) | The workflows of Deovandski's other repositories. | Written by the AI. |
 | [README.md](README.md), [CLAUDE.md](CLAUDE.md), [docs/](docs), [PRIVACY.md](PRIVACY.md), [SECURITY.md](SECURITY.md), this page | Patterns from Deovandski's other repositories. | Written by the AI, from [Deovandski-repo-template](https://github.com/Deovandski/Deovandski-repo-template). |

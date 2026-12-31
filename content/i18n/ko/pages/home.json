@@ -3,10 +3,6 @@
   "en": "Dev Blog",
   "t": "개발 블로그"
  },
- "01cfaaf0ed27": {
-  "en": "<strong>The radio.</strong> Nothing is asked of the radio until you press Play. After that, your browser connects to the radio's host (<span translate=\"no\">vocaloid.radioca.st</span>) for the sound, and asks it for the song title every 20 seconds while a player is on screen (once a minute in the background, so your lock screen shows the song). That host sees your IP address, like any website you visit. Pressing Stop ends both. The list of recent songs lives in the page only and is gone when you leave.",
-  "t": "<strong>라디오.</strong> ‘재생’을 누르기 전에는 라디오에 아무것도 요청하지 않습니다. 누른 뒤에는 브라우저가 소리를 받기 위해 라디오의 호스트(<span translate=\"no\">vocaloid.radioca.st</span>)에 연결하고, 플레이어가 화면에 보이는 동안 20초마다 곡 제목을 묻습니다(백그라운드에서는 1분에 한 번, 잠금 화면에 곡을 표시하기 위해서입니다). 여러분이 방문하는 다른 웹사이트와 마찬가지로 그 호스트는 여러분의 IP 주소를 봅니다. ‘정지’를 누르면 둘 다 끝납니다. 최근 곡 목록은 페이지 안에만 있고 떠나면 사라집니다."
- },
  "01e41dd862e6": {
   "en": "Waiting for Buffer...",
   "t": "버퍼를 기다리는 중..."
@@ -34,10 +30,6 @@
  "0a99cf7d2b6a": {
   "en": "Version 1.0, written in C# with Xamarin, for Android 4.0.3 and newer.",
   "t": "버전 1.0. Xamarin으로 C#로 작성, Android 4.0.3 이상용."
- },
- "0c8df973e24e": {
-  "en": "Your Language and Text size choices are saved in this browser only, so the site remembers them next time. They never leave your device.",
-  "t": "언어와 글자 크기 선택은 다음에도 기억할 수 있도록 이 브라우저에만 저장됩니다. 여러분의 기기 밖으로 나가지 않습니다."
  },
  "12569cd097d4": {
   "en": "VR App Version 1.0",
@@ -135,10 +127,6 @@
   "en": "Play and Stop, with the 128kbps stream.",
   "t": "128kbps 스트림으로 재생과 정지."
  },
- "4df02cc740c3": {
-  "en": "To open without a connection, the site saves copies of the pages you visit, with their styles and scripts, in your browser's storage. Images are never saved. The copies stay on your device and are never sent anywhere; clearing the site's data removes them.",
-  "t": "연결 없이도 열리도록, 사이트는 방문한 페이지의 사본을 스타일과 스크립트와 함께 브라우저 저장소에 저장합니다. 이미지는 저장하지 않습니다. 사본은 기기에 남으며 어디로도 전송되지 않습니다. 사이트 데이터를 지우면 삭제됩니다."
- },
  "4f94c7409555": {
   "en": "Listen now",
   "t": "지금 듣기"
@@ -154,10 +142,6 @@
  "56af74e757eb": {
   "en": "Windows Phone 8.1 and Windows 8.1 app, version 4.2",
   "t": "Windows Phone 8.1 및 Windows 8.1 앱, 버전 4.2"
- },
- "5a8495c646df": {
-  "en": "This website has no cookies, no analytics and no ads. It's hosted on GitHub Pages, so <a href=\"https://docs.github.com/site-policy/privacy-policies/github-general-privacy-statement\">GitHub</a> sees your IP address when it sends you the page. Questions go to <a href=\"https://github.com/Deovandski/Vocaloid-Radio-Legacy/issues\">GitHub issues</a>.",
-  "t": "이 웹사이트에는 쿠키도, 분석도, 광고도 없습니다. GitHub Pages에서 호스팅하므로 페이지를 보낼 때 <a href=\"https://docs.github.com/site-policy/privacy-policies/github-general-privacy-statement\">GitHub</a>가 여러분의 IP 주소를 보게 됩니다. 질문은 <a href=\"https://github.com/Deovandski/Vocaloid-Radio-Legacy/issues\">GitHub 이슈</a>로 남겨 주세요."
  },
  "5b1383e0a9dc": {
   "en": "Volume <span data-rr-volume=\"\" translate=\"no\">80</span>",

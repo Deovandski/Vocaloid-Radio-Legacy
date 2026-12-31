@@ -3,10 +3,6 @@
   "en": "Dev Blog",
   "t": "开发博客"
  },
- "01cfaaf0ed27": {
-  "en": "<strong>The radio.</strong> Nothing is asked of the radio until you press Play. After that, your browser connects to the radio's host (<span translate=\"no\">vocaloid.radioca.st</span>) for the sound, and asks it for the song title every 20 seconds while a player is on screen (once a minute in the background, so your lock screen shows the song). That host sees your IP address, like any website you visit. Pressing Stop ends both. The list of recent songs lives in the page only and is gone when you leave.",
-  "t": "<strong>电台。</strong>在你按下播放之前，不会向电台发出任何请求。之后，你的浏览器会连接电台的主机（<span translate=\"no\">vocaloid.radioca.st</span>）获取声音，并在播放器显示在屏幕上时每 20 秒询问一次歌名（在后台时每分钟一次，好让锁屏显示歌曲）。和你访问的任何网站一样，那台主机能看到你的 IP 地址。按下停止后两者都会结束。最近歌曲的列表只存在于页面中，离开后就消失。"
- },
  "01e41dd862e6": {
   "en": "Waiting for Buffer...",
   "t": "正在等待缓冲……"
@@ -34,10 +30,6 @@
  "0a99cf7d2b6a": {
   "en": "Version 1.0, written in C# with Xamarin, for Android 4.0.3 and newer.",
   "t": "1.0 版，使用 Xamarin 以 C# 编写，适用于 Android 4.0.3 及更高版本。"
- },
- "0c8df973e24e": {
-  "en": "Your Language and Text size choices are saved in this browser only, so the site remembers them next time. They never leave your device.",
-  "t": "你在“语言”和“文字大小”中的选择只保存在这个浏览器里，方便网站下次记住。它们不会离开你的设备。"
  },
  "12569cd097d4": {
   "en": "VR App Version 1.0",
@@ -135,10 +127,6 @@
   "en": "Play and Stop, with the 128kbps stream.",
   "t": "播放和停止，使用 128kbps 直播流。"
  },
- "4df02cc740c3": {
-  "en": "To open without a connection, the site saves copies of the pages you visit, with their styles and scripts, in your browser's storage. Images are never saved. The copies stay on your device and are never sent anywhere; clearing the site's data removes them.",
-  "t": "为了在没有网络时也能打开，本站会把你访问过的页面连同样式和脚本保存在浏览器的存储空间里。图片从不保存。这些副本留在你的设备上，不会发送到任何地方；清除本站的数据即可删除。"
- },
  "4f94c7409555": {
   "en": "Listen now",
   "t": "立即收听"
@@ -154,10 +142,6 @@
  "56af74e757eb": {
   "en": "Windows Phone 8.1 and Windows 8.1 app, version 4.2",
   "t": "Windows Phone 8.1 和 Windows 8.1 应用，4.2 版"
- },
- "5a8495c646df": {
-  "en": "This website has no cookies, no analytics and no ads. It's hosted on GitHub Pages, so <a href=\"https://docs.github.com/site-policy/privacy-policies/github-general-privacy-statement\">GitHub</a> sees your IP address when it sends you the page. Questions go to <a href=\"https://github.com/Deovandski/Vocaloid-Radio-Legacy/issues\">GitHub issues</a>.",
-  "t": "本网站没有 Cookie、没有统计分析，也没有广告。网站托管在 GitHub Pages 上，因此 <a href=\"https://docs.github.com/site-policy/privacy-policies/github-general-privacy-statement\">GitHub</a> 在向你发送页面时会看到你的 IP 地址。有问题请到 <a href=\"https://github.com/Deovandski/Vocaloid-Radio-Legacy/issues\">GitHub issues</a>。"
  },
  "5b1383e0a9dc": {
   "en": "Volume <span data-rr-volume=\"\" translate=\"no\">80</span>",
