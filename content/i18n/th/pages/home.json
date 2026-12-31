@@ -3,10 +3,6 @@
   "en": "Dev Blog",
   "t": "บล็อกนักพัฒนา"
  },
- "01cfaaf0ed27": {
-  "en": "<strong>The radio.</strong> Nothing is asked of the radio until you press Play. After that, your browser connects to the radio's host (<span translate=\"no\">vocaloid.radioca.st</span>) for the sound, and asks it for the song title every 20 seconds while a player is on screen (once a minute in the background, so your lock screen shows the song). That host sees your IP address, like any website you visit. Pressing Stop ends both. The list of recent songs lives in the page only and is gone when you leave.",
-  "t": "<strong>วิทยุ</strong> จะไม่มีการขออะไรจากวิทยุจนกว่าคุณจะกด “เล่น” หลังจากนั้น เบราว์เซอร์ของคุณจะเชื่อมต่อกับโฮสต์ของวิทยุ (<span translate=\"no\">vocaloid.radioca.st</span>) เพื่อรับเสียง และถามชื่อเพลงทุก 20 วินาทีขณะที่เครื่องเล่นอยู่บนหน้าจอ (นาทีละครั้งเมื่ออยู่เบื้องหลัง เพื่อให้หน้าจอล็อกแสดงเพลง) โฮสต์นั้นเห็นที่อยู่ IP ของคุณ เหมือนเว็บไซต์ใดก็ตามที่คุณเข้าชม การกด “หยุด” จะยุติทั้งสองอย่าง รายการเพลงล่าสุดอยู่ในหน้าเว็บเท่านั้นและหายไปเมื่อคุณออกจากหน้า"
- },
  "01e41dd862e6": {
   "en": "Waiting for Buffer...",
   "t": "กำลังรอบัฟเฟอร์..."
@@ -34,10 +30,6 @@
  "0a99cf7d2b6a": {
   "en": "Version 1.0, written in C# with Xamarin, for Android 4.0.3 and newer.",
   "t": "เวอร์ชัน 1.0 เขียนด้วย C# โดยใช้ Xamarin สำหรับ Android 4.0.3 ขึ้นไป"
- },
- "0c8df973e24e": {
-  "en": "Your Language and Text size choices are saved in this browser only, so the site remembers them next time. They never leave your device.",
-  "t": "ตัวเลือกภาษาและขนาดตัวอักษรของคุณจะบันทึกไว้ในเบราว์เซอร์นี้เท่านั้น เพื่อให้เว็บไซต์จำไว้ในครั้งหน้า และจะไม่ออกไปจากอุปกรณ์ของคุณ"
  },
  "12569cd097d4": {
   "en": "VR App Version 1.0",
@@ -135,10 +127,6 @@
   "en": "Play and Stop, with the 128kbps stream.",
   "t": "เล่นและหยุด ด้วยสตรีม 128kbps"
  },
- "4df02cc740c3": {
-  "en": "To open without a connection, the site saves copies of the pages you visit, with their styles and scripts, in your browser's storage. Images are never saved. The copies stay on your device and are never sent anywhere; clearing the site's data removes them.",
-  "t": "เพื่อให้เปิดได้โดยไม่มีการเชื่อมต่อ เว็บไซต์จะบันทึกสำเนาของหน้าที่คุณเข้าชม พร้อมสไตล์และสคริปต์ ไว้ในพื้นที่จัดเก็บของเบราว์เซอร์ รูปภาพจะไม่ถูกบันทึก สำเนาอยู่บนอุปกรณ์ของคุณและไม่ถูกส่งไปที่ใด การล้างข้อมูลของเว็บไซต์จะลบสำเนาออก"
- },
  "4f94c7409555": {
   "en": "Listen now",
   "t": "ฟังเลย"
@@ -154,10 +142,6 @@
  "56af74e757eb": {
   "en": "Windows Phone 8.1 and Windows 8.1 app, version 4.2",
   "t": "แอป Windows Phone 8.1 และ Windows 8.1 เวอร์ชัน 4.2"
- },
- "5a8495c646df": {
-  "en": "This website has no cookies, no analytics and no ads. It's hosted on GitHub Pages, so <a href=\"https://docs.github.com/site-policy/privacy-policies/github-general-privacy-statement\">GitHub</a> sees your IP address when it sends you the page. Questions go to <a href=\"https://github.com/Deovandski/Vocaloid-Radio-Legacy/issues\">GitHub issues</a>.",
-  "t": "เว็บไซต์นี้ไม่มีคุกกี้ ไม่มีการวิเคราะห์ และไม่มีโฆษณา เว็บไซต์โฮสต์บน GitHub Pages ดังนั้น <a href=\"https://docs.github.com/site-policy/privacy-policies/github-general-privacy-statement\">GitHub</a> จะเห็นที่อยู่ IP ของคุณเมื่อส่งหน้าเว็บให้คุณ มีคำถามส่งได้ที่ <a href=\"https://github.com/Deovandski/Vocaloid-Radio-Legacy/issues\">GitHub issues</a>"
  },
  "5b1383e0a9dc": {
   "en": "Volume <span data-rr-volume=\"\" translate=\"no\">80</span>",

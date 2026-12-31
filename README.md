@@ -1,6 +1,8 @@
 ## Vocaloid Radio Legacy
 ![Vocaloid Radio logo](/Documents/VocaloidRadioLogo.jpg)
 
+[![Tests](https://raw.githubusercontent.com/Deovandski/Vocaloid-Radio-Legacy/badges/tests.svg)](https://github.com/Deovandski/Vocaloid-Radio-Legacy/actions/workflows/ci.yml) [![Coverage](https://raw.githubusercontent.com/Deovandski/Vocaloid-Radio-Legacy/badges/coverage.svg)](https://github.com/Deovandski/Vocaloid-Radio-Legacy/actions/workflows/ci.yml)
+
 The source code of the Vocaloid Radio apps, made open, and a website that remembers them.
 
 In 2013 and 2014, [Deovandski](https://github.com/Deovandski) built the apps for Vocaloid Radio, a fan-run internet radio: for Windows Phone, Windows 8.1, Android and the Windows 7 desktop. The stores and the phones are gone. This repository keeps the code, and its website rebuilds the apps in the browser so the radio still plays.
@@ -34,10 +36,17 @@ The players on the website play today's public stream of [Vocaloid Radio](https:
 | `npm ci` | Install |
 | `npm run dev` | Live English site while editing |
 | `npm run check` | Type check: TypeScript, `.astro` files, content schemas |
+| `npm test` | The tests: a new repo's first steps, the translations, the rules files |
+| `npm run test:report` | The same tests, and how much of the code they run (`coverage.lcov`, `tests.xml`) |
+| `npm run format` | Lays out every TypeScript file the same way (CI checks it) |
 | `npm run build` | Astro builds `dist/`, then every language goes into `_site/` |
 | `npm run preview` | Serves `_site/` at the base path, the way GitHub Pages does |
 | `npm run i18n -- status` | How much of each language is translated |
 | `npm run perf` | What each page costs a visitor, against `perf-budget.json` |
+| `npm run photos:resize` | Shrinks photos over 2400 px (`-- --check` only looks) |
+| `npm run photos:strip-gps` | Takes the location out of every picture; run it before committing a photo (`-- --check` only looks) |
+| `npm run link-preview` | Makes the picture a shared link shows, from `tools/link-preview.html` |
+| `npm run template:diff` | Which shared files are behind the template (`-- <file>` shows one, `-- --take <file>` takes it) |
 
 The rules for working in this repository are in [CLAUDE.md](CLAUDE.md).
 
